@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-11-29 07:14:06 UTC
+Last checked: 2026-11-29 16:29:46 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -235,7 +235,7 @@ Last checked: 2026-11-29 07:14:06 UTC
 | Bilt | 30 | 6 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 47 | 0 | OK |
+| BlackRock | 44 | 0 | OK |
 | Blackstone | 18 | 6 | OK |
 | Blackstone (Campus) | 13 | 0 | OK |
 | Point72 | 200 | 10 | OK |
