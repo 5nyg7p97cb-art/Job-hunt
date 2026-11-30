@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-11-29 22:52:44 UTC
+Last checked: 2026-11-30 04:09:53 UTC
 
 220 matching roles open. ð = found in the latest run.
 
@@ -234,13 +234,13 @@ Last checked: 2026-11-29 22:52:44 UTC
 | Bilt | 30 | 6 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 44 | 0 | OK |
+| BlackRock | 43 | 0 | OK |
 | Blackstone | 18 | 6 | OK |
 | Blackstone (Campus) | 13 | 0 | OK |
 | Point72 | 200 | 10 | OK |
 | General Atlantic | 11 | 1 | OK |
 | Anthropic | 634 | 9 | OK |
-| Stripe | 771 | 7 | OK |
+| Stripe | 770 | 7 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 301 | 17 | OK |
 | Ramp | 183 | 15 | OK |
@@ -260,11 +260,11 @@ Last checked: 2026-11-29 22:52:44 UTC
 | Oscar Health | 178 | 9 | OK |
 | The Trade Desk | 125 | 2 | OK |
 | Guidepoint | 105 | 6 | OK |
-| Gusto | 85 | 2 | OK |
+| Gusto | 86 | 2 | OK |
 | Flatiron Health | 22 | 2 | OK |
 | OpenAI | 877 | 17 | OK |
 | Perplexity | 150 | 4 | OK |
-| Notion | 174 | 10 | OK |
+| Notion | 173 | 10 | OK |
 | Harvey | 387 | 19 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
