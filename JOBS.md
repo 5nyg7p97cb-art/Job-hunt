@@ -1,11 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-11-30 04:09:53 UTC
+Last checked: 2026-11-30 16:08:57 UTC
 
 220 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | OpenAI | [Recruiting Coordinator, Tokyo](https://jobs.ashbyhq.com/openai/10a7b54a-4309-4e01-a20b-e35a03b5462f) | Tokyo, Japan / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I (2027 Early Career Program)](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | Remote US |
@@ -79,8 +80,8 @@ Last checked: 2026-11-30 04:09:53 UTC
 |  | Flatiron Health | [Associate, Abstraction Training - Instructional Designer](https://flatiron.com/careers/open-positions/job?gh_jid=8292596) | NY office |
 |  | Flatiron Health | [Associate, Life Sciences Partnerships](https://flatiron.com/careers/open-positions/job?gh_jid=8122311) | NY office |
 |  | General Atlantic | [Analyst, Portfolio Management](https://job-boards.greenhouse.io/generalatlantic/jobs/6178950004) | New York - Park Avenue |
-|  | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8747990002) | New York, New York, United States |
 |  | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8627071002) | New York, New York, United States |
+|  | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8747990002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715362002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8714637002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715889002) | New York, New York, United States |
@@ -97,7 +98,6 @@ Last checked: 2026-11-30 04:09:53 UTC
 |  | Harvey | [CX Data Analyst](https://jobs.ashbyhq.com/harvey/ecfc45be-fc15-4c16-a419-509c998b6c80) | San Francisco / Remote |
 |  | Harvey | [CX Data Analyst](https://jobs.ashbyhq.com/harvey/e69f2050-b4c0-4fbb-9852-2c60d2adbb45) | Remote / Remote |
 |  | Harvey | [CX Data Analyst](https://jobs.ashbyhq.com/harvey/f8857e81-4062-4669-a7e3-7b73b114979b) | New York / Remote |
-|  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a) | Chicago / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/41e581a5-b5ee-47cb-94e5-6224f1559e4d) | Dallas / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
@@ -157,8 +157,8 @@ Last checked: 2026-11-30 04:09:53 UTC
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Analyst, Plan Loading](https://oscarhealth.com/careers/jobs?gh_jid=8286491) | Remote |
@@ -234,39 +234,39 @@ Last checked: 2026-11-30 04:09:53 UTC
 | Bilt | 30 | 6 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 43 | 0 | OK |
-| Blackstone | 18 | 6 | OK |
+| BlackRock | 46 | 0 | OK |
+| Blackstone | 19 | 6 | OK |
 | Blackstone (Campus) | 13 | 0 | OK |
-| Point72 | 200 | 10 | OK |
+| Point72 | 201 | 10 | OK |
 | General Atlantic | 11 | 1 | OK |
-| Anthropic | 634 | 9 | OK |
-| Stripe | 770 | 7 | OK |
-| Datadog | 392 | 5 | OK |
-| Palantir | 301 | 17 | OK |
+| Anthropic | 629 | 9 | OK |
+| Stripe | 772 | 7 | OK |
+| Datadog | 390 | 5 | OK |
+| Palantir | 299 | 17 | OK |
 | Ramp | 183 | 15 | OK |
-| iCapital | 233 | 10 | OK |
+| iCapital | 231 | 10 | OK |
 | AlphaSights | 69 | 13 | OK |
-| Jane Street | 219 | 6 | OK |
+| Jane Street | 221 | 6 | OK |
 | Schonfeld | 66 | 4 | OK |
-| Robinhood | 162 | 0 | OK |
-| SoFi | 57 | 0 | OK |
+| Robinhood | 161 | 0 | OK |
+| SoFi | 58 | 0 | OK |
 | Affirm | 218 | 11 | OK |
 | Brex | 262 | 6 | OK |
 | Betterment | 22 | 3 | OK |
-| Clear Street | 31 | 5 | OK |
+| Clear Street | 28 | 5 | OK |
 | Scale AI | 158 | 0 | OK |
 | Dataiku | 15 | 0 | OK |
-| MongoDB | 424 | 3 | OK |
+| MongoDB | 422 | 3 | OK |
 | Oscar Health | 178 | 9 | OK |
-| The Trade Desk | 125 | 2 | OK |
-| Guidepoint | 105 | 6 | OK |
+| The Trade Desk | 124 | 2 | OK |
+| Guidepoint | 107 | 6 | OK |
 | Gusto | 86 | 2 | OK |
 | Flatiron Health | 22 | 2 | OK |
-| OpenAI | 877 | 17 | OK |
+| OpenAI | 873 | 18 | OK |
 | Perplexity | 150 | 4 | OK |
-| Notion | 173 | 10 | OK |
-| Harvey | 387 | 19 | OK |
+| Notion | 175 | 10 | OK |
+| Harvey | 382 | 18 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 122 | 6 | OK |
+| Cohere | 123 | 6 | OK |
 | Vanta | 61 | 3 | OK |
