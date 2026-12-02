@@ -66,6 +66,7 @@
 "ab-openai-1eb6ef0f-0e51-46d3-b888-c1a4c22c190a",
 "ab-openai-2b148425-b807-46a5-97e1-fae307aacb80",
 "ab-openai-2f3f416d-cc2a-4836-bcff-daee80c94e95",
+"ab-openai-3001c3b2-9e0b-4d90-a1ec-9666f55d7d84",
 "ab-openai-31df540f-4062-46e8-918f-b747a90c7052",
 "ab-openai-544af761-e37a-450c-884b-b96506c1b883",
 "ab-openai-55150071-fce8-48f5-aea4-14ed78b83511",
@@ -88,6 +89,7 @@
 "ab-openai-d969a2ff-fa51-4444-a061-c9369462141e",
 "ab-openai-daabc150-f22c-421e-b30d-1a50fb4cede3",
 "ab-openai-dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5",
+"ab-openai-f8220ab7-4a34-44bd-8bcb-b080bde9532c",
 "ab-openai-fa49d49e-0a9b-4927-898e-2e3faa6be981",
 "ab-openai-faaf4418-8fea-4781-95b7-8cfc40f8c818",
 "ab-perplexity-03f8f956-1cb3-4945-81d1-73b7ff048d4e",
@@ -145,6 +147,7 @@
 "gh-affirm-8201471003",
 "gh-affirm-8205833003",
 "gh-affirm-8206173003",
+"gh-affirm-8221921003",
 "gh-alphasights-7785340",
 "gh-alphasights-7872333",
 "gh-alphasights-7909414",
@@ -253,6 +256,7 @@
 "gh-icapitalnetwork-8889716002",
 "gh-icapitalnetwork-8931989002",
 "gh-icapitalnetwork-8935366002",
+"gh-icapitalnetwork-8967206002",
 "gh-janestreet-7950706002",
 "gh-janestreet-8180726002",
 "gh-janestreet-8229056002",
@@ -394,5 +398,9 @@
 "wd-blackstone-/job/New-York/XMLNAME-2026-Portfolio-Management-Program_43989",
 "wd-blackstone-/job/New-York/XMLNAME-2027-Blackstone-Real-Estate-Acquisitions-Analyst_45626"
 ],
-"failing": []
+"failing": [
+"BlackRock",
+"Blackstone",
+"Blackstone (Campus)"
+]
 }
