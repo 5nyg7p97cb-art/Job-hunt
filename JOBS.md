@@ -1,24 +1,24 @@
 # Entry-level openings
 
-Last checked: 2026-12-02 04:58:08 UTC
+Last checked: 2026-12-03 04:52:21 UTC
 
-217 matching roles open. ð = found in the latest run.
+214 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
-| ð | iCapital | [Executive Assistant - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002) | New York, New York, United States |
-| ð | OpenAI | [Recruiting Coordinator, Dublin](https://jobs.ashbyhq.com/openai/3001c3b2-9e0b-4d90-a1ec-9666f55d7d84) | Dublin, Ireland / Remote |
-| ð | OpenAI | [Recruiting Coordinator, Singapore](https://jobs.ashbyhq.com/openai/f8220ab7-4a34-44bd-8bcb-b080bde9532c) | Singapore / Remote |
+| ð | Guidepoint | [Associate, Guidepoint Labs](https://job-boards.greenhouse.io/guidepoint/jobs/8966069002) | New York, New York, United States |
+| ð | OpenAI | [Account Associate - Austin](https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829) | US - Remote / Remote |
+| ð | OpenAI | [Sales Compensation Operations Analyst](https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15) | US - Remote / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
-|  | Affirm | [Capital Markets Specialist I (2027 Early Career Program)](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
-|  | Affirm | [Compensation Analyst I](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | Remote US |
-|  | Affirm | [Internal Auditor I (2027 Early Career Program)](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
-|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
+|  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
+|  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
+|  | Affirm | [Internal Auditor I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
 |  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181185003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
@@ -38,7 +38,6 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Anthropic | [Business Systems Analyst, New Product Introduction](https://job-boards.greenhouse.io/anthropic/jobs/5416829008) | San Francisco, CA / New York City, NY / Seattle, WA |
 |  | Anthropic | [Data Center Asset Management, Commercial Associate](https://job-boards.greenhouse.io/anthropic/jobs/5468352008) | San Francisco, CA / New York City, NY |
 |  | Anthropic | [Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
-|  | Anthropic | [New Hire Onboarding Operations Coordinator](https://job-boards.greenhouse.io/anthropic/jobs/5443897008) | San Francisco, CA / New York City, NY |
 |  | Anthropic | [Protective Intelligence Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5422952008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Access Controls & Identity](https://job-boards.greenhouse.io/anthropic/jobs/5319626008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Cyber Harm](https://job-boards.greenhouse.io/anthropic/jobs/5311159008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
@@ -54,7 +53,6 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
 |  | Brex | [Analyst, Banking Operations (Domestic)](https://www.brex.com/careers/8924533002?gh_jid=8924533002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
-|  | Brex | [Field Marketing Coordinator, Upmarket](https://www.brex.com/careers/8960878002?gh_jid=8960878002) | Remote |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
 |  | Brex | [Fraud Strategy Associate](https://www.brex.com/careers/8907584002?gh_jid=8907584002) | New York, New York, United States |
 |  | Brex | [Screening & Transaction Monitoring Associate](https://www.brex.com/careers/8950667002?gh_jid=8950667002) | New York, New York, United States |
@@ -82,7 +80,6 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Guidepoint | [Client Service Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8714637002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715889002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8715494002) | New York, New York, United States |
-|  | Gusto | [People Tech Business Systems Analyst](https://job-boards.greenhouse.io/gusto/jobs/8257482) | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid |
 |  | Gusto | [Security Operations Analyst](https://job-boards.greenhouse.io/gusto/jobs/8348189) | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid |
 |  | Harvey | [Associate Commercial Counsel](https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef) | Munich / Remote |
 |  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/8a6fd2f5-1d8f-40b3-a101-1e792f0ff80a) | New York / Remote |
@@ -98,7 +95,6 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/41e581a5-b5ee-47cb-94e5-6224f1559e4d) | Dallas / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
 |  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/b63348d7-af4f-4030-83d7-663b495bfacc) | San Francisco / Remote |
-|  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/2b574e64-b3f4-43d7-bcbf-c1210c055f59) | Toronto / Remote |
 |  | Harvey | [Sales Compensation Analyst](https://jobs.ashbyhq.com/harvey/817fb895-ce20-4711-afd5-aec1ed1edc6d) | Dublin / Remote |
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a) | New York / Remote |
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/08d3d70d-80a6-429d-8a27-d5efd41372f5) | San Francisco / Remote |
@@ -106,12 +102,12 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | iCapital | [Business Process Analyst, UiPath Developer - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8853762002) | New York, New York, United States |
 |  | iCapital | [Compliance Officer, IAS / Registered Funds - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8935366002) | New York, New York, United States |
 |  | iCapital | [Corporate Finance, Revenue Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002) | New York, New York, United States |
+|  | iCapital | [Executive Assistant - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002) | New York, New York, United States |
 |  | iCapital | [Investment Strategy - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8766868002) | New York, New York, United States |
 |  | iCapital | [Legal Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931989002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8729940002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance, AML - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8875456002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance, Subscription Document Review - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8812006002) | New York, New York, United States |
-|  | iCapital | [Structured Investments Distribution - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8776670002) | New York, New York, United States |
 |  | iCapital | [Structured Investments Operations - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8660767002) | New York, New York, United States |
 |  | Jane Street | [Accounting Coordinator](https://www.janestreet.com/join-jane-street/apply/8631912002?gh_jid=8631912002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Early Careers Partnerships & Initiatives](https://www.janestreet.com/join-jane-street/apply/8448713002?gh_jid=8448713002) | New York, New York, United States |
@@ -130,11 +126,10 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/a9b33d2b-cfef-435f-8fff-5b79aad19d3b) | Singapore / Remote |
 |  | Notion | [Business Development Representative, New York](https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13) | New York, New York / Remote |
 |  | Notion | [Business Development Representative, San Francisco](https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36) | San Francisco, California / Remote |
-|  | Notion | [Payroll Analyst, AMER](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | San Francisco, California / Remote |
+|  | Notion | [Payroll Analyst, Americas](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | San Francisco, California / Remote |
 |  | Notion | [Recruiting Coordinator,  AMER](https://jobs.ashbyhq.com/notion/4f678608-f9f7-455d-b81c-9433ec974d0e) | San Francisco, California / New York, New York / Remote |
 |  | Notion | [Software Engineer, Early Career (AI)](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) | San Francisco, California / Remote |
 |  | Notion | [Software Engineer, New Grad (Dec 2026)](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) | San Francisco, California / Remote |
-|  | OpenAI | [Account Associate - Austin](https://jobs.ashbyhq.com/openai/fa49d49e-0a9b-4927-898e-2e3faa6be981) | US - Remote / Remote |
 |  | OpenAI | [Account Associate - NYC](https://jobs.ashbyhq.com/openai/55f36629-8351-41d9-b2f5-3d63c5e26bf7) | New York City / Remote |
 |  | OpenAI | [Account Associate - Singapore](https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c) | Singapore / Remote |
 |  | OpenAI | [Account Associate - Singapore (Bahasa-speaking)](https://jobs.ashbyhq.com/openai/1da72072-cf6e-4f5c-acbf-d4f2a2a74612) | Singapore / Remote |
@@ -148,6 +143,8 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | OpenAI | [Partnerships & External Affairs Associate, Global Affairs](https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96) | San Francisco / Remote |
 |  | OpenAI | [Privacy Operations Analyst](https://jobs.ashbyhq.com/openai/6b8c6731-9bf0-4a0a-8e2f-46662f5a5073) | Dublin, Ireland / Remote |
 |  | OpenAI | [Recruiting Coordinator - Contract](https://jobs.ashbyhq.com/openai/dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5) | San Francisco / New York City / Seattle / Remote |
+|  | OpenAI | [Recruiting Coordinator, Dublin](https://jobs.ashbyhq.com/openai/3001c3b2-9e0b-4d90-a1ec-9666f55d7d84) | Dublin, Ireland / Remote |
+|  | OpenAI | [Recruiting Coordinator, Singapore](https://jobs.ashbyhq.com/openai/f8220ab7-4a34-44bd-8bcb-b080bde9532c) | Singapore / Remote |
 |  | OpenAI | [Recruiting Coordinator, Tokyo](https://jobs.ashbyhq.com/openai/10a7b54a-4309-4e01-a20b-e35a03b5462f) | Tokyo, Japan / Remote |
 |  | OpenAI | [Risk & Fraud Analyst](https://jobs.ashbyhq.com/openai/72a513ec-d75c-48d5-9fa5-7eac3d7d12b2) | San Francisco / Remote |
 |  | OpenAI | [Software Engineer, Applied Emerging Talent (2027)](https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511) | San Francisco / Remote |
@@ -155,8 +152,8 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Analyst, Plan Loading](https://oscarhealth.com/careers/jobs?gh_jid=8286491) | Remote |
@@ -179,7 +176,6 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Palantir | [Supply Chain Security Analyst](https://jobs.lever.co/palantir/7600fb76-e25e-418c-bf83-d2b1444f2dc6) | New York, NY |
 |  | Palantir | [Talent Coordinator](https://jobs.lever.co/palantir/4186c7e2-1fc4-4049-81fb-fa98efb9d1de) | New York, NY |
 |  | Perplexity | [Business Development Representative](https://jobs.ashbyhq.com/Perplexity/a5b97109-222d-49e1-b2ac-e101487a5ddd) | San Francisco / New York City / Remote |
-|  | Perplexity | [Payroll Analyst](https://jobs.ashbyhq.com/Perplexity/5080dab5-7eb7-4cb2-9e2c-c61531fd3ad1) | San Francisco / Remote (United States) / Remote |
 |  | Perplexity | [Recruiting Coordinator](https://jobs.ashbyhq.com/Perplexity/ed4fb057-3f06-419a-8bb2-9c98f370d477) | San Francisco / New York City |
 |  | Perplexity | [University Recruiter](https://jobs.ashbyhq.com/Perplexity/9ffca709-f4e1-40e7-81bf-270ff73c7a50) | San Francisco / New York City |
 |  | Point72 | [Credit Research Analyst, Global Macro](https://boards.greenhouse.io/point72/jobs/7605647002?gh_jid=7605647002) | New York |
@@ -198,8 +194,9 @@ Last checked: 2026-12-02 04:58:08 UTC
 |  | Ramp | [Business Development Representative - Canada](https://jobs.ashbyhq.com/ramp/cce684de-191d-4a8a-bc42-7ded3ccd47af) | Toronto, ON / Remote |
 |  | Ramp | [Customer Experience Associate](https://jobs.ashbyhq.com/ramp/d64609dd-c391-45a2-bfdb-c1bb34e8f93c) | New York, NY (HQ) / Remote (US) / Denver, CO / Miami, FL / Remote |
 |  | Ramp | [Customer Experience Associate (Evening Shift)](https://jobs.ashbyhq.com/ramp/40f43993-21e8-4db1-a9f4-7a3e6098a9ba) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Denver, CO / Miami, FL / Remote |
+|  | Ramp | [Customer Experience Associate - London](https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240) | London, UK / Remote |
 |  | Ramp | [HRIS Analyst (Workday)](https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2) | New York, NY (HQ) / Remote |
-|  | Ramp | [KYB/AML Analyst, Sweden](https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f) | Remote (Sweden) / Remote |
+|  | Ramp | [KYB/AML Analyst, Sweden](https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f) | Stockholm, SWE / Remote |
 |  | Ramp | [Legal & Privacy Operations Associate](https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Recruiting Coordinator (Temporary Full Time)](https://jobs.ashbyhq.com/ramp/af262319-1c4f-4a36-93bd-ef260cb02aed) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Sales Development Representative / Public Sector](https://jobs.ashbyhq.com/ramp/6c1c3192-2508-4805-9dbb-08a4f581b44d) | New York, NY (HQ) / San Francisco, CA / Washington, D.C. / Remote |
@@ -240,36 +237,36 @@ Last checked: 2026-12-02 04:58:08 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 203 | 10 | OK |
+| Point72 | 202 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 636 | 9 | OK |
-| Stripe | 765 | 6 | OK |
-| Datadog | 387 | 5 | OK |
-| Palantir | 303 | 17 | OK |
-| Ramp | 181 | 15 | OK |
-| iCapital | 232 | 11 | OK |
+| Anthropic | 644 | 8 | OK |
+| Stripe | 761 | 6 | OK |
+| Datadog | 386 | 5 | OK |
+| Palantir | 304 | 17 | OK |
+| Ramp | 175 | 16 | OK |
+| iCapital | 227 | 10 | OK |
 | AlphaSights | 70 | 13 | OK |
-| Jane Street | 219 | 6 | OK |
+| Jane Street | 220 | 6 | OK |
 | Schonfeld | 64 | 4 | OK |
-| Robinhood | 178 | 0 | OK |
-| SoFi | 61 | 0 | OK |
-| Affirm | 217 | 12 | OK |
-| Brex | 271 | 6 | OK |
+| Robinhood | 180 | 0 | OK |
+| SoFi | 58 | 0 | OK |
+| Affirm | 218 | 12 | OK |
+| Brex | 274 | 5 | OK |
 | Betterment | 21 | 3 | OK |
 | Clear Street | 30 | 5 | OK |
-| Scale AI | 160 | 0 | OK |
+| Scale AI | 161 | 0 | OK |
 | Dataiku | 16 | 0 | OK |
-| MongoDB | 423 | 3 | OK |
-| Oscar Health | 185 | 9 | OK |
-| The Trade Desk | 133 | 2 | OK |
-| Guidepoint | 107 | 5 | OK |
-| Gusto | 81 | 2 | OK |
-| Flatiron Health | 21 | 2 | OK |
-| OpenAI | 863 | 20 | OK |
-| Perplexity | 146 | 4 | OK |
-| Notion | 180 | 10 | OK |
-| Harvey | 379 | 19 | OK |
+| MongoDB | 426 | 3 | OK |
+| Oscar Health | 183 | 9 | OK |
+| The Trade Desk | 131 | 2 | OK |
+| Guidepoint | 109 | 6 | OK |
+| Gusto | 82 | 1 | OK |
+| Flatiron Health | 23 | 2 | OK |
+| OpenAI | 871 | 21 | OK |
+| Perplexity | 144 | 3 | OK |
+| Notion | 178 | 10 | OK |
+| Harvey | 377 | 18 | OK |
 | Kalshi | 42 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 119 | 6 | OK |
+| Cohere | 118 | 6 | OK |
 | Vanta | 58 | 3 | OK |
