@@ -1,22 +1,11 @@
 # Entry-level openings
 
-Last checked: 2026-12-04 05:52:32 UTC
+Last checked: 2026-12-04 14:42:05 UTC
 
-221 matching roles open. ð = found in the latest run.
+220 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Anthropic | [Safeguards Enforcement Analyst, CBRNE Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| ð | Anthropic | [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| ð | Harvey | [Field Marketing Coordinator](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) | San Francisco / Remote |
-| ð | OpenAI | [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) | San Francisco / Remote |
-| ð | OpenAI | [Quantitative Intelligence Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8) | San Francisco / New York City / Seattle / Washington, DC / Remote |
-| ð | OpenAI | [Quantitative Intelligence Analyst, Child Safety](https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695) | San Francisco / New York City / Seattle / Washington, DC / Remote |
-| ð | OpenAI | [Quantitative Intelligence Analyst, Violent Activities](https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a) | San Francisco / New York City / Seattle / Washington, DC / Remote |
-| ð | OpenAI | [Recruiting Coordinator](https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505) | San Francisco / Seattle / Remote |
-| ð | OpenAI | [Risk & Fraud Analyst - Toronto](https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6) | Ontario - Remote / Remote |
-| ð | OpenAI | [Risk Discovery Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015) | San Francisco / New York City / Seattle / Washington, DC / Remote |
-| ð | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -48,7 +37,9 @@ Last checked: 2026-12-04 05:52:32 UTC
 |  | Anthropic | [Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [Protective Intelligence Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5422952008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Access Controls & Identity](https://job-boards.greenhouse.io/anthropic/jobs/5319626008) | San Francisco, CA / New York City, NY / Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, CBRNE Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Cyber Harm](https://job-boards.greenhouse.io/anthropic/jobs/5311159008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
 |  | Betterment | [Capital Markets Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132) | Betterment HQ - New York City |
@@ -102,6 +93,7 @@ Last checked: 2026-12-04 05:52:32 UTC
 |  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a) | Chicago / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/41e581a5-b5ee-47cb-94e5-6224f1559e4d) | Dallas / Remote |
+|  | Harvey | [Field Marketing Coordinator](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) | San Francisco / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
 |  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/b63348d7-af4f-4030-83d7-663b495bfacc) | San Francisco / Remote |
 |  | Harvey | [Sales Compensation Analyst](https://jobs.ashbyhq.com/harvey/817fb895-ce20-4711-afd5-aec1ed1edc6d) | Dublin / Remote |
@@ -145,17 +137,23 @@ Last checked: 2026-12-04 05:52:32 UTC
 |  | OpenAI | [Account Associate - Singapore (Mandarin-speaking)](https://jobs.ashbyhq.com/openai/974fff14-f2d7-4a99-8740-eb8dc5300d82) | Singapore / Remote |
 |  | OpenAI | [Account Associate, Japan](https://jobs.ashbyhq.com/openai/2f3f416d-cc2a-4836-bcff-daee80c94e95) | Tokyo, Japan / Remote |
 |  | OpenAI | [Associate General Counsel, Security & National Security](https://jobs.ashbyhq.com/openai/faaf4418-8fea-4781-95b7-8cfc40f8c818) | San Francisco / Remote |
-|  | OpenAI | [BIM Designer & Coordinator: Civil](https://jobs.ashbyhq.com/openai/66453891-c75a-41c9-a7de-d0c67f23db4e) | US - Remote / Remote |
 |  | OpenAI | [Compensation Operations Analyst](https://jobs.ashbyhq.com/openai/31df540f-4062-46e8-918f-b747a90c7052) | San Francisco / Remote |
 |  | OpenAI | [Enterprise Account Associate - EMEA (German Speaking)](https://jobs.ashbyhq.com/openai/6c88bfaa-7f1b-4175-82f1-6d484a516ca8) | Dublin, Ireland / Remote |
+|  | OpenAI | [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) | San Francisco / Remote |
 |  | OpenAI | [Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3) | San Francisco / Remote |
 |  | OpenAI | [Partnerships & External Affairs Associate, Global Affairs](https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96) | San Francisco / Remote |
 |  | OpenAI | [Privacy Operations Analyst](https://jobs.ashbyhq.com/openai/6b8c6731-9bf0-4a0a-8e2f-46662f5a5073) | Dublin, Ireland / Remote |
+|  | OpenAI | [Quantitative Intelligence Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8) | San Francisco / New York City / Seattle / Washington, DC / Remote |
+|  | OpenAI | [Quantitative Intelligence Analyst, Child Safety](https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695) | San Francisco / New York City / Seattle / Washington, DC / Remote |
+|  | OpenAI | [Quantitative Intelligence Analyst, Violent Activities](https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a) | San Francisco / New York City / Seattle / Washington, DC / Remote |
+|  | OpenAI | [Recruiting Coordinator](https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505) | San Francisco / Seattle / Remote |
 |  | OpenAI | [Recruiting Coordinator - Contract](https://jobs.ashbyhq.com/openai/dbd5ae8a-7c01-4f17-be39-b8caa8fd95d5) | San Francisco / New York City / Seattle / Remote |
 |  | OpenAI | [Recruiting Coordinator, Dublin](https://jobs.ashbyhq.com/openai/3001c3b2-9e0b-4d90-a1ec-9666f55d7d84) | Dublin, Ireland / Remote |
 |  | OpenAI | [Recruiting Coordinator, Singapore](https://jobs.ashbyhq.com/openai/f8220ab7-4a34-44bd-8bcb-b080bde9532c) | Singapore / Remote |
 |  | OpenAI | [Recruiting Coordinator, Tokyo](https://jobs.ashbyhq.com/openai/10a7b54a-4309-4e01-a20b-e35a03b5462f) | Tokyo, Japan / Remote |
 |  | OpenAI | [Risk & Fraud Analyst](https://jobs.ashbyhq.com/openai/72a513ec-d75c-48d5-9fa5-7eac3d7d12b2) | San Francisco / Remote |
+|  | OpenAI | [Risk & Fraud Analyst - Toronto](https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6) | Ontario - Remote / Remote |
+|  | OpenAI | [Risk Discovery Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015) | San Francisco / New York City / Seattle / Washington, DC / Remote |
 |  | OpenAI | [Sales Compensation Operations Analyst](https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15) | US - Remote / Remote |
 |  | OpenAI | [Software Engineer, Applied Emerging Talent (2027)](https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511) | San Francisco / Remote |
 |  | OpenAI | [Technical Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5) | San Francisco / Remote |
@@ -211,6 +209,7 @@ Last checked: 2026-12-04 05:52:32 UTC
 |  | Ramp | [Sales Development Representative, SMB](https://jobs.ashbyhq.com/ramp/60d6aef5-b60d-4163-82b7-00bad89c6d3f) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Sales Development Representative, Strategic Accounts](https://jobs.ashbyhq.com/ramp/7c55aa7c-90a5-46af-9ce7-134fbf370284) | New York, NY (HQ) / Remote |
 |  | Ramp | [University Grad / Customer Experience Associate](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Remote |
+|  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
@@ -246,34 +245,34 @@ Last checked: 2026-12-04 05:52:32 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 205 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 647 | 10 | OK |
-| Stripe | 761 | 6 | OK |
-| Datadog | 387 | 5 | OK |
-| Palantir | 304 | 17 | OK |
+| Anthropic | 652 | 10 | OK |
+| Stripe | 758 | 6 | OK |
+| Datadog | 390 | 5 | OK |
+| Palantir | 303 | 17 | OK |
 | Ramp | 179 | 16 | OK |
-| iCapital | 222 | 10 | OK |
+| iCapital | 224 | 10 | OK |
 | AlphaSights | 67 | 13 | OK |
-| Jane Street | 221 | 6 | OK |
+| Jane Street | 222 | 6 | OK |
 | Schonfeld | 64 | 4 | OK |
 | Robinhood | 179 | 0 | OK |
 | SoFi | 57 | 0 | OK |
-| Affirm | 214 | 12 | OK |
+| Affirm | 217 | 12 | OK |
 | Brex | 267 | 5 | OK |
 | Betterment | 21 | 3 | OK |
 | Clear Street | 29 | 5 | OK |
 | Scale AI | 162 | 1 | OK |
 | Dataiku | 17 | 0 | OK |
-| MongoDB | 428 | 3 | OK |
+| MongoDB | 427 | 3 | OK |
 | Oscar Health | 176 | 7 | OK |
 | The Trade Desk | 140 | 2 | OK |
 | Guidepoint | 108 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 23 | 2 | OK |
-| OpenAI | 885 | 28 | OK |
+| OpenAI | 886 | 27 | OK |
 | Perplexity | 143 | 2 | OK |
-| Notion | 177 | 9 | OK |
+| Notion | 176 | 9 | OK |
 | Harvey | 372 | 20 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 113 | 5 | OK |
-| Vanta | 56 | 3 | OK |
+| Vanta | 57 | 3 | OK |
