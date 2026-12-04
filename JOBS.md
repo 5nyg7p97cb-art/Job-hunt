@@ -1,23 +1,27 @@
 # Entry-level openings
 
-Last checked: 2026-12-04 14:42:05 UTC
+Last checked: 2026-12-04 22:27:49 UTC
 
-220 matching roles open. ð = found in the latest run.
+226 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
+| ð | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
+| ð | OpenAI | [Strategic Intelligence Analyst, Model Behavior and Alignment](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) | San Francisco / New York City / Washington, DC / Remote |
+| ð | OpenAI | [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) | San Francisco / New York City / Washington, DC / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
 |  | Affirm | [Internal Auditor I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
-|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181185003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
+|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
 |  | AlphaSights | [Associate Legal Counsel](https://www.alphasights.com/careers/open-roles?gh_jid=8029313) | New York |
 |  | AlphaSights | [Associate, Client Service, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7785340) | New York |
@@ -160,9 +164,10 @@ Last checked: 2026-12-04 14:42:05 UTC
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
-|  | Oscar Health | [Operations Analyst, Plan Loading](https://oscarhealth.com/careers/jobs?gh_jid=8286491) | Remote |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
 |  | Palantir | [Compliance Analyst](https://jobs.lever.co/palantir/c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6) | New York, NY |
 |  | Palantir | [Forward Deployed Software Engineer, New Grad - Commercial](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728) | New York, NY |
@@ -212,6 +217,7 @@ Last checked: 2026-12-04 14:42:05 UTC
 |  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
+|  | Schonfeld | [Market Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/7843959) | New York, New York, United States |
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
 |  | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | Miami, Florida, United States; New York, New York, United States |
 |  | Stripe | [AMER Data Analyst - Sales Strategy and Operations](https://stripe.com/jobs/search?gh_jid=8354566) | Chicago, US Remote, SF, NYC, Seattle |
@@ -243,36 +249,36 @@ Last checked: 2026-12-04 14:42:05 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 205 | 10 | OK |
+| Point72 | 206 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 652 | 10 | OK |
-| Stripe | 758 | 6 | OK |
-| Datadog | 390 | 5 | OK |
-| Palantir | 303 | 17 | OK |
-| Ramp | 179 | 16 | OK |
+| Anthropic | 662 | 10 | OK |
+| Stripe | 750 | 6 | OK |
+| Datadog | 391 | 5 | OK |
+| Palantir | 302 | 17 | OK |
+| Ramp | 180 | 16 | OK |
 | iCapital | 224 | 10 | OK |
 | AlphaSights | 67 | 13 | OK |
-| Jane Street | 222 | 6 | OK |
-| Schonfeld | 64 | 4 | OK |
-| Robinhood | 179 | 0 | OK |
-| SoFi | 57 | 0 | OK |
-| Affirm | 217 | 12 | OK |
-| Brex | 267 | 5 | OK |
-| Betterment | 21 | 3 | OK |
+| Jane Street | 223 | 6 | OK |
+| Schonfeld | 66 | 5 | OK |
+| Robinhood | 180 | 0 | OK |
+| SoFi | 58 | 0 | OK |
+| Affirm | 226 | 14 | OK |
+| Brex | 262 | 5 | OK |
+| Betterment | 20 | 3 | OK |
 | Clear Street | 29 | 5 | OK |
-| Scale AI | 162 | 1 | OK |
+| Scale AI | 161 | 1 | OK |
 | Dataiku | 17 | 0 | OK |
-| MongoDB | 427 | 3 | OK |
-| Oscar Health | 176 | 7 | OK |
-| The Trade Desk | 140 | 2 | OK |
+| MongoDB | 433 | 3 | OK |
+| Oscar Health | 177 | 8 | OK |
+| The Trade Desk | 143 | 2 | OK |
 | Guidepoint | 108 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 23 | 2 | OK |
-| OpenAI | 886 | 27 | OK |
+| OpenAI | 883 | 29 | OK |
 | Perplexity | 143 | 2 | OK |
 | Notion | 176 | 9 | OK |
-| Harvey | 372 | 20 | OK |
+| Harvey | 366 | 20 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 113 | 5 | OK |
-| Vanta | 57 | 3 | OK |
+| Vanta | 56 | 3 | OK |
