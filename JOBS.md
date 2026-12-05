@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-05 13:14:35 UTC
+Last checked: 2026-12-05 21:28:57 UTC
 
 228 matching roles open. ð = found in the latest run.
 
@@ -12,12 +12,12 @@ Last checked: 2026-12-05 13:14:35 UTC
 |  | Affirm | [Internal Auditor I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181185003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
-|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181185003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
+|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
@@ -253,7 +253,7 @@ Last checked: 2026-12-05 13:14:35 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 206 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 668 | 12 | OK |
+| Anthropic | 667 | 12 | OK |
 | Stripe | 750 | 6 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 302 | 17 | OK |
@@ -262,10 +262,10 @@ Last checked: 2026-12-05 13:14:35 UTC
 | AlphaSights | 67 | 13 | OK |
 | Jane Street | 223 | 6 | OK |
 | Schonfeld | 66 | 5 | OK |
-| Robinhood | 182 | 0 | OK |
+| Robinhood | 181 | 0 | OK |
 | SoFi | 58 | 0 | OK |
 | Affirm | 226 | 14 | OK |
-| Brex | 262 | 5 | OK |
+| Brex | 260 | 5 | OK |
 | Betterment | 20 | 3 | OK |
 | Clear Street | 29 | 5 | OK |
 | Scale AI | 160 | 1 | OK |
@@ -279,7 +279,7 @@ Last checked: 2026-12-05 13:14:35 UTC
 | OpenAI | 884 | 29 | OK |
 | Perplexity | 143 | 2 | OK |
 | Notion | 177 | 9 | OK |
-| Harvey | 367 | 20 | OK |
+| Harvey | 366 | 20 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 113 | 5 | OK |
