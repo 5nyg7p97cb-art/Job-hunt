@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-07 02:03:20 UTC
+Last checked: 2026-12-07 11:27:46 UTC
 
 228 matching roles open. ð = found in the latest run.
 
@@ -12,14 +12,14 @@ Last checked: 2026-12-07 02:03:20 UTC
 |  | Affirm | [Internal Auditor I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181185003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
+|  | Affirm | [Software Engineer I, Backend (Continuous Delivery)](https://job-boards.greenhouse.io/affirm/jobs/8181183003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
 |  | AlphaSights | [Associate Legal Counsel](https://www.alphasights.com/careers/open-roles?gh_jid=8029313) | New York |
 |  | AlphaSights | [Associate, Client Service, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7785340) | New York |
@@ -239,7 +239,6 @@ Last checked: 2026-12-07 02:03:20 UTC
 
 - BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
-- Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
 
@@ -250,12 +249,12 @@ Last checked: 2026-12-07 02:03:20 UTC
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
-| Blackstone (Campus) | â | â | FAILED |
-| Point72 | 206 | 10 | OK |
+| Blackstone (Campus) | 15 | 0 | OK |
+| Point72 | 207 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 666 | 12 | OK |
-| Stripe | 751 | 6 | OK |
-| Datadog | 391 | 5 | OK |
+| Anthropic | 671 | 12 | OK |
+| Stripe | 749 | 6 | OK |
+| Datadog | 390 | 5 | OK |
 | Palantir | 302 | 17 | OK |
 | Ramp | 185 | 16 | OK |
 | iCapital | 224 | 10 | OK |
@@ -265,21 +264,21 @@ Last checked: 2026-12-07 02:03:20 UTC
 | Robinhood | 179 | 0 | OK |
 | SoFi | 58 | 0 | OK |
 | Affirm | 226 | 14 | OK |
-| Brex | 260 | 5 | OK |
+| Brex | 258 | 5 | OK |
 | Betterment | 20 | 3 | OK |
 | Clear Street | 29 | 5 | OK |
 | Scale AI | 160 | 1 | OK |
 | Dataiku | 17 | 0 | OK |
-| MongoDB | 432 | 3 | OK |
+| MongoDB | 429 | 3 | OK |
 | Oscar Health | 181 | 8 | OK |
 | The Trade Desk | 143 | 2 | OK |
 | Guidepoint | 108 | 6 | OK |
-| Gusto | 84 | 1 | OK |
+| Gusto | 86 | 1 | OK |
 | Flatiron Health | 25 | 2 | OK |
-| OpenAI | 884 | 29 | OK |
-| Perplexity | 143 | 2 | OK |
+| OpenAI | 887 | 29 | OK |
+| Perplexity | 142 | 2 | OK |
 | Notion | 177 | 9 | OK |
-| Harvey | 369 | 20 | OK |
+| Harvey | 368 | 20 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 112 | 5 | OK |
