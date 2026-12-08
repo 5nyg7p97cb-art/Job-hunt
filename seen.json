@@ -159,6 +159,7 @@
 "gh-affirm-8201471003",
 "gh-affirm-8205833003",
 "gh-affirm-8206173003",
+"gh-affirm-8208526003",
 "gh-affirm-8221921003",
 "gh-affirm-8222697003",
 "gh-affirm-8222698003",
@@ -176,6 +177,7 @@
 "gh-alphasights-8029313",
 "gh-alphasights-8179804",
 "gh-alphasights-8383826",
+"gh-anthropic-5041174008",
 "gh-anthropic-5137183008",
 "gh-anthropic-5311149008",
 "gh-anthropic-5311159008",
@@ -329,6 +331,7 @@
 "gh-oscar-8394175",
 "gh-oscar-8412428",
 "gh-oscar-8414717",
+"gh-oscar-8447030",
 "gh-point72-7297616002",
 "gh-point72-7297622002",
 "gh-point72-7605647002",
@@ -374,6 +377,7 @@
 "gh-stripe-8375966",
 "gh-stripe-8376777",
 "gh-stripe-8397987",
+"gh-stripe-8404120",
 "gh-thetradedesk-4682475007",
 "gh-thetradedesk-5073919007",
 "gh-thetradedesk-5082193007",
@@ -420,6 +424,7 @@
 ],
 "failing": [
 "BlackRock",
-"Blackstone"
+"Blackstone",
+"Blackstone (Campus)"
 ]
 }
