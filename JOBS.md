@@ -1,11 +1,13 @@
 # Entry-level openings
 
-Last checked: 2026-12-09 07:54:40 UTC
+Last checked: 2026-12-09 23:23:26 UTC
 
-224 matching roles open. ð = found in the latest run.
+225 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Bilt | [Performance Marketing Analyst](https://jobs.gem.com/bilt/am9icG9zdDoSTcbzrAy7xUnb1043X83d) | New York, United States / New York |
+| ð | iCapital | [Investor Relations - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738689002) | New York, New York, United States |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -13,12 +15,12 @@ Last checked: 2026-12-09 07:54:40 UTC
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Edge Traffic)](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
+|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
 |  | AlphaSights | [Associate Legal Counsel](https://www.alphasights.com/careers/open-roles?gh_jid=8029313) | New York |
 |  | AlphaSights | [Associate, Client Service, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7785340) | New York |
@@ -160,8 +162,8 @@ Last checked: 2026-12-09 07:54:40 UTC
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
@@ -183,7 +185,6 @@ Last checked: 2026-12-09 07:54:40 UTC
 |  | Palantir | [Software Engineer, New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | New York, NY |
 |  | Palantir | [Supply Chain Security Analyst](https://jobs.lever.co/palantir/7600fb76-e25e-418c-bf83-d2b1444f2dc6) | New York, NY |
 |  | Palantir | [Talent Coordinator](https://jobs.lever.co/palantir/4186c7e2-1fc4-4049-81fb-fa98efb9d1de) | New York, NY |
-|  | Perplexity | [Recruiting Coordinator](https://jobs.ashbyhq.com/Perplexity/ed4fb057-3f06-419a-8bb2-9c98f370d477) | San Francisco / New York City |
 |  | Perplexity | [University Recruiter](https://jobs.ashbyhq.com/Perplexity/9ffca709-f4e1-40e7-81bf-270ff73c7a50) | San Francisco / New York City |
 |  | Point72 | [Credit Research Analyst, Global Macro](https://boards.greenhouse.io/point72/jobs/7605647002?gh_jid=7605647002) | New York |
 |  | Point72 | [Data Sourcing & Strategy Operations Analyst](https://boards.greenhouse.io/point72/jobs/8888064002?gh_jid=8888064002) | New York, NY |
@@ -241,7 +242,7 @@ Last checked: 2026-12-09 07:54:40 UTC
 
 | Company | Open roles | Matching roles | Status |
 |---|---:|---:|---|
-| Bilt | 31 | 6 | OK |
+| Bilt | 32 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
@@ -249,34 +250,34 @@ Last checked: 2026-12-09 07:54:40 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 681 | 14 | OK |
-| Stripe | 738 | 7 | OK |
-| Datadog | 395 | 4 | OK |
-| Palantir | 308 | 17 | OK |
+| Anthropic | 684 | 14 | OK |
+| Stripe | 739 | 7 | OK |
+| Datadog | 390 | 4 | OK |
+| Palantir | 309 | 17 | OK |
 | Ramp | 187 | 16 | OK |
-| iCapital | 228 | 11 | OK |
+| iCapital | 230 | 12 | OK |
 | AlphaSights | 67 | 13 | OK |
-| Jane Street | 223 | 6 | OK |
+| Jane Street | 222 | 6 | OK |
 | Schonfeld | 64 | 5 | OK |
-| Robinhood | 180 | 0 | OK |
+| Robinhood | 184 | 0 | OK |
 | SoFi | 60 | 0 | OK |
-| Affirm | 225 | 13 | OK |
-| Brex | 264 | 5 | OK |
+| Affirm | 223 | 13 | OK |
+| Brex | 268 | 5 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 27 | 5 | OK |
-| Scale AI | 160 | 1 | OK |
-| Dataiku | 22 | 1 | OK |
-| MongoDB | 432 | 3 | OK |
-| Oscar Health | 167 | 10 | OK |
-| The Trade Desk | 144 | 2 | OK |
-| Guidepoint | 109 | 6 | OK |
-| Gusto | 81 | 1 | OK |
+| Scale AI | 161 | 1 | OK |
+| Dataiku | 21 | 1 | OK |
+| MongoDB | 441 | 3 | OK |
+| Oscar Health | 163 | 10 | OK |
+| The Trade Desk | 148 | 2 | OK |
+| Guidepoint | 110 | 6 | OK |
+| Gusto | 80 | 1 | OK |
 | Flatiron Health | 27 | 2 | OK |
-| OpenAI | 881 | 28 | OK |
-| Perplexity | 146 | 2 | OK |
-| Notion | 172 | 9 | OK |
-| Harvey | 349 | 14 | OK |
-| Kalshi | 41 | 2 | OK |
+| OpenAI | 878 | 28 | OK |
+| Perplexity | 146 | 1 | OK |
+| Notion | 171 | 9 | OK |
+| Harvey | 351 | 14 | OK |
+| Kalshi | 42 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 109 | 3 | OK |
-| Vanta | 47 | 3 | OK |
+| Cohere | 110 | 3 | OK |
+| Vanta | 49 | 3 | OK |
