@@ -1,13 +1,13 @@
 # Entry-level openings
 
-Last checked: 2026-12-09 23:23:26 UTC
+Last checked: 2026-12-10 11:32:58 UTC
 
-225 matching roles open. ð = found in the latest run.
+228 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Bilt | [Performance Marketing Analyst](https://jobs.gem.com/bilt/am9icG9zdDoSTcbzrAy7xUnb1043X83d) | New York, United States / New York |
-| ð | iCapital | [Investor Relations - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738689002) | New York, New York, United States |
+| ð | Anthropic | [Safeguards Enforcement Analyst, Conventional Weapons](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+| ð | OpenAI | [Enterprise Account Associate - EMEA](https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e) | London, UK / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -17,10 +17,11 @@ Last checked: 2026-12-09 23:23:26 UTC
 |  | Affirm | [Software Engineer I, Backend (Edge Traffic)](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
+|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
+|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
+|  | Affirm | [Software Engineer, Early Career (NYC)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, New York, United States |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
 |  | AlphaSights | [Associate Legal Counsel](https://www.alphasights.com/careers/open-roles?gh_jid=8029313) | New York |
 |  | AlphaSights | [Associate, Client Service, 2027](https://www.alphasights.com/careers/open-roles?gh_jid=7785340) | New York |
@@ -53,6 +54,7 @@ Last checked: 2026-12-09 23:23:26 UTC
 |  | Betterment | [Compliance Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8327765&gh_jid=8327765) | Betterment HQ - New York City |
 |  | Bilt | [Back End Engineer (All Levels)](https://jobs.gem.com/bilt/am9icG9zdDqaZ6Eb1hZZ8_pRooaUHvdo) | New York, United States / New York |
 |  | Bilt | [Onboarding Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDpTiNGt7KgS904pAIJqZTXB) | New York, United States / New York |
+|  | Bilt | [Performance Marketing Analyst](https://jobs.gem.com/bilt/am9icG9zdDoSTcbzrAy7xUnb1043X83d) | New York, United States / New York |
 |  | Bilt | [Product Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDomdgsgAMh6F4vcm7KhuGLN) | New York, United States / New York |
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
@@ -105,6 +107,7 @@ Last checked: 2026-12-09 23:23:26 UTC
 |  | iCapital | [Corporate Finance, Revenue Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002) | New York, New York, United States |
 |  | iCapital | [Executive Assistant - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002) | New York, New York, United States |
 |  | iCapital | [Investment Strategy - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8766868002) | New York, New York, United States |
+|  | iCapital | [Investor Relations - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738689002) | New York, New York, United States |
 |  | iCapital | [Legal Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931989002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8729940002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance, AML - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8875456002) | New York, New York, United States |
@@ -250,33 +253,33 @@ Last checked: 2026-12-09 23:23:26 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 684 | 14 | OK |
-| Stripe | 739 | 7 | OK |
-| Datadog | 390 | 4 | OK |
+| Anthropic | 690 | 15 | OK |
+| Stripe | 738 | 7 | OK |
+| Datadog | 388 | 4 | OK |
 | Palantir | 309 | 17 | OK |
-| Ramp | 187 | 16 | OK |
-| iCapital | 230 | 12 | OK |
+| Ramp | 188 | 16 | OK |
+| iCapital | 229 | 12 | OK |
 | AlphaSights | 67 | 13 | OK |
 | Jane Street | 222 | 6 | OK |
 | Schonfeld | 64 | 5 | OK |
 | Robinhood | 184 | 0 | OK |
 | SoFi | 60 | 0 | OK |
-| Affirm | 223 | 13 | OK |
-| Brex | 268 | 5 | OK |
+| Affirm | 226 | 14 | OK |
+| Brex | 271 | 5 | OK |
 | Betterment | 19 | 3 | OK |
-| Clear Street | 27 | 5 | OK |
+| Clear Street | 26 | 5 | OK |
 | Scale AI | 161 | 1 | OK |
 | Dataiku | 21 | 1 | OK |
-| MongoDB | 441 | 3 | OK |
-| Oscar Health | 163 | 10 | OK |
-| The Trade Desk | 148 | 2 | OK |
-| Guidepoint | 110 | 6 | OK |
+| MongoDB | 442 | 3 | OK |
+| Oscar Health | 164 | 10 | OK |
+| The Trade Desk | 146 | 2 | OK |
+| Guidepoint | 109 | 6 | OK |
 | Gusto | 80 | 1 | OK |
 | Flatiron Health | 27 | 2 | OK |
-| OpenAI | 878 | 28 | OK |
+| OpenAI | 883 | 29 | OK |
 | Perplexity | 146 | 1 | OK |
-| Notion | 171 | 9 | OK |
-| Harvey | 351 | 14 | OK |
+| Notion | 170 | 9 | OK |
+| Harvey | 349 | 14 | OK |
 | Kalshi | 42 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 110 | 3 | OK |
