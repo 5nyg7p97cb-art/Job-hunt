@@ -10,6 +10,7 @@
 "ab-cohere-dbe76343-a8ae-445c-b2f9-c5a304d54f6a",
 "ab-cohere-e0c52579-05a3-4a54-b960-258cf67eb81e",
 "ab-cohere-e824f0bd-72e6-4a9b-aecb-e604e3ca8ac2",
+"ab-cohere-f483b800-eff5-4f3f-a4e2-3d344b972a29",
 "ab-cohere-f959be10-be25-4918-bcf3-39e1a83d2957",
 "ab-harvey-08d3d70d-80a6-429d-8a27-d5efd41372f5",
 "ab-harvey-0a8ca756-7d41-46cc-8cde-960af47658b2",
@@ -211,6 +212,7 @@
 "gh-anthropic-5498587008",
 "gh-anthropic-5503213008",
 "gh-anthropic-5503554008",
+"gh-anthropic-5507727008",
 "gh-betterment-8144052",
 "gh-betterment-8154486",
 "gh-betterment-8195434",
@@ -223,6 +225,7 @@
 "gh-brex-8950667002",
 "gh-brex-8957623002",
 "gh-brex-8960878002",
+"gh-brex-8983321002",
 "gh-clearstreet-7557381",
 "gh-clearstreet-7561417",
 "gh-clearstreet-8168021",
@@ -304,6 +307,7 @@
 "gh-mongodb-8328622",
 "gh-mongodb-8359939",
 "gh-mongodb-8372135",
+"gh-mongodb-8400945",
 "gh-mongodb-8462952",
 "gh-oscar-7914958",
 "gh-oscar-8011066",
@@ -344,6 +348,7 @@
 "gh-oscar-8414717",
 "gh-oscar-8447030",
 "gh-oscar-8448647",
+"gh-oscar-8448651",
 "gh-point72-7297616002",
 "gh-point72-7297622002",
 "gh-point72-7605647002",
@@ -434,9 +439,5 @@
 "wd-blackstone-/job/New-York/XMLNAME-2026-Portfolio-Management-Program_43989",
 "wd-blackstone-/job/New-York/XMLNAME-2027-Blackstone-Real-Estate-Acquisitions-Analyst_45626"
 ],
-"failing": [
-"BlackRock",
-"Blackstone",
-"Blackstone (Campus)"
-]
+"failing": []
 }
