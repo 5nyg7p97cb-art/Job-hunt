@@ -1,13 +1,15 @@
 # Entry-level openings
 
-Last checked: 2026-12-10 11:32:58 UTC
+Last checked: 2026-12-11 04:44:21 UTC
 
-228 matching roles open. ð = found in the latest run.
+222 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Anthropic | [Safeguards Enforcement Analyst, Conventional Weapons](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| ð | OpenAI | [Enterprise Account Associate - EMEA](https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e) | London, UK / Remote |
+| ð | Cohere | [Business Development Representative](https://jobs.ashbyhq.com/cohere/0a177813-45f4-4c72-82f5-50ffe69af39d) | Paris / Remote |
+| ð | Flatiron Health | [Associate, Marketing Operations (contract)](https://flatiron.com/careers/open-positions/job?gh_jid=8179664) | NY office |
+| ð | Gusto | [Future Opportunities: Early Career Sales Talent](https://job-boards.greenhouse.io/gusto/jobs/8001931) | Atlanta, GA - Remote; Denver, CO - Hybrid |
+| ð | OpenAI | [Marketing Coordinator, TBPN](https://jobs.ashbyhq.com/openai/87e74756-24cf-44c7-b850-cebc6c6022ea) | San Francisco / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -15,12 +17,6 @@ Last checked: 2026-12-10 11:32:58 UTC
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Edge Traffic)](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Remote US |
-|  | Affirm | [Software Engineer I, Backend (Streaming Infra)](https://job-boards.greenhouse.io/affirm/jobs/8201471003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8196691003) | Remote Canada |
-|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017340003) | Remote US |
-|  | Affirm | [Software Engineer I, Fullstack (Search)](https://job-boards.greenhouse.io/affirm/jobs/8017342003) | Remote Canada |
 |  | Affirm | [Software Engineer, Early Career (NYC)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) | New York, New York, United States |
 |  | AlphaSights | [Analyst, Surveys](https://www.alphasights.com/careers/open-roles?gh_jid=8383826) | New York |
 |  | AlphaSights | [Associate Legal Counsel](https://www.alphasights.com/careers/open-roles?gh_jid=8029313) | New York |
@@ -41,10 +37,10 @@ Last checked: 2026-12-10 11:32:58 UTC
 |  | Anthropic | [Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) | San Francisco, CA / New York City, NY; Seattle, WA |
 |  | Anthropic | [Protective Intelligence Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5422952008) | San Francisco, CA / New York City, NY / Washington, DC |
-|  | Anthropic | [Recruiting Coordinator [contract]](https://job-boards.greenhouse.io/anthropic/jobs/5041174008) | Remote-Friendly, United States |
 |  | Anthropic | [Safeguards Enforcement Analyst, Access Controls & Identity](https://job-boards.greenhouse.io/anthropic/jobs/5319626008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, CBRNE Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Child Safety Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498587008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Conventional Weapons](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Cyber Harm](https://job-boards.greenhouse.io/anthropic/jobs/5311159008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Elections](https://job-boards.greenhouse.io/anthropic/jobs/5503213008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
@@ -59,7 +55,6 @@ Last checked: 2026-12-10 11:32:58 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
-|  | Brex | [Analyst, Banking Operations (Domestic)](https://www.brex.com/careers/8924533002?gh_jid=8924533002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
 |  | Brex | [Fraud Strategy Associate](https://www.brex.com/careers/8907584002?gh_jid=8907584002) | New York, New York, United States |
@@ -140,6 +135,7 @@ Last checked: 2026-12-10 11:32:58 UTC
 |  | OpenAI | [Account Associate - Singapore (Bahasa-speaking)](https://jobs.ashbyhq.com/openai/1da72072-cf6e-4f5c-acbf-d4f2a2a74612) | Singapore / Remote |
 |  | OpenAI | [Account Associate - Singapore (Mandarin-speaking)](https://jobs.ashbyhq.com/openai/974fff14-f2d7-4a99-8740-eb8dc5300d82) | Singapore / Remote |
 |  | OpenAI | [Account Associate, Japan](https://jobs.ashbyhq.com/openai/2f3f416d-cc2a-4836-bcff-daee80c94e95) | Tokyo, Japan / Remote |
+|  | OpenAI | [Enterprise Account Associate - EMEA](https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e) | London, UK / Remote |
 |  | OpenAI | [Enterprise Account Associate - EMEA (German Speaking)](https://jobs.ashbyhq.com/openai/6c88bfaa-7f1b-4175-82f1-6d484a516ca8) | Dublin, Ireland / Remote |
 |  | OpenAI | [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) | San Francisco / Remote |
 |  | OpenAI | [Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3) | San Francisco / Remote |
@@ -224,11 +220,9 @@ Last checked: 2026-12-10 11:32:58 UTC
 |  | Stripe | [AMER Data Analyst - Sales Strategy and Operations](https://stripe.com/jobs/search?gh_jid=8354566) | Chicago, US Remote, SF, NYC, Seattle |
 |  | Stripe | [Accounts Receivable Analyst](https://stripe.com/jobs/search?gh_jid=8375966) | SEA, NYC |
 |  | Stripe | [Finance & Strategy Analyst](https://stripe.com/jobs/search?gh_jid=8397987) | SEA, SF, NYC, CHI |
-|  | Stripe | [Recruiting Business Operations Analyst](https://stripe.com/jobs/search?gh_jid=8404120) | US-Remote, Chicago, Atlanta |
-|  | Stripe | [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=7230921) | Chicago, Atlanta, US-Remote, Toro |
-|  | Stripe | [Risk Operations Analyst - Restricted Business Operations](https://stripe.com/jobs/search?gh_jid=8175824) | Chicago, Atlanta, US-Remote, Toro |
+|  | Stripe | [Recruiting Biz Ops - Business Analyst](https://stripe.com/jobs/search?gh_jid=8404120) | US-Remote, Chicago, Atlanta |
+|  | Stripe | [Risk Operations Analyst](https://stripe.com/jobs/search?gh_jid=8175824) | Chicago, Atlanta, US-Remote, Toro |
 |  | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | San Francisco, Seattle, New York |
-|  | The Trade Desk | [Associate General Counsel, Commercial CTV & Advertising](https://job-boards.greenhouse.io/thetradedesk/jobs/4682475007) | Chicago; Irvine; Los Angeles; New York; San Francisco; San Jose |
 |  | The Trade Desk | [Associate General Counsel, Product & Privacy](https://job-boards.greenhouse.io/thetradedesk/jobs/5154942007) | Chicago; Irvine; Los Angeles; New York; San Francisco; San Jose |
 |  | Unify | [Sales Development Representative](https://jobs.ashbyhq.com/unify/9ba552ad-dc0c-44ce-be05-b28c12b27018) | San Francisco Office / New York Office |
 |  | Vanta | [Business Development Representative [French Fluency]](https://jobs.ashbyhq.com/vanta/10098ac6-b0c1-4ba6-9903-6c5ebe85fe1e) | Dublin, Ireland / Remote |
@@ -251,36 +245,36 @@ Last checked: 2026-12-10 11:32:58 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 200 | 10 | OK |
+| Point72 | 199 | 10 | OK |
 | General Atlantic | 12 | 1 | OK |
-| Anthropic | 690 | 15 | OK |
-| Stripe | 738 | 7 | OK |
-| Datadog | 388 | 4 | OK |
+| Anthropic | 706 | 14 | OK |
+| Stripe | 726 | 6 | OK |
+| Datadog | 383 | 4 | OK |
 | Palantir | 309 | 17 | OK |
-| Ramp | 188 | 16 | OK |
-| iCapital | 229 | 12 | OK |
-| AlphaSights | 67 | 13 | OK |
+| Ramp | 185 | 16 | OK |
+| iCapital | 227 | 12 | OK |
+| AlphaSights | 68 | 13 | OK |
 | Jane Street | 222 | 6 | OK |
 | Schonfeld | 64 | 5 | OK |
-| Robinhood | 184 | 0 | OK |
-| SoFi | 60 | 0 | OK |
-| Affirm | 226 | 14 | OK |
-| Brex | 271 | 5 | OK |
+| Robinhood | 188 | 0 | OK |
+| SoFi | 58 | 0 | OK |
+| Affirm | 220 | 8 | OK |
+| Brex | 278 | 4 | OK |
 | Betterment | 19 | 3 | OK |
-| Clear Street | 26 | 5 | OK |
+| Clear Street | 27 | 5 | OK |
 | Scale AI | 161 | 1 | OK |
-| Dataiku | 21 | 1 | OK |
-| MongoDB | 442 | 3 | OK |
-| Oscar Health | 164 | 10 | OK |
-| The Trade Desk | 146 | 2 | OK |
+| Dataiku | 29 | 1 | OK |
+| MongoDB | 440 | 3 | OK |
+| Oscar Health | 163 | 10 | OK |
+| The Trade Desk | 145 | 1 | OK |
 | Guidepoint | 109 | 6 | OK |
-| Gusto | 80 | 1 | OK |
-| Flatiron Health | 27 | 2 | OK |
-| OpenAI | 883 | 29 | OK |
+| Gusto | 84 | 2 | OK |
+| Flatiron Health | 28 | 3 | OK |
+| OpenAI | 902 | 30 | OK |
 | Perplexity | 146 | 1 | OK |
-| Notion | 170 | 9 | OK |
-| Harvey | 349 | 14 | OK |
+| Notion | 172 | 9 | OK |
+| Harvey | 343 | 14 | OK |
 | Kalshi | 42 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 110 | 3 | OK |
-| Vanta | 49 | 3 | OK |
+| Cohere | 110 | 4 | OK |
+| Vanta | 50 | 3 | OK |
