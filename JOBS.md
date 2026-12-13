@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-13 04:19:20 UTC
+Last checked: 2026-12-13 19:29:11 UTC
 
 225 matching roles open. ð = found in the latest run.
 
@@ -163,8 +163,8 @@ Last checked: 2026-12-13 04:19:20 UTC
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
@@ -251,7 +251,7 @@ Last checked: 2026-12-13 04:19:20 UTC
 | Point72 | 199 | 10 | OK |
 | General Atlantic | 14 | 1 | OK |
 | Anthropic | 718 | 16 | OK |
-| Stripe | 732 | 6 | OK |
+| Stripe | 731 | 6 | OK |
 | Datadog | 405 | 4 | OK |
 | Palantir | 309 | 17 | OK |
 | Ramp | 185 | 16 | OK |
@@ -259,10 +259,10 @@ Last checked: 2026-12-13 04:19:20 UTC
 | AlphaSights | 68 | 13 | OK |
 | Jane Street | 220 | 6 | OK |
 | Schonfeld | 64 | 5 | OK |
-| Robinhood | 188 | 0 | OK |
+| Robinhood | 187 | 0 | OK |
 | SoFi | 60 | 0 | OK |
 | Affirm | 222 | 8 | OK |
-| Brex | 285 | 5 | OK |
+| Brex | 288 | 5 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 27 | 5 | OK |
 | Scale AI | 162 | 1 | OK |
@@ -276,7 +276,7 @@ Last checked: 2026-12-13 04:19:20 UTC
 | OpenAI | 904 | 30 | OK |
 | Perplexity | 146 | 1 | OK |
 | Notion | 172 | 9 | OK |
-| Harvey | 337 | 14 | OK |
+| Harvey | 335 | 14 | OK |
 | Kalshi | 45 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 117 | 5 | OK |
