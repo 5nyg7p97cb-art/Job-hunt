@@ -1,12 +1,11 @@
 # Entry-level openings
 
-Last checked: 2026-12-12 11:50:06 UTC
+Last checked: 2026-12-13 04:19:20 UTC
 
 225 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Anthropic | [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -41,6 +40,7 @@ Last checked: 2026-12-12 11:50:06 UTC
 |  | Anthropic | [Safeguards Enforcement Analyst, Conventional Weapons](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Cyber Harm](https://job-boards.greenhouse.io/anthropic/jobs/5311159008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Elections](https://job-boards.greenhouse.io/anthropic/jobs/5503213008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
@@ -163,8 +163,8 @@ Last checked: 2026-12-12 11:50:06 UTC
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
@@ -251,7 +251,7 @@ Last checked: 2026-12-12 11:50:06 UTC
 | Point72 | 199 | 10 | OK |
 | General Atlantic | 14 | 1 | OK |
 | Anthropic | 718 | 16 | OK |
-| Stripe | 734 | 6 | OK |
+| Stripe | 732 | 6 | OK |
 | Datadog | 405 | 4 | OK |
 | Palantir | 309 | 17 | OK |
 | Ramp | 185 | 16 | OK |
@@ -273,11 +273,11 @@ Last checked: 2026-12-12 11:50:06 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 85 | 2 | OK |
 | Flatiron Health | 14 | 3 | OK |
-| OpenAI | 905 | 30 | OK |
+| OpenAI | 904 | 30 | OK |
 | Perplexity | 146 | 1 | OK |
 | Notion | 172 | 9 | OK |
 | Harvey | 337 | 14 | OK |
 | Kalshi | 45 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 115 | 5 | OK |
+| Cohere | 117 | 5 | OK |
 | Vanta | 49 | 3 | OK |
