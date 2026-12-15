@@ -1,11 +1,14 @@
 # Entry-level openings
 
-Last checked: 2026-12-14 08:44:42 UTC
+Last checked: 2026-12-15 06:32:03 UTC
 
-231 matching roles open. ð = found in the latest run.
+228 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY |
+| ð | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59) | New York |
+| ð | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -33,7 +36,6 @@ Last checked: 2026-12-14 08:44:42 UTC
 |  | Anthropic | [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) | New York City, NY; San Francisco, CA; Washington, DC |
 |  | Anthropic | [Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) | San Francisco, CA / New York City, NY; Seattle, WA |
-|  | Anthropic | [Protective Intelligence Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5422952008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Access Controls & Identity](https://job-boards.greenhouse.io/anthropic/jobs/5319626008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, CBRNE Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Child Safety Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498587008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
@@ -53,12 +55,6 @@ Last checked: 2026-12-14 08:44:42 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
-|  | Blackstone | [AI Engineer, Analyst – Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) | New York |
-|  | Blackstone | [BXMA - Business & Financial Evaluation - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566) | New York |
-|  | Blackstone | [Blackstone Charitable Foundation, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246) | New York |
-|  | Blackstone | [Blackstone Private Wealth - Internal Sales, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5) | New York 601 Lex |
-|  | Blackstone | [Credit Secondaries Analyst - Strategic Partners](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3) | New York |
-|  | Blackstone | [Public Affairs, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Public-Affairs--Associate_43586) | New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -99,6 +95,8 @@ Last checked: 2026-12-14 08:44:42 UTC
 |  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/28b62bdc-3d36-47eb-980d-4f52455cc3f2) | Dallas / Remote |
 |  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/4d3751fa-6080-431c-a431-6ac85ce713a8) | Sydney / Remote |
 |  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
+|  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a) | Chicago / Remote |
+|  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/41e581a5-b5ee-47cb-94e5-6224f1559e4d) | Dallas / Remote |
 |  | Harvey | [Field Marketing Coordinator](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) | San Francisco / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
 |  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/b63348d7-af4f-4030-83d7-663b495bfacc) | San Francisco / Remote |
@@ -115,7 +113,6 @@ Last checked: 2026-12-14 08:44:42 UTC
 |  | iCapital | [Legal Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931989002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8729940002) | New York, New York, United States |
 |  | iCapital | [Structured Investments Operations - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8660767002) | New York, New York, United States |
-|  | Jane Street | [Accounting Coordinator](https://www.janestreet.com/join-jane-street/apply/8631912002?gh_jid=8631912002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Early Careers Partnerships & Initiatives](https://www.janestreet.com/join-jane-street/apply/8448713002?gh_jid=8448713002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Machine Learning and Quantitative Research](https://www.janestreet.com/join-jane-street/apply/8229056002?gh_jid=8229056002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Technology](https://www.janestreet.com/join-jane-street/apply/8345570002?gh_jid=8345570002) | New York, New York, United States |
@@ -171,8 +168,8 @@ Last checked: 2026-12-14 08:44:42 UTC
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
-|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
+|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -241,6 +238,7 @@ Last checked: 2026-12-14 08:44:42 UTC
 ## Boards that failed this run
 
 - BlackRock: HTTP Error 429: Too Many Requests
+- Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
@@ -251,38 +249,38 @@ Last checked: 2026-12-14 08:44:42 UTC
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
-| Blackstone | 21 | 6 | OK |
+| Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 198 | 10 | OK |
-| General Atlantic | 14 | 1 | OK |
-| Anthropic | 721 | 16 | OK |
-| Stripe | 730 | 6 | OK |
-| Datadog | 405 | 4 | OK |
-| Palantir | 309 | 17 | OK |
-| Ramp | 185 | 16 | OK |
-| iCapital | 227 | 10 | OK |
-| AlphaSights | 68 | 13 | OK |
-| Jane Street | 220 | 6 | OK |
-| Schonfeld | 64 | 5 | OK |
-| Robinhood | 181 | 0 | OK |
-| SoFi | 60 | 0 | OK |
-| Affirm | 222 | 8 | OK |
-| Brex | 288 | 5 | OK |
+| Point72 | 197 | 10 | OK |
+| General Atlantic | 16 | 1 | OK |
+| Anthropic | 718 | 16 | OK |
+| Stripe | 734 | 7 | OK |
+| Datadog | 399 | 4 | OK |
+| Palantir | 310 | 17 | OK |
+| Ramp | 187 | 16 | OK |
+| iCapital | 219 | 10 | OK |
+| AlphaSights | 67 | 13 | OK |
+| Jane Street | 218 | 5 | OK |
+| Schonfeld | 63 | 5 | OK |
+| Robinhood | 187 | 0 | OK |
+| SoFi | 62 | 0 | OK |
+| Affirm | 218 | 8 | OK |
+| Brex | 280 | 5 | OK |
 | Betterment | 19 | 3 | OK |
-| Clear Street | 27 | 5 | OK |
-| Scale AI | 162 | 1 | OK |
-| Dataiku | 31 | 1 | OK |
+| Clear Street | 31 | 5 | OK |
+| Scale AI | 165 | 1 | OK |
+| Dataiku | 32 | 1 | OK |
 | MongoDB | 451 | 3 | OK |
-| Oscar Health | 168 | 11 | OK |
-| The Trade Desk | 146 | 1 | OK |
+| Oscar Health | 165 | 11 | OK |
+| The Trade Desk | 147 | 1 | OK |
 | Guidepoint | 109 | 6 | OK |
-| Gusto | 84 | 2 | OK |
-| Flatiron Health | 14 | 3 | OK |
-| OpenAI | 903 | 30 | OK |
+| Gusto | 85 | 2 | OK |
+| Flatiron Health | 15 | 3 | OK |
+| OpenAI | 905 | 30 | OK |
 | Perplexity | 147 | 1 | OK |
 | Notion | 171 | 9 | OK |
-| Harvey | 334 | 14 | OK |
-| Kalshi | 45 | 2 | OK |
+| Harvey | 342 | 17 | OK |
+| Kalshi | 44 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 118 | 5 | OK |
-| Vanta | 49 | 3 | OK |
+| Cohere | 114 | 5 | OK |
+| Vanta | 48 | 3 | OK |
