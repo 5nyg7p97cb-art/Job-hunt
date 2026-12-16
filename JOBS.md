@@ -1,11 +1,16 @@
 # Entry-level openings
 
-Last checked: 2026-12-16 14:13:15 UTC
+Last checked: 2026-12-16 22:19:53 UTC
 
-225 matching roles open. ð = found in the latest run.
+227 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Harvey | [Recruiting Coordinator, EMEA](https://jobs.ashbyhq.com/harvey/1303e364-9491-482c-b70f-7bc7f6c6a7e2) | London / Remote |
+| ð | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
+| ð | Ramp | [Sales Development Representative / New Grad](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL / Remote |
+| ð | Robinhood | [Associate Product Design](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) | New York, NY |
+| ð | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -117,7 +122,6 @@ Last checked: 2026-12-16 14:13:15 UTC
 |  | Kalshi | [Surveillance Analyst](https://jobs.ashbyhq.com/kalshi/48ec9ba9-63cb-49c3-8471-ab9a638d9702) | New York Office |
 |  | Kalshi | [Trading Systems Analyst](https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626) | New York Office |
 |  | MongoDB | [Compensation Analyst](https://www.mongodb.com/careers/job/?gh_jid=8400945) | Atlanta; Austin; Chicago; New York City; Philadelphia; Raleigh |
-|  | MongoDB | [Financial Analyst, P&T](https://www.mongodb.com/careers/job/?gh_jid=8462952) | New York City |
 |  | MongoDB | [Pricing & Monetization Associate](https://www.mongodb.com/careers/job/?gh_jid=8372135) | New York City |
 |  | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733) | Tokyo, Japan  / Remote |
 |  | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/759a9c5a-cdd6-4d05-8eaf-e78eabc34293) | Seoul, South Korea / Remote |
@@ -129,7 +133,6 @@ Last checked: 2026-12-16 14:13:15 UTC
 |  | Notion | [Recruiting Coordinator,  AMER](https://jobs.ashbyhq.com/notion/4f678608-f9f7-455d-b81c-9433ec974d0e) | San Francisco, California / New York, New York / Remote |
 |  | Notion | [Software Engineer, Early Career (AI)](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) | San Francisco, California / Remote |
 |  | Notion | [Software Engineer, New Grad (Dec 2026)](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) | San Francisco, California / Remote |
-|  | OpenAI | [2026 Data Center OpenHouse, Eastland, Texas](https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26) | US - Remote / Remote |
 |  | OpenAI | [Account Associate - Austin](https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829) | US - Remote / Remote |
 |  | OpenAI | [Account Associate - NYC](https://jobs.ashbyhq.com/openai/55f36629-8351-41d9-b2f5-3d63c5e26bf7) | New York City / Remote |
 |  | OpenAI | [Account Associate - Singapore](https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c) | Singapore / Remote |
@@ -197,7 +200,6 @@ Last checked: 2026-12-16 14:13:15 UTC
 |  | Point72 | [Quantitative Analyst, Structured Products Investment Team](https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002) | New York, NY |
 |  | Point72 | [Sector Analyst, MI-Data](https://boards.greenhouse.io/point72/jobs/7820104002?gh_jid=7820104002) | New York, NY |
 |  | Point72 | [Technical Business Analyst](https://boards.greenhouse.io/point72/jobs/8877421002?gh_jid=8877421002) | New York |
-|  | Point72 | [Trader/Quant Analyst](https://boards.greenhouse.io/point72/jobs/8375066002?gh_jid=8375066002) | Stamford, New York |
 |  | Ramp | [Associate, Deal Operations](https://jobs.ashbyhq.com/ramp/7e531974-caac-46a2-804e-c6c3140bfda4) | San Francisco, CA / Remote |
 |  | Ramp | [Associate, GTM Finance](https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Associate, GTM Operations](https://jobs.ashbyhq.com/ramp/b18f851e-8784-452f-9eb1-43b57e8c2871) | New York, NY (HQ) / San Francisco, CA / Remote |
@@ -205,6 +207,7 @@ Last checked: 2026-12-16 14:13:15 UTC
 |  | Ramp | [Customer Experience Associate](https://jobs.ashbyhq.com/ramp/d64609dd-c391-45a2-bfdb-c1bb34e8f93c) | New York, NY (HQ) / Remote (US) / Denver, CO / Miami, FL / Remote |
 |  | Ramp | [Customer Experience Associate (Evening Shift)](https://jobs.ashbyhq.com/ramp/40f43993-21e8-4db1-a9f4-7a3e6098a9ba) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Denver, CO / Miami, FL / Remote |
 |  | Ramp | [Customer Experience Associate - London](https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240) | London, UK / Remote |
+|  | Ramp | [Customer Experience Associate / New Grad](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Remote |
 |  | Ramp | [HRIS Analyst (Workday)](https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2) | New York, NY (HQ) / Remote |
 |  | Ramp | [KYB/AML Analyst, Sweden](https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f) | Stockholm, SWE / Remote |
 |  | Ramp | [Legal & Privacy Operations Associate](https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a) | New York, NY (HQ) / San Francisco, CA / Remote |
@@ -213,7 +216,6 @@ Last checked: 2026-12-16 14:13:15 UTC
 |  | Ramp | [Sales Development Representative / Public Sector](https://jobs.ashbyhq.com/ramp/6c1c3192-2508-4805-9dbb-08a4f581b44d) | New York, NY (HQ) / San Francisco, CA / Washington, D.C. / Remote |
 |  | Ramp | [Sales Development Representative / Strategic Accounts](https://jobs.ashbyhq.com/ramp/7c55aa7c-90a5-46af-9ce7-134fbf370284) | New York, NY (HQ) / Remote |
 |  | Ramp | [Sales Development Representative, Mid-Market](https://jobs.ashbyhq.com/ramp/83eec8f4-c37d-43c9-860b-27223eee3643) | New York, NY (HQ) / San Francisco, CA / Remote |
-|  | Ramp | [University Grad / Customer Experience Associate](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Remote |
 |  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
@@ -242,42 +244,42 @@ Last checked: 2026-12-16 14:13:15 UTC
 
 | Company | Open roles | Matching roles | Status |
 |---|---:|---:|---|
-| Bilt | 31 | 7 | OK |
+| Bilt | 30 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 197 | 10 | OK |
+| Point72 | 197 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 715 | 16 | OK |
-| Stripe | 735 | 6 | OK |
-| Datadog | 401 | 4 | OK |
-| Palantir | 311 | 17 | OK |
-| Ramp | 185 | 16 | OK |
-| iCapital | 222 | 9 | OK |
+| Anthropic | 716 | 16 | OK |
+| Stripe | 737 | 6 | OK |
+| Datadog | 400 | 4 | OK |
+| Palantir | 312 | 17 | OK |
+| Ramp | 184 | 17 | OK |
+| iCapital | 223 | 9 | OK |
 | AlphaSights | 68 | 13 | OK |
-| Jane Street | 218 | 5 | OK |
+| Jane Street | 217 | 5 | OK |
 | Schonfeld | 62 | 5 | OK |
-| Robinhood | 186 | 0 | OK |
-| SoFi | 61 | 0 | OK |
-| Affirm | 220 | 8 | OK |
-| Brex | 273 | 4 | OK |
+| Robinhood | 207 | 2 | OK |
+| SoFi | 63 | 0 | OK |
+| Affirm | 218 | 8 | OK |
+| Brex | 272 | 4 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 31 | 5 | OK |
-| Scale AI | 165 | 1 | OK |
-| Dataiku | 32 | 1 | OK |
-| MongoDB | 451 | 3 | OK |
+| Scale AI | 164 | 1 | OK |
+| Dataiku | 34 | 1 | OK |
+| MongoDB | 448 | 3 | OK |
 | Oscar Health | 165 | 13 | OK |
-| The Trade Desk | 150 | 1 | OK |
-| Guidepoint | 109 | 6 | OK |
+| The Trade Desk | 151 | 1 | OK |
+| Guidepoint | 110 | 6 | OK |
 | Gusto | 89 | 1 | OK |
-| Flatiron Health | 14 | 2 | OK |
-| OpenAI | 904 | 28 | OK |
+| Flatiron Health | 22 | 2 | OK |
+| OpenAI | 904 | 27 | OK |
 | Perplexity | 145 | 1 | OK |
 | Notion | 169 | 10 | OK |
-| Harvey | 340 | 17 | OK |
-| Kalshi | 44 | 2 | OK |
+| Harvey | 338 | 18 | OK |
+| Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 126 | 6 | OK |
-| Vanta | 46 | 3 | OK |
+| Cohere | 127 | 6 | OK |
+| Vanta | 41 | 3 | OK |
