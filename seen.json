@@ -3,8 +3,10 @@
 "ab-cohere-0a177813-45f4-4c72-82f5-50ffe69af39d",
 "ab-cohere-3906eb1d-932f-485a-8f77-e8cc31859fdd",
 "ab-cohere-53c89232-1de7-42b5-ab9d-b5290451c7e8",
+"ab-cohere-603cdc81-013f-48fb-98f1-ec3e69e0bfbf",
 "ab-cohere-6d2d5e2e-46bd-4da5-9e03-573578424976",
 "ab-cohere-74373c60-3ce9-48fd-ae8d-5235fa24c682",
+"ab-cohere-7494b3e3-eaee-444c-9775-11fa402b0e48",
 "ab-cohere-9be116c1-c1df-49bd-8e90-31d41b62645f",
 "ab-cohere-9f8d2b51-7fe9-470d-8108-fe5fb48c8a89",
 "ab-cohere-dbe76343-a8ae-445c-b2f9-c5a304d54f6a",
@@ -54,6 +56,7 @@
 "ab-kalshi-72111d46-0815-47bf-bad2-152cf530b010",
 "ab-kalshi-95c9e8d7-493b-4dcf-91b5-02e47732a626",
 "ab-notion-05e14247-17c4-4e98-9a13-53828a4e2f13",
+"ab-notion-1ae1eab7-731f-4cf9-9a7c-adb22dc737c5",
 "ab-notion-4f678608-f9f7-455d-b81c-9433ec974d0e",
 "ab-notion-759a9c5a-cdd6-4d05-8eaf-e78eabc34293",
 "ab-notion-85947779-6b87-466a-98bc-30a640448c28",
@@ -352,6 +355,7 @@
 "gh-oscar-8447030",
 "gh-oscar-8448647",
 "gh-oscar-8448651",
+"gh-oscar-8471130",
 "gh-point72-7297616002",
 "gh-point72-7297622002",
 "gh-point72-7605647002",
@@ -444,8 +448,6 @@
 "wd-blackstone-/job/New-York/XMLNAME-2027-Blackstone-Real-Estate-Acquisitions-Analyst_45626"
 ],
 "failing": [
-"BlackRock",
-"Blackstone",
 "Blackstone (Campus)"
 ]
 }
