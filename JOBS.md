@@ -1,11 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-17 09:39:53 UTC
+Last checked: 2026-12-17 16:29:26 UTC
 
-227 matching roles open. ð = found in the latest run.
+221 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Datadog | [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -84,11 +85,6 @@ Last checked: 2026-12-17 09:39:53 UTC
 |  | Guidepoint | [Client Service Healthcare Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8715494002) | New York, New York, United States |
 |  | Gusto | [Future Opportunities: Early Career Sales Talent](https://job-boards.greenhouse.io/gusto/jobs/8001931) | Atlanta, GA - Remote; Denver, CO - Hybrid |
 |  | Harvey | [Associate Commercial Counsel](https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef) | Munich / Remote |
-|  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/8a6fd2f5-1d8f-40b3-a101-1e792f0ff80a) | New York / Remote |
-|  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/ac406ea9-bd7f-4a50-9341-8370ceca3949) | San Francisco / Remote |
-|  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/e2613ef0-b37c-42ab-aae2-3b47162a9401) | Chicago / Remote |
-|  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/eb6318f2-957c-4d2b-8c44-054a0ef049a3) | Boston / Remote |
-|  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/28b62bdc-3d36-47eb-980d-4f52455cc3f2) | Dallas / Remote |
 |  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/4d3751fa-6080-431c-a431-6ac85ce713a8) | Sydney / Remote |
 |  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a) | Chicago / Remote |
@@ -117,7 +113,6 @@ Last checked: 2026-12-17 09:39:53 UTC
 |  | Jane Street | [Recruiting Coordinator](https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002) | New York, New York, United States |
 |  | Kalshi | [Surveillance Analyst](https://jobs.ashbyhq.com/kalshi/48ec9ba9-63cb-49c3-8471-ab9a638d9702) | New York Office |
 |  | Kalshi | [Trading Systems Analyst](https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626) | New York Office |
-|  | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
 |  | MongoDB | [Compensation Analyst](https://www.mongodb.com/careers/job/?gh_jid=8400945) | Atlanta; Austin; Chicago; New York City; Philadelphia; Raleigh |
 |  | MongoDB | [Pricing & Monetization Associate](https://www.mongodb.com/careers/job/?gh_jid=8372135) | New York City |
 |  | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733) | Tokyo, Japan  / Remote |
@@ -165,8 +160,8 @@ Last checked: 2026-12-17 09:39:53 UTC
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
-|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
+|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -230,7 +225,6 @@ Last checked: 2026-12-17 09:39:53 UTC
 |  | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | San Francisco, Seattle, New York |
 |  | The Trade Desk | [Associate General Counsel, Product & Privacy](https://job-boards.greenhouse.io/thetradedesk/jobs/5154942007) | Chicago; Irvine; Los Angeles; New York; San Francisco; San Jose |
 |  | Unify | [Sales Development Representative](https://jobs.ashbyhq.com/unify/9ba552ad-dc0c-44ce-be05-b28c12b27018) | San Francisco Office / New York Office |
-|  | Vanta | [Business Development Representative [French Fluency]](https://jobs.ashbyhq.com/vanta/10098ac6-b0c1-4ba6-9903-6c5ebe85fe1e) | Dublin, Ireland / Remote |
 |  | Vanta | [Business Development Representative [German Fluency]](https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba) | Dublin, Ireland / Remote |
 |  | Vanta | [Business Development Representative, DACH](https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd) | London, UK / Remote |
 
@@ -252,34 +246,34 @@ Last checked: 2026-12-17 09:39:53 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 199 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 719 | 16 | OK |
-| Stripe | 738 | 6 | OK |
-| Datadog | 401 | 4 | OK |
-| Palantir | 312 | 17 | OK |
-| Ramp | 185 | 17 | OK |
-| iCapital | 223 | 9 | OK |
-| AlphaSights | 68 | 13 | OK |
-| Jane Street | 217 | 5 | OK |
+| Anthropic | 720 | 16 | OK |
+| Stripe | 737 | 6 | OK |
+| Datadog | 403 | 5 | OK |
+| Palantir | 314 | 17 | OK |
+| Ramp | 184 | 17 | OK |
+| iCapital | 222 | 9 | OK |
+| AlphaSights | 66 | 13 | OK |
+| Jane Street | 216 | 5 | OK |
 | Schonfeld | 62 | 5 | OK |
-| Robinhood | 212 | 2 | OK |
+| Robinhood | 214 | 2 | OK |
 | SoFi | 64 | 0 | OK |
-| Affirm | 218 | 8 | OK |
+| Affirm | 217 | 8 | OK |
 | Brex | 274 | 4 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 31 | 5 | OK |
-| Scale AI | 162 | 1 | OK |
+| Scale AI | 161 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 449 | 3 | OK |
+| MongoDB | 452 | 2 | OK |
 | Oscar Health | 165 | 13 | OK |
-| The Trade Desk | 151 | 1 | OK |
+| The Trade Desk | 152 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 89 | 1 | OK |
-| Flatiron Health | 22 | 2 | OK |
-| OpenAI | 898 | 27 | OK |
+| Flatiron Health | 23 | 2 | OK |
+| OpenAI | 894 | 27 | OK |
 | Perplexity | 146 | 1 | OK |
 | Notion | 171 | 10 | OK |
-| Harvey | 333 | 18 | OK |
+| Harvey | 321 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 127 | 6 | OK |
-| Vanta | 41 | 3 | OK |
+| Cohere | 128 | 6 | OK |
+| Vanta | 39 | 2 | OK |
