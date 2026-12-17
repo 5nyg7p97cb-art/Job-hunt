@@ -1,12 +1,14 @@
 # Entry-level openings
 
-Last checked: 2026-12-17 16:29:26 UTC
+Last checked: 2026-12-17 20:45:22 UTC
 
-221 matching roles open. ð = found in the latest run.
+224 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Datadog | [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA |
+| ð | Flatiron Health | [Associate, Clinical Content - Flatiron Assist Content](https://flatiron.com/careers/open-positions/job?gh_jid=8498605) | Remote - US |
+| ð | Oscar Health | [Associate, Affordability](https://oscarhealth.com/careers/jobs?gh_jid=8484142) | Remote |
+| ð | Oscar Health | [Associate, Competitive Intelligence](https://oscarhealth.com/careers/jobs?gh_jid=8484144) | Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -72,6 +74,7 @@ Last checked: 2026-12-17 16:29:26 UTC
 |  | Datadog | [FP&A Analyst GTM](https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438) | New York, New York, USA |
 |  | Datadog | [FP&A Analyst R&D](https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554) | New York, New York, USA |
 |  | Datadog | [FP&A Analyst, Cloud Finance](https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437) | New York, New York, USA |
+|  | Datadog | [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA |
 |  | Datadog | [Recruiting Coordinator](https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346) | Boston, Massachusetts, USA; New York, New York, USA |
 |  | Dataiku | [Business Development Representative](https://job-boards.greenhouse.io/dataiku/jobs/6266597004) | United States, New York |
 |  | Flatiron Health | [Associate, Life Sciences Partnerships](https://flatiron.com/careers/open-positions/job?gh_jid=8122311) | NY office |
@@ -113,6 +116,7 @@ Last checked: 2026-12-17 16:29:26 UTC
 |  | Jane Street | [Recruiting Coordinator](https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002) | New York, New York, United States |
 |  | Kalshi | [Surveillance Analyst](https://jobs.ashbyhq.com/kalshi/48ec9ba9-63cb-49c3-8471-ab9a638d9702) | New York Office |
 |  | Kalshi | [Trading Systems Analyst](https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626) | New York Office |
+|  | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
 |  | MongoDB | [Compensation Analyst](https://www.mongodb.com/careers/job/?gh_jid=8400945) | Atlanta; Austin; Chicago; New York City; Philadelphia; Raleigh |
 |  | MongoDB | [Pricing & Monetization Associate](https://www.mongodb.com/careers/job/?gh_jid=8372135) | New York City |
 |  | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733) | Tokyo, Japan  / Remote |
@@ -162,7 +166,6 @@ Last checked: 2026-12-17 16:29:26 UTC
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
-|  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
 |  | Palantir | [Compliance Analyst](https://jobs.lever.co/palantir/c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6) | New York, NY |
@@ -246,33 +249,33 @@ Last checked: 2026-12-17 16:29:26 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 199 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 720 | 16 | OK |
-| Stripe | 737 | 6 | OK |
-| Datadog | 403 | 5 | OK |
+| Anthropic | 721 | 16 | OK |
+| Stripe | 743 | 6 | OK |
+| Datadog | 404 | 5 | OK |
 | Palantir | 314 | 17 | OK |
-| Ramp | 184 | 17 | OK |
+| Ramp | 182 | 17 | OK |
 | iCapital | 222 | 9 | OK |
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 216 | 5 | OK |
-| Schonfeld | 62 | 5 | OK |
-| Robinhood | 214 | 2 | OK |
-| SoFi | 64 | 0 | OK |
-| Affirm | 217 | 8 | OK |
+| Schonfeld | 65 | 5 | OK |
+| Robinhood | 213 | 2 | OK |
+| SoFi | 66 | 0 | OK |
+| Affirm | 214 | 8 | OK |
 | Brex | 274 | 4 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 31 | 5 | OK |
-| Scale AI | 161 | 1 | OK |
+| Scale AI | 156 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 452 | 2 | OK |
-| Oscar Health | 165 | 13 | OK |
-| The Trade Desk | 152 | 1 | OK |
+| MongoDB | 448 | 3 | OK |
+| Oscar Health | 167 | 14 | OK |
+| The Trade Desk | 154 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
-| Gusto | 89 | 1 | OK |
-| Flatiron Health | 23 | 2 | OK |
-| OpenAI | 894 | 27 | OK |
+| Gusto | 81 | 1 | OK |
+| Flatiron Health | 27 | 3 | OK |
+| OpenAI | 887 | 27 | OK |
 | Perplexity | 146 | 1 | OK |
-| Notion | 171 | 10 | OK |
-| Harvey | 321 | 13 | OK |
+| Notion | 170 | 10 | OK |
+| Harvey | 319 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 128 | 6 | OK |
