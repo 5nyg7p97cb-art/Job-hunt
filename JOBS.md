@@ -1,16 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-16 22:19:53 UTC
+Last checked: 2026-12-17 02:46:42 UTC
 
-227 matching roles open. ð = found in the latest run.
+234 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Harvey | [Recruiting Coordinator, EMEA](https://jobs.ashbyhq.com/harvey/1303e364-9491-482c-b70f-7bc7f6c6a7e2) | London / Remote |
-| ð | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
-| ð | Ramp | [Sales Development Representative / New Grad](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL / Remote |
-| ð | Robinhood | [Associate Product Design](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) | New York, NY |
-| ð | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
+| ð | Blackstone | [Event Planner, Analyst - Corporate Affairs](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823) | New York |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -58,6 +54,12 @@ Last checked: 2026-12-16 22:19:53 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
+|  | Blackstone | [AI Engineer, Analyst – Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) | New York |
+|  | Blackstone | [BXMA - Business & Financial Evaluation - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566) | New York |
+|  | Blackstone | [Blackstone Charitable Foundation, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246) | New York |
+|  | Blackstone | [Blackstone Private Wealth - Internal Sales, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5) | New York 601 Lex |
+|  | Blackstone | [Credit Secondaries Analyst - Strategic Partners](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3) | New York |
+|  | Blackstone | [Public Affairs, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Public-Affairs--Associate_43586) | New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -102,6 +104,7 @@ Last checked: 2026-12-16 22:19:53 UTC
 |  | Harvey | [Field Marketing Coordinator](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) | San Francisco / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
 |  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/b63348d7-af4f-4030-83d7-663b495bfacc) | San Francisco / Remote |
+|  | Harvey | [Recruiting Coordinator, EMEA](https://jobs.ashbyhq.com/harvey/1303e364-9491-482c-b70f-7bc7f6c6a7e2) | London / Remote |
 |  | Harvey | [Sales Compensation Analyst](https://jobs.ashbyhq.com/harvey/817fb895-ce20-4711-afd5-aec1ed1edc6d) | Dublin / Remote |
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a) | New York / Remote |
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/08d3d70d-80a6-429d-8a27-d5efd41372f5) | San Francisco / Remote |
@@ -121,6 +124,7 @@ Last checked: 2026-12-16 22:19:53 UTC
 |  | Jane Street | [Recruiting Coordinator](https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002) | New York, New York, United States |
 |  | Kalshi | [Surveillance Analyst](https://jobs.ashbyhq.com/kalshi/48ec9ba9-63cb-49c3-8471-ab9a638d9702) | New York Office |
 |  | Kalshi | [Trading Systems Analyst](https://jobs.ashbyhq.com/kalshi/95c9e8d7-493b-4dcf-91b5-02e47732a626) | New York Office |
+|  | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
 |  | MongoDB | [Compensation Analyst](https://www.mongodb.com/careers/job/?gh_jid=8400945) | Atlanta; Austin; Chicago; New York City; Philadelphia; Raleigh |
 |  | MongoDB | [Pricing & Monetization Associate](https://www.mongodb.com/careers/job/?gh_jid=8372135) | New York City |
 |  | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733) | Tokyo, Japan  / Remote |
@@ -213,9 +217,12 @@ Last checked: 2026-12-16 22:19:53 UTC
 |  | Ramp | [Legal & Privacy Operations Associate](https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Recruiting Coordinator (Temporary Full Time)](https://jobs.ashbyhq.com/ramp/af262319-1c4f-4a36-93bd-ef260cb02aed) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Sales Development Representative / Commercial](https://jobs.ashbyhq.com/ramp/60d6aef5-b60d-4163-82b7-00bad89c6d3f) | New York, NY (HQ) / San Francisco, CA / Remote |
+|  | Ramp | [Sales Development Representative / New Grad](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL / Remote |
 |  | Ramp | [Sales Development Representative / Public Sector](https://jobs.ashbyhq.com/ramp/6c1c3192-2508-4805-9dbb-08a4f581b44d) | New York, NY (HQ) / San Francisco, CA / Washington, D.C. / Remote |
 |  | Ramp | [Sales Development Representative / Strategic Accounts](https://jobs.ashbyhq.com/ramp/7c55aa7c-90a5-46af-9ce7-134fbf370284) | New York, NY (HQ) / Remote |
 |  | Ramp | [Sales Development Representative, Mid-Market](https://jobs.ashbyhq.com/ramp/83eec8f4-c37d-43c9-860b-27223eee3643) | New York, NY (HQ) / San Francisco, CA / Remote |
+|  | Robinhood | [Associate Product Design](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) | New York, NY |
+|  | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
 |  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
@@ -236,8 +243,6 @@ Last checked: 2026-12-16 22:19:53 UTC
 
 ## Boards that failed this run
 
-- BlackRock: HTTP Error 429: Too Many Requests
-- Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
@@ -247,27 +252,27 @@ Last checked: 2026-12-16 22:19:53 UTC
 | Bilt | 30 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | â | â | FAILED |
-| Blackstone | â | â | FAILED |
+| BlackRock | 44 | 0 | OK |
+| Blackstone | 22 | 7 | OK |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 197 | 9 | OK |
+| Point72 | 198 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 716 | 16 | OK |
+| Anthropic | 720 | 16 | OK |
 | Stripe | 737 | 6 | OK |
 | Datadog | 400 | 4 | OK |
 | Palantir | 312 | 17 | OK |
-| Ramp | 184 | 17 | OK |
+| Ramp | 185 | 17 | OK |
 | iCapital | 223 | 9 | OK |
 | AlphaSights | 68 | 13 | OK |
 | Jane Street | 217 | 5 | OK |
 | Schonfeld | 62 | 5 | OK |
-| Robinhood | 207 | 2 | OK |
-| SoFi | 63 | 0 | OK |
+| Robinhood | 212 | 2 | OK |
+| SoFi | 64 | 0 | OK |
 | Affirm | 218 | 8 | OK |
-| Brex | 272 | 4 | OK |
+| Brex | 274 | 4 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 31 | 5 | OK |
-| Scale AI | 164 | 1 | OK |
+| Scale AI | 162 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
 | MongoDB | 448 | 3 | OK |
 | Oscar Health | 165 | 13 | OK |
@@ -275,10 +280,10 @@ Last checked: 2026-12-16 22:19:53 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 89 | 1 | OK |
 | Flatiron Health | 22 | 2 | OK |
-| OpenAI | 904 | 27 | OK |
-| Perplexity | 145 | 1 | OK |
-| Notion | 169 | 10 | OK |
-| Harvey | 338 | 18 | OK |
+| OpenAI | 899 | 27 | OK |
+| Perplexity | 146 | 1 | OK |
+| Notion | 171 | 10 | OK |
+| Harvey | 334 | 18 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 127 | 6 | OK |
