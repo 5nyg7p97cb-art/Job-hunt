@@ -1,12 +1,11 @@
 # Entry-level openings
 
-Last checked: 2026-12-17 02:46:42 UTC
+Last checked: 2026-12-17 09:39:53 UTC
 
-234 matching roles open. ð = found in the latest run.
+227 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Blackstone | [Event Planner, Analyst - Corporate Affairs](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823) | New York |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -54,12 +53,6 @@ Last checked: 2026-12-17 02:46:42 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
-|  | Blackstone | [AI Engineer, Analyst – Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) | New York |
-|  | Blackstone | [BXMA - Business & Financial Evaluation - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566) | New York |
-|  | Blackstone | [Blackstone Charitable Foundation, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246) | New York |
-|  | Blackstone | [Blackstone Private Wealth - Internal Sales, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5) | New York 601 Lex |
-|  | Blackstone | [Credit Secondaries Analyst - Strategic Partners](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3) | New York |
-|  | Blackstone | [Public Affairs, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Public-Affairs--Associate_43586) | New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -172,8 +165,8 @@ Last checked: 2026-12-17 02:46:42 UTC
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
-|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
+|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Service Transformation](https://oscarhealth.com/careers/jobs?gh_jid=8349789) | New York, New York, United States |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -243,6 +236,8 @@ Last checked: 2026-12-17 02:46:42 UTC
 
 ## Boards that failed this run
 
+- BlackRock: HTTP Error 429: Too Many Requests
+- Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
@@ -252,14 +247,14 @@ Last checked: 2026-12-17 02:46:42 UTC
 | Bilt | 30 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 44 | 0 | OK |
-| Blackstone | 22 | 7 | OK |
+| BlackRock | â | â | FAILED |
+| Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 198 | 9 | OK |
+| Point72 | 199 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 720 | 16 | OK |
-| Stripe | 737 | 6 | OK |
-| Datadog | 400 | 4 | OK |
+| Anthropic | 719 | 16 | OK |
+| Stripe | 738 | 6 | OK |
+| Datadog | 401 | 4 | OK |
 | Palantir | 312 | 17 | OK |
 | Ramp | 185 | 17 | OK |
 | iCapital | 223 | 9 | OK |
@@ -274,16 +269,16 @@ Last checked: 2026-12-17 02:46:42 UTC
 | Clear Street | 31 | 5 | OK |
 | Scale AI | 162 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 448 | 3 | OK |
+| MongoDB | 449 | 3 | OK |
 | Oscar Health | 165 | 13 | OK |
 | The Trade Desk | 151 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 89 | 1 | OK |
 | Flatiron Health | 22 | 2 | OK |
-| OpenAI | 899 | 27 | OK |
+| OpenAI | 898 | 27 | OK |
 | Perplexity | 146 | 1 | OK |
 | Notion | 171 | 10 | OK |
-| Harvey | 334 | 18 | OK |
+| Harvey | 333 | 18 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 127 | 6 | OK |
