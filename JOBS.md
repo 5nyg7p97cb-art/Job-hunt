@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-18 12:32:53 UTC
+Last checked: 2026-12-18 17:52:43 UTC
 
-226 matching roles open. ð = found in the latest run.
+224 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -45,7 +45,6 @@ Last checked: 2026-12-18 12:32:53 UTC
 |  | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
 |  | Betterment | [Capital Markets Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132) | Betterment HQ - New York City |
-|  | Betterment | [Compliance Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8327765&gh_jid=8327765) | Betterment HQ - New York City |
 |  | Bilt | [Back End Engineer (All Levels)](https://jobs.gem.com/bilt/am9icG9zdDqaZ6Eb1hZZ8_pRooaUHvdo) | New York, United States / New York |
 |  | Bilt | [Onboarding Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDpTiNGt7KgS904pAIJqZTXB) | New York, United States / New York |
 |  | Bilt | [Performance Marketing Analyst](https://jobs.gem.com/bilt/am9icG9zdDoSTcbzrAy7xUnb1043X83d) | New York, United States / New York |
@@ -77,7 +76,6 @@ Last checked: 2026-12-18 12:32:53 UTC
 |  | Flatiron Health | [Associate, Clinical Content - Flatiron Assist Content](https://flatiron.com/careers/open-positions/job?gh_jid=8498605) | Remote - US |
 |  | Flatiron Health | [Associate, Life Sciences Partnerships](https://flatiron.com/careers/open-positions/job?gh_jid=8122311) | NY office |
 |  | Flatiron Health | [Associate, Marketing Operations (contract)](https://flatiron.com/careers/open-positions/job?gh_jid=8179664) | NY office |
-|  | General Atlantic | [Analyst, Portfolio Management](https://job-boards.greenhouse.io/generalatlantic/jobs/6178950004) | New York - Park Avenue |
 |  | Guidepoint | [Associate, Guidepoint Labs](https://job-boards.greenhouse.io/guidepoint/jobs/8966069002) | New York, New York, United States |
 |  | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8747990002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715362002) | New York, New York, United States |
@@ -166,8 +164,8 @@ Last checked: 2026-12-18 12:32:53 UTC
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
-|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
+|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
 |  | Palantir | [Compliance Analyst](https://jobs.lever.co/palantir/c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6) | New York, NY |
@@ -249,36 +247,36 @@ Last checked: 2026-12-18 12:32:53 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 199 | 9 | OK |
-| General Atlantic | 15 | 1 | OK |
-| Anthropic | 719 | 16 | OK |
-| Stripe | 741 | 6 | OK |
-| Datadog | 401 | 5 | OK |
+| Point72 | 200 | 9 | OK |
+| General Atlantic | 14 | 0 | OK |
+| Anthropic | 721 | 16 | OK |
+| Stripe | 743 | 6 | OK |
+| Datadog | 394 | 5 | OK |
 | Palantir | 314 | 17 | OK |
 | Ramp | 183 | 17 | OK |
-| iCapital | 222 | 10 | OK |
+| iCapital | 219 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 65 | 5 | OK |
-| Robinhood | 214 | 2 | OK |
+| Robinhood | 216 | 2 | OK |
 | SoFi | 67 | 0 | OK |
-| Affirm | 215 | 8 | OK |
+| Affirm | 216 | 8 | OK |
 | Brex | 274 | 4 | OK |
-| Betterment | 19 | 3 | OK |
+| Betterment | 18 | 2 | OK |
 | Clear Street | 31 | 5 | OK |
 | Scale AI | 153 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 450 | 3 | OK |
+| MongoDB | 454 | 3 | OK |
 | Oscar Health | 166 | 15 | OK |
-| The Trade Desk | 154 | 1 | OK |
-| Guidepoint | 109 | 6 | OK |
-| Gusto | 79 | 1 | OK |
-| Flatiron Health | 27 | 3 | OK |
-| OpenAI | 892 | 26 | OK |
-| Perplexity | 152 | 1 | OK |
+| The Trade Desk | 153 | 1 | OK |
+| Guidepoint | 110 | 6 | OK |
+| Gusto | 78 | 1 | OK |
+| Flatiron Health | 29 | 3 | OK |
+| OpenAI | 903 | 26 | OK |
+| Perplexity | 153 | 1 | OK |
 | Notion | 172 | 11 | OK |
-| Harvey | 319 | 13 | OK |
+| Harvey | 316 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 130 | 6 | OK |
-| Vanta | 40 | 2 | OK |
+| Cohere | 131 | 6 | OK |
+| Vanta | 39 | 2 | OK |
