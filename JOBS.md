@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-18 17:52:43 UTC
+Last checked: 2026-12-18 21:53:05 UTC
 
-224 matching roles open. ð = found in the latest run.
+221 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -56,7 +56,6 @@ Last checked: 2026-12-18 17:52:43 UTC
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
 |  | Brex | [Fraud Strategy Associate](https://www.brex.com/careers/8907584002?gh_jid=8907584002) | New York, New York, United States |
-|  | Clear Street | [Associate - Equity Research](https://job-boards.greenhouse.io/clearstreet/jobs/8381024) | New York, NY |
 |  | Clear Street | [Associate - Trade Surveillance](https://job-boards.greenhouse.io/clearstreet/jobs/7561417) | New York, NY |
 |  | Clear Street | [Associate Counsel, Commercial Retail](https://job-boards.greenhouse.io/clearstreet/jobs/8256730) | New York, NY |
 |  | Clear Street | [Associate, Internal Audit](https://job-boards.greenhouse.io/clearstreet/jobs/8259228) | New York, NY |
@@ -149,7 +148,6 @@ Last checked: 2026-12-18 17:52:43 UTC
 |  | OpenAI | [Risk & Fraud Analyst](https://jobs.ashbyhq.com/openai/72a513ec-d75c-48d5-9fa5-7eac3d7d12b2) | San Francisco / Remote |
 |  | OpenAI | [Risk & Fraud Analyst - Toronto](https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6) | Ontario - Remote / Remote |
 |  | OpenAI | [Risk Discovery Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015) | San Francisco / New York City / Seattle / Washington, DC / Remote |
-|  | OpenAI | [Sales Compensation Operations Analyst](https://jobs.ashbyhq.com/openai/51c0c25d-fa2b-409c-aca4-5589317d8b15) | US - Remote / Remote |
 |  | OpenAI | [Strategic Intelligence Analyst, Model Behavior and Alignment](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) | San Francisco / New York City / Remote |
 |  | OpenAI | [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) | San Francisco / New York City / Washington, DC / Remote |
 |  | OpenAI | [Technical Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5) | San Francisco / Remote |
@@ -164,7 +162,6 @@ Last checked: 2026-12-18 17:52:43 UTC
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
-|  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -241,42 +238,42 @@ Last checked: 2026-12-18 17:52:43 UTC
 
 | Company | Open roles | Matching roles | Status |
 |---|---:|---:|---|
-| Bilt | 30 | 7 | OK |
+| Bilt | 31 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
-| General Atlantic | 14 | 0 | OK |
-| Anthropic | 721 | 16 | OK |
-| Stripe | 743 | 6 | OK |
-| Datadog | 394 | 5 | OK |
+| General Atlantic | 12 | 0 | OK |
+| Anthropic | 727 | 16 | OK |
+| Stripe | 744 | 6 | OK |
+| Datadog | 392 | 5 | OK |
 | Palantir | 314 | 17 | OK |
-| Ramp | 183 | 17 | OK |
+| Ramp | 179 | 17 | OK |
 | iCapital | 219 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
-| Schonfeld | 65 | 5 | OK |
-| Robinhood | 216 | 2 | OK |
-| SoFi | 67 | 0 | OK |
-| Affirm | 216 | 8 | OK |
-| Brex | 274 | 4 | OK |
-| Betterment | 18 | 2 | OK |
-| Clear Street | 31 | 5 | OK |
-| Scale AI | 153 | 1 | OK |
-| Dataiku | 34 | 1 | OK |
-| MongoDB | 454 | 3 | OK |
-| Oscar Health | 166 | 15 | OK |
-| The Trade Desk | 153 | 1 | OK |
+| Schonfeld | 63 | 5 | OK |
+| Robinhood | 214 | 2 | OK |
+| SoFi | 68 | 0 | OK |
+| Affirm | 219 | 8 | OK |
+| Brex | 278 | 4 | OK |
+| Betterment | 17 | 2 | OK |
+| Clear Street | 30 | 4 | OK |
+| Scale AI | 152 | 1 | OK |
+| Dataiku | 35 | 1 | OK |
+| MongoDB | 456 | 3 | OK |
+| Oscar Health | 166 | 14 | OK |
+| The Trade Desk | 156 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
-| Gusto | 78 | 1 | OK |
-| Flatiron Health | 29 | 3 | OK |
-| OpenAI | 903 | 26 | OK |
-| Perplexity | 153 | 1 | OK |
-| Notion | 172 | 11 | OK |
-| Harvey | 316 | 13 | OK |
+| Gusto | 83 | 1 | OK |
+| Flatiron Health | 34 | 3 | OK |
+| OpenAI | 907 | 25 | OK |
+| Perplexity | 152 | 1 | OK |
+| Notion | 173 | 11 | OK |
+| Harvey | 317 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 131 | 6 | OK |
-| Vanta | 39 | 2 | OK |
+| Cohere | 134 | 6 | OK |
+| Vanta | 37 | 2 | OK |
