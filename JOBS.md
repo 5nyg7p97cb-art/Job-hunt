@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-18 05:53:14 UTC
+Last checked: 2026-12-18 12:32:53 UTC
 
 226 matching roles open. ð = found in the latest run.
 
@@ -251,14 +251,14 @@ Last checked: 2026-12-18 05:53:14 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 199 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 720 | 16 | OK |
-| Stripe | 742 | 6 | OK |
-| Datadog | 402 | 5 | OK |
+| Anthropic | 719 | 16 | OK |
+| Stripe | 741 | 6 | OK |
+| Datadog | 401 | 5 | OK |
 | Palantir | 314 | 17 | OK |
 | Ramp | 183 | 17 | OK |
 | iCapital | 222 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
-| Jane Street | 215 | 5 | OK |
+| Jane Street | 214 | 5 | OK |
 | Schonfeld | 65 | 5 | OK |
 | Robinhood | 214 | 2 | OK |
 | SoFi | 67 | 0 | OK |
@@ -271,11 +271,11 @@ Last checked: 2026-12-18 05:53:14 UTC
 | MongoDB | 450 | 3 | OK |
 | Oscar Health | 166 | 15 | OK |
 | The Trade Desk | 154 | 1 | OK |
-| Guidepoint | 110 | 6 | OK |
+| Guidepoint | 109 | 6 | OK |
 | Gusto | 79 | 1 | OK |
 | Flatiron Health | 27 | 3 | OK |
-| OpenAI | 890 | 26 | OK |
-| Perplexity | 151 | 1 | OK |
+| OpenAI | 892 | 26 | OK |
+| Perplexity | 152 | 1 | OK |
 | Notion | 172 | 11 | OK |
 | Harvey | 319 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
