@@ -1,14 +1,11 @@
 # Entry-level openings
 
-Last checked: 2026-12-18 00:28:20 UTC
+Last checked: 2026-12-18 05:53:14 UTC
 
-227 matching roles open. ð = found in the latest run.
+226 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | iCapital | [Outcome Driven Strategies, Trading and Portfolio Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8659791002) | New York, New York, United States |
-| ð | Notion | [Customer Security Assurance Analyst](https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823) | Seoul, South Korea / Remote |
-| ð | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -108,6 +105,7 @@ Last checked: 2026-12-18 00:28:20 UTC
 |  | iCapital | [Investment Strategy - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8766868002) | New York, New York, United States |
 |  | iCapital | [Investor Relations - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738689002) | New York, New York, United States |
 |  | iCapital | [Legal Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8931989002) | New York, New York, United States |
+|  | iCapital | [Outcome Driven Strategies, Trading and Portfolio Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8659791002) | New York, New York, United States |
 |  | iCapital | [Regulatory and Compliance - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8729940002) | New York, New York, United States |
 |  | iCapital | [Structured Investments Operations - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8660767002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Early Careers Partnerships & Initiatives](https://www.janestreet.com/join-jane-street/apply/8448713002?gh_jid=8448713002) | New York, New York, United States |
@@ -126,6 +124,7 @@ Last checked: 2026-12-18 00:28:20 UTC
 |  | Notion | [Business Development Representative, New York](https://jobs.ashbyhq.com/notion/05e14247-17c4-4e98-9a13-53828a4e2f13) | New York, New York / Remote |
 |  | Notion | [Business Development Representative, San Francisco](https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36) | San Francisco, California / Remote |
 |  | Notion | [Customer Security Assurance Analyst](https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5) | Dublin, Ireland / Remote |
+|  | Notion | [Customer Security Assurance Analyst](https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823) | Seoul, South Korea / Remote |
 |  | Notion | [Payroll Analyst, Americas](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | San Francisco, California / Remote |
 |  | Notion | [Recruiting Coordinator,  AMER](https://jobs.ashbyhq.com/notion/4f678608-f9f7-455d-b81c-9433ec974d0e) | San Francisco, California / New York, New York / Remote |
 |  | Notion | [Software Engineer, Early Career (AI)](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) | San Francisco, California / Remote |
@@ -142,7 +141,6 @@ Last checked: 2026-12-18 00:28:20 UTC
 |  | OpenAI | [Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3) | San Francisco / Remote |
 |  | OpenAI | [Partnerships & External Affairs Associate, Global Affairs](https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96) | San Francisco / Remote |
 |  | OpenAI | [Privacy Operations Analyst](https://jobs.ashbyhq.com/openai/6b8c6731-9bf0-4a0a-8e2f-46662f5a5073) | Dublin, Ireland / Remote |
-|  | OpenAI | [Quantitative Intelligence Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8) | San Francisco / New York City / Seattle / Washington, DC / Remote |
 |  | OpenAI | [Quantitative Intelligence Analyst, Child Safety](https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695) | San Francisco / New York City / Seattle / Washington, DC / Remote |
 |  | OpenAI | [Quantitative Intelligence Analyst, Violent Activities](https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a) | San Francisco / New York City / Seattle / Washington, DC / Remote |
 |  | OpenAI | [Recruiting Coordinator](https://jobs.ashbyhq.com/openai/53479b67-0159-4012-88b9-b91d2fdad505) | San Francisco / Seattle / Remote |
@@ -162,6 +160,7 @@ Last checked: 2026-12-18 00:28:20 UTC
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
 |  | Oscar Health | [Associate, Competitive Intelligence](https://oscarhealth.com/careers/jobs?gh_jid=8484144) | New York, New York, United States |
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
+|  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
@@ -252,9 +251,9 @@ Last checked: 2026-12-18 00:28:20 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 199 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
-| Anthropic | 721 | 16 | OK |
+| Anthropic | 720 | 16 | OK |
 | Stripe | 742 | 6 | OK |
-| Datadog | 404 | 5 | OK |
+| Datadog | 402 | 5 | OK |
 | Palantir | 314 | 17 | OK |
 | Ramp | 183 | 17 | OK |
 | iCapital | 222 | 10 | OK |
@@ -267,19 +266,19 @@ Last checked: 2026-12-18 00:28:20 UTC
 | Brex | 274 | 4 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 31 | 5 | OK |
-| Scale AI | 154 | 1 | OK |
+| Scale AI | 153 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 449 | 3 | OK |
+| MongoDB | 450 | 3 | OK |
 | Oscar Health | 166 | 15 | OK |
 | The Trade Desk | 154 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
-| Gusto | 80 | 1 | OK |
+| Gusto | 79 | 1 | OK |
 | Flatiron Health | 27 | 3 | OK |
-| OpenAI | 886 | 27 | OK |
+| OpenAI | 890 | 26 | OK |
 | Perplexity | 151 | 1 | OK |
 | Notion | 172 | 11 | OK |
-| Harvey | 318 | 13 | OK |
+| Harvey | 319 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 129 | 6 | OK |
+| Cohere | 130 | 6 | OK |
 | Vanta | 40 | 2 | OK |
