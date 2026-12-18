@@ -1,14 +1,14 @@
 # Entry-level openings
 
-Last checked: 2026-12-17 20:45:22 UTC
+Last checked: 2026-12-18 00:28:20 UTC
 
-224 matching roles open. ð = found in the latest run.
+227 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Flatiron Health | [Associate, Clinical Content - Flatiron Assist Content](https://flatiron.com/careers/open-positions/job?gh_jid=8498605) | Remote - US |
-| ð | Oscar Health | [Associate, Affordability](https://oscarhealth.com/careers/jobs?gh_jid=8484142) | Remote |
-| ð | Oscar Health | [Associate, Competitive Intelligence](https://oscarhealth.com/careers/jobs?gh_jid=8484144) | Remote |
+| ð | iCapital | [Outcome Driven Strategies, Trading and Portfolio Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8659791002) | New York, New York, United States |
+| ð | Notion | [Customer Security Assurance Analyst](https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823) | Seoul, South Korea / Remote |
+| ð | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -77,6 +77,7 @@ Last checked: 2026-12-17 20:45:22 UTC
 |  | Datadog | [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA |
 |  | Datadog | [Recruiting Coordinator](https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346) | Boston, Massachusetts, USA; New York, New York, USA |
 |  | Dataiku | [Business Development Representative](https://job-boards.greenhouse.io/dataiku/jobs/6266597004) | United States, New York |
+|  | Flatiron Health | [Associate, Clinical Content - Flatiron Assist Content](https://flatiron.com/careers/open-positions/job?gh_jid=8498605) | Remote - US |
 |  | Flatiron Health | [Associate, Life Sciences Partnerships](https://flatiron.com/careers/open-positions/job?gh_jid=8122311) | NY office |
 |  | Flatiron Health | [Associate, Marketing Operations (contract)](https://flatiron.com/careers/open-positions/job?gh_jid=8179664) | NY office |
 |  | General Atlantic | [Analyst, Portfolio Management](https://job-boards.greenhouse.io/generalatlantic/jobs/6178950004) | New York - Park Avenue |
@@ -157,13 +158,15 @@ Last checked: 2026-12-17 20:45:22 UTC
 |  | OpenAI | [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) | San Francisco / New York City / Washington, DC / Remote |
 |  | OpenAI | [Technical Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5) | San Francisco / Remote |
 |  | Oscar Health | [Analyst, Risk Adjustment](https://oscarhealth.com/careers/jobs?gh_jid=8303591) | New York, New York, United States |
+|  | Oscar Health | [Associate, Affordability](https://oscarhealth.com/careers/jobs?gh_jid=8484142) | New York, New York, United States |
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
+|  | Oscar Health | [Associate, Competitive Intelligence](https://oscarhealth.com/careers/jobs?gh_jid=8484144) | New York, New York, United States |
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
 |  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8448651) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
@@ -173,7 +176,6 @@ Last checked: 2026-12-17 20:45:22 UTC
 |  | Palantir | [Forward Deployed Software Engineer, New Grad - US Government](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca) | New York, NY |
 |  | Palantir | [Forward Deployed Software Engineer, New Grad - Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) | New York, NY |
 |  | Palantir | [Operations Analyst - US Government](https://jobs.lever.co/palantir/b14585f4-9a68-49e8-97af-3f03f2a6c357) | New York, NY |
-|  | Palantir | [Privacy & Civil Liberties Engineer - New Grad](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY |
 |  | Palantir | [Product Designer, New Grad](https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e) | New York, NY |
 |  | Palantir | [Product Designer, New Grad - US Government](https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02) | New York, NY |
 |  | Palantir | [Site Reliability Operations Analyst - Commercial](https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94) | New York, NY |
@@ -181,6 +183,7 @@ Last checked: 2026-12-17 20:45:22 UTC
 |  | Palantir | [Software Engineer, New Grad](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92) | New York, NY |
 |  | Palantir | [Software Engineer, New Grad - Defense](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278) | New York, NY |
 |  | Palantir | [Software Engineer, New Grad - Infrastructure](https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4) | New York, NY |
+|  | Palantir | [Software Engineer, New Grad - Privacy & Civil Liberties Engineering](https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90) | New York, NY |
 |  | Palantir | [Software Engineer, New Grad - Production Infrastructure](https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a) | New York, NY |
 |  | Palantir | [Software Engineer, New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | New York, NY |
 |  | Palantir | [Supply Chain Security Analyst](https://jobs.lever.co/palantir/7600fb76-e25e-418c-bf83-d2b1444f2dc6) | New York, NY |
@@ -250,33 +253,33 @@ Last checked: 2026-12-17 20:45:22 UTC
 | Point72 | 199 | 9 | OK |
 | General Atlantic | 15 | 1 | OK |
 | Anthropic | 721 | 16 | OK |
-| Stripe | 743 | 6 | OK |
+| Stripe | 742 | 6 | OK |
 | Datadog | 404 | 5 | OK |
 | Palantir | 314 | 17 | OK |
-| Ramp | 182 | 17 | OK |
-| iCapital | 222 | 9 | OK |
+| Ramp | 183 | 17 | OK |
+| iCapital | 222 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
-| Jane Street | 216 | 5 | OK |
+| Jane Street | 215 | 5 | OK |
 | Schonfeld | 65 | 5 | OK |
-| Robinhood | 213 | 2 | OK |
-| SoFi | 66 | 0 | OK |
-| Affirm | 214 | 8 | OK |
+| Robinhood | 214 | 2 | OK |
+| SoFi | 67 | 0 | OK |
+| Affirm | 215 | 8 | OK |
 | Brex | 274 | 4 | OK |
 | Betterment | 19 | 3 | OK |
 | Clear Street | 31 | 5 | OK |
-| Scale AI | 156 | 1 | OK |
+| Scale AI | 154 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 448 | 3 | OK |
-| Oscar Health | 167 | 14 | OK |
+| MongoDB | 449 | 3 | OK |
+| Oscar Health | 166 | 15 | OK |
 | The Trade Desk | 154 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
-| Gusto | 81 | 1 | OK |
+| Gusto | 80 | 1 | OK |
 | Flatiron Health | 27 | 3 | OK |
-| OpenAI | 887 | 27 | OK |
-| Perplexity | 146 | 1 | OK |
-| Notion | 170 | 10 | OK |
-| Harvey | 319 | 13 | OK |
+| OpenAI | 886 | 27 | OK |
+| Perplexity | 151 | 1 | OK |
+| Notion | 172 | 11 | OK |
+| Harvey | 318 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 128 | 6 | OK |
-| Vanta | 39 | 2 | OK |
+| Cohere | 129 | 6 | OK |
+| Vanta | 40 | 2 | OK |
