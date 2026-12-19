@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-19 01:13:37 UTC
+Last checked: 2026-12-19 06:56:19 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -246,11 +246,11 @@ Last checked: 2026-12-19 01:13:37 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 728 | 16 | OK |
+| Anthropic | 726 | 16 | OK |
 | Stripe | 742 | 6 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 179 | 17 | OK |
+| Ramp | 181 | 17 | OK |
 | iCapital | 219 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
@@ -269,11 +269,11 @@ Last checked: 2026-12-19 01:13:37 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 34 | 3 | OK |
-| OpenAI | 909 | 25 | OK |
+| OpenAI | 908 | 25 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 173 | 11 | OK |
-| Harvey | 318 | 13 | OK |
+| Harvey | 317 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 134 | 6 | OK |
+| Cohere | 135 | 6 | OK |
 | Vanta | 37 | 2 | OK |
