@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-18 21:53:05 UTC
+Last checked: 2026-12-19 01:13:37 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -246,33 +246,33 @@ Last checked: 2026-12-18 21:53:05 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 727 | 16 | OK |
-| Stripe | 744 | 6 | OK |
+| Anthropic | 728 | 16 | OK |
+| Stripe | 742 | 6 | OK |
 | Datadog | 392 | 5 | OK |
-| Palantir | 314 | 17 | OK |
+| Palantir | 315 | 17 | OK |
 | Ramp | 179 | 17 | OK |
 | iCapital | 219 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
 | Robinhood | 214 | 2 | OK |
-| SoFi | 68 | 0 | OK |
+| SoFi | 67 | 0 | OK |
 | Affirm | 219 | 8 | OK |
-| Brex | 278 | 4 | OK |
+| Brex | 283 | 4 | OK |
 | Betterment | 17 | 2 | OK |
 | Clear Street | 30 | 4 | OK |
 | Scale AI | 152 | 1 | OK |
 | Dataiku | 35 | 1 | OK |
-| MongoDB | 456 | 3 | OK |
+| MongoDB | 455 | 3 | OK |
 | Oscar Health | 166 | 14 | OK |
-| The Trade Desk | 156 | 1 | OK |
+| The Trade Desk | 154 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 34 | 3 | OK |
-| OpenAI | 907 | 25 | OK |
+| OpenAI | 909 | 25 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 173 | 11 | OK |
-| Harvey | 317 | 13 | OK |
+| Harvey | 318 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 134 | 6 | OK |
