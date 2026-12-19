@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-19 21:11:39 UTC
+Last checked: 2026-12-19 23:59:35 UTC
 
-221 matching roles open. ð = found in the latest run.
+228 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -52,6 +52,13 @@ Last checked: 2026-12-19 21:11:39 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
+|  | Blackstone | [AI Engineer, Analyst – Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) | New York |
+|  | Blackstone | [BXMA - Business & Financial Evaluation - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566) | New York |
+|  | Blackstone | [Blackstone Charitable Foundation, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246) | New York |
+|  | Blackstone | [Blackstone Private Wealth - Internal Sales, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5) | New York 601 Lex |
+|  | Blackstone | [Credit Secondaries Analyst - Strategic Partners](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3) | New York |
+|  | Blackstone | [Event Planner, Analyst - Corporate Affairs](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823) | New York |
+|  | Blackstone | [Public Affairs, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Public-Affairs--Associate_43586) | New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -228,12 +235,6 @@ Last checked: 2026-12-19 21:11:39 UTC
 |  | Vanta | [Business Development Representative [German Fluency]](https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba) | Dublin, Ireland / Remote |
 |  | Vanta | [Business Development Representative, DACH](https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd) | London, UK / Remote |
 
-## Boards that failed this run
-
-- BlackRock: HTTP Error 429: Too Many Requests
-- Blackstone: HTTP Error 429: Too Many Requests
-- Blackstone (Campus): HTTP Error 429: Too Many Requests
-
 ## Board check results
 
 | Company | Open roles | Matching roles | Status |
@@ -241,12 +242,12 @@ Last checked: 2026-12-19 21:11:39 UTC
 | Bilt | 31 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | â | â | FAILED |
-| Blackstone | â | â | FAILED |
-| Blackstone (Campus) | â | â | FAILED |
+| BlackRock | 44 | 0 | OK |
+| Blackstone | 22 | 7 | OK |
+| Blackstone (Campus) | 9 | 0 | OK |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 726 | 16 | OK |
+| Anthropic | 727 | 16 | OK |
 | Stripe | 741 | 6 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 315 | 17 | OK |
