@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-19 13:09:26 UTC
+Last checked: 2026-12-19 17:52:53 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -269,7 +269,7 @@ Last checked: 2026-12-19 13:09:26 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 82 | 1 | OK |
 | Flatiron Health | 34 | 3 | OK |
-| OpenAI | 908 | 25 | OK |
+| OpenAI | 907 | 25 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 173 | 11 | OK |
 | Harvey | 317 | 13 | OK |
