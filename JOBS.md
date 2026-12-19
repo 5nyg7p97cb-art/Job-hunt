@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-19 06:56:19 UTC
+Last checked: 2026-12-19 13:09:26 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -247,10 +247,10 @@ Last checked: 2026-12-19 06:56:19 UTC
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
 | Anthropic | 726 | 16 | OK |
-| Stripe | 742 | 6 | OK |
+| Stripe | 741 | 6 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 181 | 17 | OK |
+| Ramp | 183 | 17 | OK |
 | iCapital | 219 | 10 | OK |
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
@@ -267,7 +267,7 @@ Last checked: 2026-12-19 06:56:19 UTC
 | Oscar Health | 166 | 14 | OK |
 | The Trade Desk | 154 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
-| Gusto | 83 | 1 | OK |
+| Gusto | 82 | 1 | OK |
 | Flatiron Health | 34 | 3 | OK |
 | OpenAI | 908 | 25 | OK |
 | Perplexity | 152 | 1 | OK |
