@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-19 17:52:53 UTC
+Last checked: 2026-12-19 21:11:39 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -255,9 +255,9 @@ Last checked: 2026-12-19 17:52:53 UTC
 | AlphaSights | 66 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
-| Robinhood | 214 | 2 | OK |
+| Robinhood | 215 | 2 | OK |
 | SoFi | 67 | 0 | OK |
-| Affirm | 219 | 8 | OK |
+| Affirm | 218 | 8 | OK |
 | Brex | 283 | 4 | OK |
 | Betterment | 17 | 2 | OK |
 | Clear Street | 30 | 4 | OK |
@@ -269,7 +269,7 @@ Last checked: 2026-12-19 17:52:53 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 82 | 1 | OK |
 | Flatiron Health | 34 | 3 | OK |
-| OpenAI | 907 | 25 | OK |
+| OpenAI | 906 | 25 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 173 | 11 | OK |
 | Harvey | 317 | 13 | OK |
