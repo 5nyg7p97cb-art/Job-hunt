@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-20 16:05:27 UTC
+Last checked: 2026-12-20 20:00:49 UTC
 
-221 matching roles open. ð = found in the latest run.
+220 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -55,7 +55,6 @@ Last checked: 2026-12-20 16:05:27 UTC
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
-|  | Brex | [Fraud Strategy Associate](https://www.brex.com/careers/8907584002?gh_jid=8907584002) | New York, New York, United States |
 |  | Clear Street | [Associate - Trade Surveillance](https://job-boards.greenhouse.io/clearstreet/jobs/7561417) | New York, NY |
 |  | Clear Street | [Associate Counsel, Commercial Retail](https://job-boards.greenhouse.io/clearstreet/jobs/8256730) | New York, NY |
 |  | Clear Street | [Associate, Internal Audit](https://job-boards.greenhouse.io/clearstreet/jobs/8259228) | New York, NY |
@@ -230,6 +229,7 @@ Last checked: 2026-12-20 16:05:27 UTC
 
 ## Boards that failed this run
 
+- BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
@@ -240,13 +240,13 @@ Last checked: 2026-12-20 16:05:27 UTC
 | Bilt | 31 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 44 | 0 | OK |
+| BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
 | Anthropic | 725 | 16 | OK |
-| Stripe | 741 | 6 | OK |
+| Stripe | 740 | 6 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 183 | 17 | OK |
@@ -257,7 +257,7 @@ Last checked: 2026-12-20 16:05:27 UTC
 | Robinhood | 215 | 2 | OK |
 | SoFi | 67 | 0 | OK |
 | Affirm | 218 | 8 | OK |
-| Brex | 283 | 4 | OK |
+| Brex | 278 | 3 | OK |
 | Betterment | 17 | 2 | OK |
 | Clear Street | 30 | 4 | OK |
 | Scale AI | 152 | 1 | OK |
