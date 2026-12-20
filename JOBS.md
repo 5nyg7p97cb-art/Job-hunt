@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-20 04:50:41 UTC
+Last checked: 2026-12-20 10:45:24 UTC
 
 221 matching roles open. ð = found in the latest run.
 
@@ -246,7 +246,7 @@ Last checked: 2026-12-20 04:50:41 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 727 | 16 | OK |
+| Anthropic | 725 | 16 | OK |
 | Stripe | 741 | 6 | OK |
 | Datadog | 392 | 5 | OK |
 | Palantir | 315 | 17 | OK |
@@ -269,7 +269,7 @@ Last checked: 2026-12-20 04:50:41 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 82 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 906 | 25 | OK |
+| OpenAI | 904 | 25 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 172 | 11 | OK |
 | Harvey | 317 | 13 | OK |
