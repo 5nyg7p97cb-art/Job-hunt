@@ -1,11 +1,14 @@
 # Entry-level openings
 
-Last checked: 2026-12-21 10:24:38 UTC
+Last checked: 2026-12-21 19:56:24 UTC
 
-220 matching roles open. ð = found in the latest run.
+217 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Anthropic | [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | San Francisco, CA / New York City, NY |
+| ð | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb) | New York, New York / Remote |
+| ð | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd) | San Francisco, California / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -56,7 +59,6 @@ Last checked: 2026-12-21 10:24:38 UTC
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
 |  | Clear Street | [Associate - Trade Surveillance](https://job-boards.greenhouse.io/clearstreet/jobs/7561417) | New York, NY |
-|  | Clear Street | [Associate Counsel, Commercial Retail](https://job-boards.greenhouse.io/clearstreet/jobs/8256730) | New York, NY |
 |  | Clear Street | [Associate, Internal Audit](https://job-boards.greenhouse.io/clearstreet/jobs/8259228) | New York, NY |
 |  | Clear Street | [Investor Relations Associate](https://job-boards.greenhouse.io/clearstreet/jobs/8353000) | New York, NY |
 |  | Cohere | [Business Development Representative](https://jobs.ashbyhq.com/cohere/0a177813-45f4-4c72-82f5-50ffe69af39d) | Paris / Remote |
@@ -95,7 +97,6 @@ Last checked: 2026-12-21 10:24:38 UTC
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a) | New York / Remote |
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/08d3d70d-80a6-429d-8a27-d5efd41372f5) | San Francisco / Remote |
 |  | iCapital | [Annuities Sales - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8649096002) | New York, New York, United States |
-|  | iCapital | [Business Process Analyst, UiPath Developer - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8853762002) | New York, New York, United States |
 |  | iCapital | [Corporate Finance, Revenue Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002) | New York, New York, United States |
 |  | iCapital | [Executive Assistant - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002) | New York, New York, United States |
 |  | iCapital | [Investment Strategy - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8766868002) | New York, New York, United States |
@@ -127,9 +128,6 @@ Last checked: 2026-12-21 10:24:38 UTC
 |  | Notion | [Software Engineer, New Grad (Dec 2026)](https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816) | San Francisco, California / Remote |
 |  | OpenAI | [Account Associate - Austin](https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829) | US - Remote / Remote |
 |  | OpenAI | [Account Associate - NYC](https://jobs.ashbyhq.com/openai/55f36629-8351-41d9-b2f5-3d63c5e26bf7) | New York City / Remote |
-|  | OpenAI | [Account Associate - Singapore](https://jobs.ashbyhq.com/openai/d9696b77-5b11-49c5-8d0b-b1826bb6115c) | Singapore / Remote |
-|  | OpenAI | [Account Associate - Singapore (Bahasa-speaking)](https://jobs.ashbyhq.com/openai/1da72072-cf6e-4f5c-acbf-d4f2a2a74612) | Singapore / Remote |
-|  | OpenAI | [Account Associate - Singapore (Mandarin-speaking)](https://jobs.ashbyhq.com/openai/974fff14-f2d7-4a99-8740-eb8dc5300d82) | Singapore / Remote |
 |  | OpenAI | [Account Associate, Japan](https://jobs.ashbyhq.com/openai/2f3f416d-cc2a-4836-bcff-daee80c94e95) | Tokyo, Japan / Remote |
 |  | OpenAI | [Enterprise Account Associate - EMEA](https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e) | London, UK / Remote |
 |  | OpenAI | [Enterprise Account Associate - EMEA (German Speaking)](https://jobs.ashbyhq.com/openai/6c88bfaa-7f1b-4175-82f1-6d484a516ca8) | Dublin, Ireland / Remote |
@@ -157,7 +155,6 @@ Last checked: 2026-12-21 10:24:38 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Medical Economics](https://oscarhealth.com/careers/jobs?gh_jid=8023759) | Remote |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
@@ -243,36 +240,36 @@ Last checked: 2026-12-21 10:24:38 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 200 | 9 | OK |
+| Point72 | 199 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 722 | 16 | OK |
-| Stripe | 735 | 6 | OK |
-| Datadog | 395 | 5 | OK |
+| Anthropic | 723 | 17 | OK |
+| Stripe | 732 | 6 | OK |
+| Datadog | 391 | 5 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 183 | 17 | OK |
-| iCapital | 219 | 10 | OK |
+| Ramp | 182 | 17 | OK |
+| iCapital | 215 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
-| Jane Street | 215 | 5 | OK |
+| Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
 | Robinhood | 214 | 2 | OK |
-| SoFi | 67 | 0 | OK |
-| Affirm | 217 | 8 | OK |
+| SoFi | 70 | 0 | OK |
+| Affirm | 215 | 8 | OK |
 | Brex | 278 | 3 | OK |
 | Betterment | 17 | 2 | OK |
-| Clear Street | 30 | 4 | OK |
-| Scale AI | 152 | 1 | OK |
-| Dataiku | 35 | 1 | OK |
-| MongoDB | 454 | 3 | OK |
-| Oscar Health | 166 | 14 | OK |
-| The Trade Desk | 154 | 1 | OK |
-| Guidepoint | 110 | 6 | OK |
-| Gusto | 82 | 1 | OK |
+| Clear Street | 30 | 3 | OK |
+| Scale AI | 150 | 1 | OK |
+| Dataiku | 34 | 1 | OK |
+| MongoDB | 453 | 3 | OK |
+| Oscar Health | 164 | 13 | OK |
+| The Trade Desk | 152 | 1 | OK |
+| Guidepoint | 111 | 6 | OK |
+| Gusto | 84 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 907 | 25 | OK |
+| OpenAI | 897 | 22 | OK |
 | Perplexity | 151 | 1 | OK |
-| Notion | 172 | 11 | OK |
-| Harvey | 320 | 13 | OK |
+| Notion | 174 | 13 | OK |
+| Harvey | 319 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 135 | 6 | OK |
-| Vanta | 37 | 2 | OK |
+| Cohere | 140 | 6 | OK |
+| Vanta | 38 | 2 | OK |
