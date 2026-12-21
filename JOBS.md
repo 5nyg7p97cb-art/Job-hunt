@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-21 02:38:17 UTC
+Last checked: 2026-12-21 10:24:38 UTC
 
 220 matching roles open. ð = found in the latest run.
 
@@ -245,18 +245,18 @@ Last checked: 2026-12-21 02:38:17 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 724 | 16 | OK |
-| Stripe | 740 | 6 | OK |
-| Datadog | 392 | 5 | OK |
+| Anthropic | 722 | 16 | OK |
+| Stripe | 735 | 6 | OK |
+| Datadog | 395 | 5 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 183 | 17 | OK |
 | iCapital | 219 | 10 | OK |
-| AlphaSights | 66 | 13 | OK |
-| Jane Street | 214 | 5 | OK |
+| AlphaSights | 65 | 13 | OK |
+| Jane Street | 215 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
-| Robinhood | 215 | 2 | OK |
+| Robinhood | 214 | 2 | OK |
 | SoFi | 67 | 0 | OK |
-| Affirm | 218 | 8 | OK |
+| Affirm | 217 | 8 | OK |
 | Brex | 278 | 3 | OK |
 | Betterment | 17 | 2 | OK |
 | Clear Street | 30 | 4 | OK |
@@ -268,10 +268,10 @@ Last checked: 2026-12-21 02:38:17 UTC
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 82 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 904 | 25 | OK |
-| Perplexity | 152 | 1 | OK |
+| OpenAI | 907 | 25 | OK |
+| Perplexity | 151 | 1 | OK |
 | Notion | 172 | 11 | OK |
-| Harvey | 317 | 13 | OK |
+| Harvey | 320 | 13 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 135 | 6 | OK |
