@@ -1,16 +1,18 @@
 # Entry-level openings
 
-Last checked: 2026-12-22 16:40:30 UTC
+Last checked: 2026-12-22 21:54:15 UTC
 
-218 matching roles open. ð = found in the latest run.
+217 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Affirm | [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) | Remote Canada |
+| ð | Gusto | [AI Quality and Evals Analyst](https://job-boards.greenhouse.io/gusto/jobs/8244953) | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid |
+|  | Affirm | [Analyst](https://job-boards.greenhouse.io/affirm/jobs/7808667003) | Remote US |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
 |  | Affirm | [Internal Auditor I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
+|  | Affirm | [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Edge Traffic)](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | Remote Canada |
@@ -63,12 +65,10 @@ Last checked: 2026-12-22 16:40:30 UTC
 |  | Cohere | [Business Development Representative](https://jobs.ashbyhq.com/cohere/0a177813-45f4-4c72-82f5-50ffe69af39d) | Paris / Remote |
 |  | Cohere | [Business Development Representative](https://jobs.ashbyhq.com/cohere/9f8d2b51-7fe9-470d-8108-fe5fb48c8a89) | United Kingdom / Remote |
 |  | Cohere | [Business Development Representative Japan](https://jobs.ashbyhq.com/cohere/7494b3e3-eaee-444c-9775-11fa402b0e48) | Japan / Tokyo / Remote |
-|  | Cohere | [Payroll Analyst](https://jobs.ashbyhq.com/cohere/e0c52579-05a3-4a54-b960-258cf67eb81e) | United States / Canada / London / Remote |
 |  | Cohere | [Public Sector Delivery Analyst](https://jobs.ashbyhq.com/cohere/9be116c1-c1df-49bd-8e90-31d41b62645f) | Ottawa / Remote |
 |  | Cohere | [RevOps Deal Desk Analyst](https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf) | New York / Canada / United States / Toronto / Remote |
 |  | Datadog | [FP&A Analyst GTM](https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438) | New York, New York, USA |
 |  | Datadog | [FP&A Analyst R&D](https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554) | New York, New York, USA |
-|  | Datadog | [FP&A Analyst, Cloud Finance](https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437) | New York, New York, USA |
 |  | Datadog | [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA |
 |  | Datadog | [Recruiting Coordinator](https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346) | Boston, Massachusetts, USA; New York, New York, USA |
 |  | Dataiku | [Business Development Representative](https://job-boards.greenhouse.io/dataiku/jobs/6266597004) | United States, New York |
@@ -81,7 +81,6 @@ Last checked: 2026-12-22 16:40:30 UTC
 |  | Guidepoint | [Client Service Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8714637002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715889002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8715494002) | New York, New York, United States |
-|  | Gusto | [Future Opportunities: Early Career Sales Talent](https://job-boards.greenhouse.io/gusto/jobs/8001931) | Atlanta, GA - Remote; Denver, CO - Hybrid |
 |  | Harvey | [Associate Commercial Counsel](https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef) | Munich / Remote |
 |  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/4d3751fa-6080-431c-a431-6ac85ce713a8) | Sydney / Remote |
 |  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
@@ -243,34 +242,34 @@ Last checked: 2026-12-22 16:40:30 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 197 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 731 | 17 | OK |
-| Stripe | 732 | 6 | OK |
-| Datadog | 393 | 5 | OK |
+| Anthropic | 733 | 17 | OK |
+| Stripe | 728 | 6 | OK |
+| Datadog | 393 | 4 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 181 | 17 | OK |
-| iCapital | 215 | 9 | OK |
+| Ramp | 180 | 17 | OK |
+| iCapital | 216 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
 | Robinhood | 217 | 2 | OK |
-| SoFi | 71 | 0 | OK |
-| Affirm | 210 | 9 | OK |
-| Brex | 283 | 3 | OK |
+| SoFi | 72 | 0 | OK |
+| Affirm | 211 | 10 | OK |
+| Brex | 276 | 3 | OK |
 | Betterment | 16 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
-| Scale AI | 150 | 1 | OK |
+| Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 448 | 3 | OK |
-| Oscar Health | 163 | 12 | OK |
-| The Trade Desk | 156 | 1 | OK |
+| MongoDB | 445 | 3 | OK |
+| Oscar Health | 160 | 12 | OK |
+| The Trade Desk | 158 | 1 | OK |
 | Guidepoint | 112 | 6 | OK |
-| Gusto | 82 | 1 | OK |
+| Gusto | 84 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 892 | 22 | OK |
-| Perplexity | 151 | 1 | OK |
+| OpenAI | 893 | 22 | OK |
+| Perplexity | 149 | 1 | OK |
 | Notion | 176 | 13 | OK |
-| Harvey | 316 | 14 | OK |
-| Kalshi | 43 | 2 | OK |
+| Harvey | 317 | 14 | OK |
+| Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 139 | 6 | OK |
+| Cohere | 138 | 5 | OK |
 | Vanta | 38 | 2 | OK |
