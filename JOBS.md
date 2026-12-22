@@ -1,11 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-22 08:49:31 UTC
+Last checked: 2026-12-22 16:40:30 UTC
 
 218 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Affirm | [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) | Remote Canada |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -156,9 +157,8 @@ Last checked: 2026-12-22 08:49:31 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -243,34 +243,34 @@ Last checked: 2026-12-22 08:49:31 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 197 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 732 | 17 | OK |
-| Stripe | 731 | 6 | OK |
-| Datadog | 395 | 5 | OK |
+| Anthropic | 731 | 17 | OK |
+| Stripe | 732 | 6 | OK |
+| Datadog | 393 | 5 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 181 | 17 | OK |
-| iCapital | 216 | 9 | OK |
+| iCapital | 215 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
-| Robinhood | 216 | 2 | OK |
+| Robinhood | 217 | 2 | OK |
 | SoFi | 71 | 0 | OK |
-| Affirm | 212 | 8 | OK |
+| Affirm | 210 | 9 | OK |
 | Brex | 283 | 3 | OK |
-| Betterment | 17 | 2 | OK |
-| Clear Street | 30 | 3 | OK |
+| Betterment | 16 | 2 | OK |
+| Clear Street | 28 | 3 | OK |
 | Scale AI | 150 | 1 | OK |
-| Dataiku | 34 | 1 | OK |
+| Dataiku | 32 | 1 | OK |
 | MongoDB | 448 | 3 | OK |
-| Oscar Health | 165 | 13 | OK |
-| The Trade Desk | 153 | 1 | OK |
-| Guidepoint | 111 | 6 | OK |
+| Oscar Health | 163 | 12 | OK |
+| The Trade Desk | 156 | 1 | OK |
+| Guidepoint | 112 | 6 | OK |
 | Gusto | 82 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 893 | 22 | OK |
+| OpenAI | 892 | 22 | OK |
 | Perplexity | 151 | 1 | OK |
 | Notion | 176 | 13 | OK |
-| Harvey | 320 | 14 | OK |
+| Harvey | 316 | 14 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 139 | 6 | OK |
-| Vanta | 39 | 2 | OK |
+| Vanta | 38 | 2 | OK |
