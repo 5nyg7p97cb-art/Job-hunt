@@ -1,14 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-21 19:56:24 UTC
+Last checked: 2026-12-22 02:04:51 UTC
 
-217 matching roles open. ð = found in the latest run.
+218 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Anthropic | [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | San Francisco, CA / New York City, NY |
-| ð | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb) | New York, New York / Remote |
-| ð | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd) | San Francisco, California / Remote |
+| ð | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/2ccccf84-18e7-427b-a9d2-78752ffd0afd) | San Francisco / Remote |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -45,6 +43,7 @@ Last checked: 2026-12-21 19:56:24 UTC
 |  | Anthropic | [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
+|  | Anthropic | [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | San Francisco, CA / New York City, NY |
 |  | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
 |  | Betterment | [Capital Markets Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132) | Betterment HQ - New York City |
@@ -88,7 +87,7 @@ Last checked: 2026-12-21 19:56:24 UTC
 |  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a) | Chicago / Remote |
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/41e581a5-b5ee-47cb-94e5-6224f1559e4d) | Dallas / Remote |
-|  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59) | New York |
+|  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/543f6981-bd10-4a81-9b5b-7be2582dbf59) | New York / Remote |
 |  | Harvey | [Field Marketing Coordinator](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) | San Francisco / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
 |  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/b63348d7-af4f-4030-83d7-663b495bfacc) | San Francisco / Remote |
@@ -122,6 +121,8 @@ Last checked: 2026-12-21 19:56:24 UTC
 |  | Notion | [Business Development Representative, San Francisco](https://jobs.ashbyhq.com/notion/b21fef72-4864-4a3e-a627-91557a0f8a36) | San Francisco, California / Remote |
 |  | Notion | [Customer Security Assurance Analyst](https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5) | Dublin, Ireland / Remote |
 |  | Notion | [Customer Security Assurance Analyst](https://jobs.ashbyhq.com/notion/c2dbf320-838c-4740-8744-54393fc6f823) | Seoul, South Korea / Remote |
+|  | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb) | New York, New York / Remote |
+|  | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9a406802-a19e-4b0f-b1e5-340b3a7af6fd) | San Francisco, California / Remote |
 |  | Notion | [Payroll Analyst, Americas](https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46) | San Francisco, California / Remote |
 |  | Notion | [Recruiting Coordinator,  AMER](https://jobs.ashbyhq.com/notion/4f678608-f9f7-455d-b81c-9433ec974d0e) | San Francisco, California / New York, New York / Remote |
 |  | Notion | [Software Engineer, Early Career (AI)](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28) | San Francisco, California / Remote |
@@ -156,8 +157,8 @@ Last checked: 2026-12-21 19:56:24 UTC
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
 |  | Oscar Health | [Associate, Member and Provider Programs](https://oscarhealth.com/careers/jobs?gh_jid=8303620) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -240,36 +241,36 @@ Last checked: 2026-12-21 19:56:24 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 199 | 9 | OK |
+| Point72 | 197 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 723 | 17 | OK |
-| Stripe | 732 | 6 | OK |
-| Datadog | 391 | 5 | OK |
+| Anthropic | 730 | 17 | OK |
+| Stripe | 733 | 6 | OK |
+| Datadog | 395 | 5 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 182 | 17 | OK |
-| iCapital | 215 | 9 | OK |
+| Ramp | 181 | 17 | OK |
+| iCapital | 216 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
-| Robinhood | 214 | 2 | OK |
-| SoFi | 70 | 0 | OK |
-| Affirm | 215 | 8 | OK |
-| Brex | 278 | 3 | OK |
+| Robinhood | 216 | 2 | OK |
+| SoFi | 71 | 0 | OK |
+| Affirm | 212 | 8 | OK |
+| Brex | 283 | 3 | OK |
 | Betterment | 17 | 2 | OK |
 | Clear Street | 30 | 3 | OK |
 | Scale AI | 150 | 1 | OK |
 | Dataiku | 34 | 1 | OK |
-| MongoDB | 453 | 3 | OK |
-| Oscar Health | 164 | 13 | OK |
+| MongoDB | 448 | 3 | OK |
+| Oscar Health | 165 | 13 | OK |
 | The Trade Desk | 152 | 1 | OK |
 | Guidepoint | 111 | 6 | OK |
-| Gusto | 84 | 1 | OK |
+| Gusto | 82 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 897 | 22 | OK |
+| OpenAI | 893 | 22 | OK |
 | Perplexity | 151 | 1 | OK |
-| Notion | 174 | 13 | OK |
-| Harvey | 319 | 13 | OK |
+| Notion | 176 | 13 | OK |
+| Harvey | 318 | 14 | OK |
 | Kalshi | 43 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 140 | 6 | OK |
-| Vanta | 38 | 2 | OK |
+| Cohere | 139 | 6 | OK |
+| Vanta | 39 | 2 | OK |
