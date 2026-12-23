@@ -1,12 +1,15 @@
 # Entry-level openings
 
-Last checked: 2026-12-22 21:54:15 UTC
+Last checked: 2026-12-23 02:14:01 UTC
 
-217 matching roles open. ð = found in the latest run.
+221 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Gusto | [AI Quality and Evals Analyst](https://job-boards.greenhouse.io/gusto/jobs/8244953) | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid |
+| ð | Anthropic | [Safeguards Enforcement Analyst, Account Abuse](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+| ð | Anthropic | [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+| ð | Anthropic | [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+| ð | Anthropic | [Safeguards Enforcement Analyst, Health](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Affirm | [Analyst](https://job-boards.greenhouse.io/affirm/jobs/7808667003) | Remote US |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
@@ -81,6 +84,7 @@ Last checked: 2026-12-22 21:54:15 UTC
 |  | Guidepoint | [Client Service Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8714637002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715889002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Healthcare Associate (December 2026 Graduates)](https://job-boards.greenhouse.io/guidepoint/jobs/8715494002) | New York, New York, United States |
+|  | Gusto | [AI Quality and Evals Analyst](https://job-boards.greenhouse.io/gusto/jobs/8244953) | Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid |
 |  | Harvey | [Associate Commercial Counsel](https://jobs.ashbyhq.com/harvey/95d7c087-8283-4e17-937d-2ee363ec95ef) | Munich / Remote |
 |  | Harvey | [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/4d3751fa-6080-431c-a431-6ac85ce713a8) | Sydney / Remote |
 |  | Harvey | [Compliance Analyst](https://jobs.ashbyhq.com/harvey/2f35e50f-2978-44c3-a495-7cbfc1f512d4) | San Francisco / Remote |
@@ -156,8 +160,8 @@ Last checked: 2026-12-22 21:54:15 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -242,32 +246,32 @@ Last checked: 2026-12-22 21:54:15 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 197 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 733 | 17 | OK |
-| Stripe | 728 | 6 | OK |
-| Datadog | 393 | 4 | OK |
+| Anthropic | 736 | 21 | OK |
+| Stripe | 726 | 6 | OK |
+| Datadog | 392 | 4 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 180 | 17 | OK |
-| iCapital | 216 | 9 | OK |
+| Ramp | 181 | 17 | OK |
+| iCapital | 215 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 214 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
-| Robinhood | 217 | 2 | OK |
-| SoFi | 72 | 0 | OK |
-| Affirm | 211 | 10 | OK |
-| Brex | 276 | 3 | OK |
-| Betterment | 16 | 2 | OK |
+| Robinhood | 219 | 2 | OK |
+| SoFi | 73 | 0 | OK |
+| Affirm | 209 | 10 | OK |
+| Brex | 279 | 3 | OK |
+| Betterment | 15 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 445 | 3 | OK |
-| Oscar Health | 160 | 12 | OK |
-| The Trade Desk | 158 | 1 | OK |
+| MongoDB | 444 | 3 | OK |
+| Oscar Health | 161 | 12 | OK |
+| The Trade Desk | 159 | 1 | OK |
 | Guidepoint | 112 | 6 | OK |
-| Gusto | 84 | 1 | OK |
+| Gusto | 83 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 893 | 22 | OK |
-| Perplexity | 149 | 1 | OK |
-| Notion | 176 | 13 | OK |
+| OpenAI | 891 | 22 | OK |
+| Perplexity | 148 | 1 | OK |
+| Notion | 174 | 13 | OK |
 | Harvey | 317 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
