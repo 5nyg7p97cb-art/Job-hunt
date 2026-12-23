@@ -1,15 +1,11 @@
 # Entry-level openings
 
-Last checked: 2026-12-23 02:14:01 UTC
+Last checked: 2026-12-23 09:04:28 UTC
 
 221 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Anthropic | [Safeguards Enforcement Analyst, Account Abuse](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| ð | Anthropic | [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| ð | Anthropic | [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-| ð | Anthropic | [Safeguards Enforcement Analyst, Health](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Affirm | [Analyst](https://job-boards.greenhouse.io/affirm/jobs/7808667003) | Remote US |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
@@ -37,18 +33,22 @@ Last checked: 2026-12-23 02:14:01 UTC
 |  | Anthropic | [Business Systems Analyst, New Product Introduction](https://job-boards.greenhouse.io/anthropic/jobs/5416829008) | San Francisco, CA / New York City, NY / Seattle, WA |
 |  | Anthropic | [Data Center Asset Management, Commercial Associate](https://job-boards.greenhouse.io/anthropic/jobs/5468352008) | San Francisco, CA / New York City, NY |
 |  | Anthropic | [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) | New York City, NY; San Francisco, CA; Washington, DC |
-|  | Anthropic | [Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) | San Francisco, CA / New York City, NY; Seattle, WA |
 |  | Anthropic | [Safeguards Enforcement Analyst, Access Controls & Identity](https://job-boards.greenhouse.io/anthropic/jobs/5319626008) | San Francisco, CA / New York City, NY / Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Account Abuse](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, CBRNE Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498583008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Child Safety Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498587008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Conventional Weapons](https://job-boards.greenhouse.io/anthropic/jobs/5503554008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
-|  | Anthropic | [Safeguards Enforcement Analyst, Cyber Harm](https://job-boards.greenhouse.io/anthropic/jobs/5311159008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Elections](https://job-boards.greenhouse.io/anthropic/jobs/5503213008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
+|  | Anthropic | [Safeguards Enforcement Analyst, Health](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Integrity & Authenticity Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498585008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | New York City, NY; San Francisco, CA; Washington, DC |
+|  | Anthropic | [Technical Safeguards Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
+|  | Anthropic | [Technical Safeguards Enforcement Analyst, Cyber Harm](https://job-boards.greenhouse.io/anthropic/jobs/5311159008) | Boston, MA; San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |
 |  | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
 |  | Betterment | [Capital Markets Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132) | Betterment HQ - New York City |
@@ -246,14 +246,14 @@ Last checked: 2026-12-23 02:14:01 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 197 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 736 | 21 | OK |
-| Stripe | 726 | 6 | OK |
-| Datadog | 392 | 4 | OK |
+| Anthropic | 737 | 21 | OK |
+| Stripe | 727 | 6 | OK |
+| Datadog | 390 | 4 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 181 | 17 | OK |
+| Ramp | 180 | 17 | OK |
 | iCapital | 215 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
-| Jane Street | 214 | 5 | OK |
+| Jane Street | 215 | 5 | OK |
 | Schonfeld | 63 | 5 | OK |
 | Robinhood | 219 | 2 | OK |
 | SoFi | 73 | 0 | OK |
@@ -263,17 +263,17 @@ Last checked: 2026-12-23 02:14:01 UTC
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 444 | 3 | OK |
+| MongoDB | 446 | 3 | OK |
 | Oscar Health | 161 | 12 | OK |
-| The Trade Desk | 159 | 1 | OK |
-| Guidepoint | 112 | 6 | OK |
+| The Trade Desk | 158 | 1 | OK |
+| Guidepoint | 109 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 891 | 22 | OK |
+| OpenAI | 892 | 22 | OK |
 | Perplexity | 148 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 317 | 14 | OK |
+| Harvey | 324 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 138 | 5 | OK |
+| Cohere | 137 | 5 | OK |
 | Vanta | 38 | 2 | OK |
