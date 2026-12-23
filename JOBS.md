@@ -1,17 +1,18 @@
 # Entry-level openings
 
-Last checked: 2026-12-23 09:04:28 UTC
+Last checked: 2026-12-23 16:32:56 UTC
 
-221 matching roles open. ð = found in the latest run.
+218 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States |
+| ð | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States |
 |  | Affirm | [Analyst](https://job-boards.greenhouse.io/affirm/jobs/7808667003) | Remote US |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
 |  | Affirm | [Internal Auditor I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8206173003) | New York, New York, United States |
-|  | Affirm | [Software Engineer I](https://job-boards.greenhouse.io/affirm/jobs/8234910003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Remote US |
 |  | Affirm | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003) | Remote Canada |
 |  | Affirm | [Software Engineer I, Backend (Edge Traffic)](https://job-boards.greenhouse.io/affirm/jobs/8208526003) | Remote Canada |
@@ -109,7 +110,6 @@ Last checked: 2026-12-23 09:04:28 UTC
 |  | iCapital | [Regulatory and Compliance - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8729940002) | New York, New York, United States |
 |  | iCapital | [Structured Investments Operations - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8660767002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Early Careers Partnerships & Initiatives](https://www.janestreet.com/join-jane-street/apply/8448713002?gh_jid=8448713002) | New York, New York, United States |
-|  | Jane Street | [Campus Recruiter, Machine Learning and Quantitative Research](https://www.janestreet.com/join-jane-street/apply/8229056002?gh_jid=8229056002) | New York, New York, United States |
 |  | Jane Street | [Campus Recruiter, Technology](https://www.janestreet.com/join-jane-street/apply/8345570002?gh_jid=8345570002) | New York, New York, United States |
 |  | Jane Street | [Fundamental Research Analyst](https://www.janestreet.com/join-jane-street/apply/8347286002?gh_jid=8347286002) | New York, New York, United States |
 |  | Jane Street | [Recruiting Coordinator](https://www.janestreet.com/join-jane-street/apply/8560087002?gh_jid=8560087002) | New York, New York, United States |
@@ -134,8 +134,6 @@ Last checked: 2026-12-23 09:04:28 UTC
 |  | OpenAI | [Account Associate - Austin](https://jobs.ashbyhq.com/openai/87f5a624-fc66-4bc0-91f5-9cc51acc7829) | US - Remote / Remote |
 |  | OpenAI | [Account Associate - NYC](https://jobs.ashbyhq.com/openai/55f36629-8351-41d9-b2f5-3d63c5e26bf7) | New York City / Remote |
 |  | OpenAI | [Account Associate, Japan](https://jobs.ashbyhq.com/openai/2f3f416d-cc2a-4836-bcff-daee80c94e95) | Tokyo, Japan / Remote |
-|  | OpenAI | [Enterprise Account Associate - EMEA](https://jobs.ashbyhq.com/openai/a87671c9-0960-4be9-a9be-028e41bfb60e) | London, UK / Remote |
-|  | OpenAI | [Enterprise Account Associate - EMEA (German Speaking)](https://jobs.ashbyhq.com/openai/6c88bfaa-7f1b-4175-82f1-6d484a516ca8) | Dublin, Ireland / Remote |
 |  | OpenAI | [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) | San Francisco / Remote |
 |  | OpenAI | [Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3) | San Francisco / Remote |
 |  | OpenAI | [Partnerships & External Affairs Associate, Global Affairs](https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96) | San Francisco / Remote |
@@ -214,7 +212,6 @@ Last checked: 2026-12-23 09:04:28 UTC
 |  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
-|  | Schonfeld | [Market Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/7843959) | New York, New York, United States |
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
 |  | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | Miami, Florida, United States; New York, New York, United States |
 |  | Stripe | [Accounts Receivable Analyst](https://stripe.com/jobs/search?gh_jid=8375966) | SEA, NYC |
@@ -244,36 +241,36 @@ Last checked: 2026-12-23 09:04:28 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 197 | 9 | OK |
+| Point72 | 195 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
 | Anthropic | 737 | 21 | OK |
-| Stripe | 727 | 6 | OK |
-| Datadog | 390 | 4 | OK |
+| Stripe | 726 | 6 | OK |
+| Datadog | 381 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 180 | 17 | OK |
-| iCapital | 215 | 9 | OK |
+| iCapital | 214 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
-| Jane Street | 215 | 5 | OK |
-| Schonfeld | 63 | 5 | OK |
-| Robinhood | 219 | 2 | OK |
+| Jane Street | 213 | 4 | OK |
+| Schonfeld | 60 | 6 | OK |
+| Robinhood | 220 | 2 | OK |
 | SoFi | 73 | 0 | OK |
-| Affirm | 209 | 10 | OK |
+| Affirm | 203 | 9 | OK |
 | Brex | 279 | 3 | OK |
 | Betterment | 15 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 151 | 1 | OK |
-| Dataiku | 32 | 1 | OK |
-| MongoDB | 446 | 3 | OK |
+| Dataiku | 33 | 1 | OK |
+| MongoDB | 448 | 3 | OK |
 | Oscar Health | 161 | 12 | OK |
-| The Trade Desk | 158 | 1 | OK |
-| Guidepoint | 109 | 6 | OK |
+| The Trade Desk | 160 | 1 | OK |
+| Guidepoint | 110 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
-| OpenAI | 892 | 22 | OK |
+| OpenAI | 888 | 20 | OK |
 | Perplexity | 148 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 324 | 14 | OK |
+| Harvey | 319 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 137 | 5 | OK |
-| Vanta | 38 | 2 | OK |
+| Cohere | 139 | 5 | OK |
+| Vanta | 39 | 2 | OK |
