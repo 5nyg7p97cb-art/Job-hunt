@@ -1,13 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-23 16:32:56 UTC
+Last checked: 2026-12-23 21:33:08 UTC
 
-218 matching roles open. ð = found in the latest run.
+217 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States |
-| ð | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States |
+| ð | OpenAI | [Technical Intelligence Analyst, Data](https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083) | San Francisco / New York City / Remote |
 |  | Affirm | [Analyst](https://job-boards.greenhouse.io/affirm/jobs/7808667003) | Remote US |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
@@ -136,7 +135,6 @@ Last checked: 2026-12-23 16:32:56 UTC
 |  | OpenAI | [Account Associate, Japan](https://jobs.ashbyhq.com/openai/2f3f416d-cc2a-4836-bcff-daee80c94e95) | Tokyo, Japan / Remote |
 |  | OpenAI | [Executive Recruiting Coordinator](https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72) | San Francisco / Remote |
 |  | OpenAI | [Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/daabc150-f22c-421e-b30d-1a50fb4cede3) | San Francisco / Remote |
-|  | OpenAI | [Partnerships & External Affairs Associate, Global Affairs](https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96) | San Francisco / Remote |
 |  | OpenAI | [Privacy Operations Analyst](https://jobs.ashbyhq.com/openai/6b8c6731-9bf0-4a0a-8e2f-46662f5a5073) | Dublin, Ireland / Remote |
 |  | OpenAI | [Quantitative Intelligence Analyst, Child Safety](https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695) | San Francisco / New York City / Seattle / Washington, DC / Remote |
 |  | OpenAI | [Quantitative Intelligence Analyst, Violent Activities](https://jobs.ashbyhq.com/openai/c4052d28-33e9-48d1-88f7-cb9c545b6f7a) | San Francisco / New York City / Seattle / Washington, DC / Remote |
@@ -151,15 +149,14 @@ Last checked: 2026-12-23 16:32:56 UTC
 |  | OpenAI | [Strategic Intelligence Analyst, Model Behavior and Alignment](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) | San Francisco / New York City / Remote |
 |  | OpenAI | [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) | San Francisco / New York City / Washington, DC / Remote |
 |  | OpenAI | [Technical Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5) | San Francisco / Remote |
-|  | Oscar Health | [Analyst, Risk Adjustment](https://oscarhealth.com/careers/jobs?gh_jid=8303591) | New York, New York, United States |
 |  | Oscar Health | [Associate, Affordability](https://oscarhealth.com/careers/jobs?gh_jid=8484142) | New York, New York, United States |
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
 |  | Oscar Health | [Associate, Competitive Intelligence](https://oscarhealth.com/careers/jobs?gh_jid=8484144) | New York, New York, United States |
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -210,7 +207,9 @@ Last checked: 2026-12-23 16:32:56 UTC
 |  | Robinhood | [Associate Product Design](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) | New York, NY |
 |  | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
 |  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
+|  | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
+|  | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
 |  | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | Miami, Florida, United States; New York, New York, United States |
@@ -243,33 +242,33 @@ Last checked: 2026-12-23 16:32:56 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 195 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
-| Anthropic | 737 | 21 | OK |
+| Anthropic | 736 | 21 | OK |
 | Stripe | 726 | 6 | OK |
-| Datadog | 381 | 4 | OK |
+| Datadog | 380 | 4 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 180 | 17 | OK |
+| Ramp | 178 | 17 | OK |
 | iCapital | 214 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
-| Jane Street | 213 | 4 | OK |
+| Jane Street | 212 | 4 | OK |
 | Schonfeld | 60 | 6 | OK |
-| Robinhood | 220 | 2 | OK |
-| SoFi | 73 | 0 | OK |
+| Robinhood | 217 | 2 | OK |
+| SoFi | 71 | 0 | OK |
 | Affirm | 203 | 9 | OK |
-| Brex | 279 | 3 | OK |
+| Brex | 281 | 3 | OK |
 | Betterment | 15 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
-| Scale AI | 151 | 1 | OK |
+| Scale AI | 147 | 1 | OK |
 | Dataiku | 33 | 1 | OK |
-| MongoDB | 448 | 3 | OK |
-| Oscar Health | 161 | 12 | OK |
+| MongoDB | 445 | 3 | OK |
+| Oscar Health | 161 | 11 | OK |
 | The Trade Desk | 160 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 83 | 1 | OK |
 | Flatiron Health | 38 | 3 | OK |
 | OpenAI | 888 | 20 | OK |
-| Perplexity | 148 | 1 | OK |
+| Perplexity | 152 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 319 | 14 | OK |
+| Harvey | 326 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 139 | 5 | OK |
