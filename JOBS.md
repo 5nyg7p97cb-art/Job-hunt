@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-24 16:25:21 UTC
+Last checked: 2026-12-24 21:29:37 UTC
 
-217 matching roles open. ð = found in the latest run.
+210 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -50,13 +50,6 @@ Last checked: 2026-12-24 16:25:21 UTC
 |  | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
 |  | Betterment | [Capital Markets Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132) | Betterment HQ - New York City |
-|  | Bilt | [Back End Engineer (All Levels)](https://jobs.gem.com/bilt/am9icG9zdDqaZ6Eb1hZZ8_pRooaUHvdo) | New York, United States / New York |
-|  | Bilt | [Onboarding Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDpTiNGt7KgS904pAIJqZTXB) | New York, United States / New York |
-|  | Bilt | [Performance Marketing Analyst](https://jobs.gem.com/bilt/am9icG9zdDoSTcbzrAy7xUnb1043X83d) | New York, United States / New York |
-|  | Bilt | [Product Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDomdgsgAMh6F4vcm7KhuGLN) | New York, United States / New York |
-|  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
-|  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
-|  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -226,6 +219,7 @@ Last checked: 2026-12-24 16:25:21 UTC
 
 ## Boards that failed this run
 
+- Bilt: HTTP Error 503: Service Unavailable
 - BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
@@ -234,42 +228,42 @@ Last checked: 2026-12-24 16:25:21 UTC
 
 | Company | Open roles | Matching roles | Status |
 |---|---:|---:|---|
-| Bilt | 32 | 7 | OK |
+| Bilt | â | â | FAILED |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 197 | 9 | OK |
+| Point72 | 202 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
 | Anthropic | 736 | 21 | OK |
 | Stripe | 724 | 6 | OK |
-| Datadog | 378 | 4 | OK |
+| Datadog | 375 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
-| iCapital | 212 | 9 | OK |
+| iCapital | 213 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
 | Schonfeld | 60 | 6 | OK |
 | Robinhood | 218 | 2 | OK |
 | SoFi | 70 | 0 | OK |
 | Affirm | 202 | 8 | OK |
-| Brex | 278 | 3 | OK |
-| Betterment | 15 | 2 | OK |
+| Brex | 283 | 3 | OK |
+| Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 145 | 1 | OK |
 | Dataiku | 33 | 1 | OK |
-| MongoDB | 443 | 3 | OK |
+| MongoDB | 441 | 3 | OK |
 | Oscar Health | 160 | 11 | OK |
 | The Trade Desk | 159 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
 | Gusto | 87 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
-| OpenAI | 884 | 20 | OK |
+| OpenAI | 878 | 20 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 174 | 13 | OK |
 | Harvey | 329 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 139 | 5 | OK |
-| Vanta | 39 | 2 | OK |
+| Cohere | 141 | 5 | OK |
+| Vanta | 37 | 2 | OK |
