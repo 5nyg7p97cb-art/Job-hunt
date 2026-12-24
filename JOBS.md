@@ -1,12 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-23 21:33:08 UTC
+Last checked: 2026-12-24 01:52:56 UTC
 
-217 matching roles open. ð = found in the latest run.
+226 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | OpenAI | [Technical Intelligence Analyst, Data](https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083) | San Francisco / New York City / Remote |
+| ð | Blackstone | [Blackstone Infrastructure Partners - Institutional Client Solutions (ICS) - Product Specialist - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1) | New York |
 |  | Affirm | [Analyst](https://job-boards.greenhouse.io/affirm/jobs/7808667003) | Remote US |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
@@ -59,6 +59,13 @@ Last checked: 2026-12-23 21:33:08 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
+|  | Blackstone | [AI Engineer, Analyst – Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) | New York |
+|  | Blackstone | [BXMA - Business & Financial Evaluation - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566) | New York |
+|  | Blackstone | [Blackstone Charitable Foundation, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246) | New York |
+|  | Blackstone | [Blackstone Private Wealth - Internal Sales, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5) | New York 601 Lex |
+|  | Blackstone | [Credit Secondaries Analyst - Strategic Partners](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3) | New York |
+|  | Blackstone | [Event Planner, Analyst - Corporate Affairs](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823) | New York |
+|  | Blackstone | [Public Affairs, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Public-Affairs--Associate_43586) | New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -78,6 +85,7 @@ Last checked: 2026-12-23 21:33:08 UTC
 |  | Flatiron Health | [Associate, Clinical Content - Flatiron Assist Content](https://flatiron.com/careers/open-positions/job?gh_jid=8498605) | Remote - US |
 |  | Flatiron Health | [Associate, Life Sciences Partnerships](https://flatiron.com/careers/open-positions/job?gh_jid=8122311) | NY office |
 |  | Flatiron Health | [Associate, Marketing Operations (contract)](https://flatiron.com/careers/open-positions/job?gh_jid=8179664) | NY office |
+|  | Flatiron Health | [Associate, Revenue Operations](https://flatiron.com/careers/open-positions/job?gh_jid=8265541) | NY office |
 |  | Guidepoint | [Associate, Guidepoint Labs](https://job-boards.greenhouse.io/guidepoint/jobs/8966069002) | New York, New York, United States |
 |  | Guidepoint | [Business Development Associate](https://job-boards.greenhouse.io/guidepoint/jobs/8747990002) | New York, New York, United States |
 |  | Guidepoint | [Client Service Associate (Class of 2027)](https://job-boards.greenhouse.io/guidepoint/jobs/8715362002) | New York, New York, United States |
@@ -148,6 +156,7 @@ Last checked: 2026-12-23 21:33:08 UTC
 |  | OpenAI | [Risk Discovery Analyst, Agentic Risks](https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015) | San Francisco / New York City / Seattle / Washington, DC / Remote |
 |  | OpenAI | [Strategic Intelligence Analyst, Model Behavior and Alignment](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) | San Francisco / New York City / Remote |
 |  | OpenAI | [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) | San Francisco / New York City / Washington, DC / Remote |
+|  | OpenAI | [Technical Intelligence Analyst, Data](https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083) | San Francisco / New York City / Remote |
 |  | OpenAI | [Technical Operations Analyst, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5) | San Francisco / Remote |
 |  | Oscar Health | [Associate, Affordability](https://oscarhealth.com/careers/jobs?gh_jid=8484142) | New York, New York, United States |
 |  | Oscar Health | [Associate, Authorization Services Regulatory Program Operations](https://oscarhealth.com/careers/jobs?gh_jid=8414717) | New York, New York, United States |
@@ -227,34 +236,33 @@ Last checked: 2026-12-23 21:33:08 UTC
 ## Boards that failed this run
 
 - BlackRock: HTTP Error 429: Too Many Requests
-- Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
 
 | Company | Open roles | Matching roles | Status |
 |---|---:|---:|---|
-| Bilt | 31 | 7 | OK |
+| Bilt | 32 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
-| Blackstone | â | â | FAILED |
+| Blackstone | 25 | 8 | OK |
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 195 | 9 | OK |
 | General Atlantic | 12 | 0 | OK |
 | Anthropic | 736 | 21 | OK |
 | Stripe | 726 | 6 | OK |
-| Datadog | 380 | 4 | OK |
+| Datadog | 379 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
 | iCapital | 214 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
 | Schonfeld | 60 | 6 | OK |
-| Robinhood | 217 | 2 | OK |
-| SoFi | 71 | 0 | OK |
+| Robinhood | 218 | 2 | OK |
+| SoFi | 70 | 0 | OK |
 | Affirm | 203 | 9 | OK |
-| Brex | 281 | 3 | OK |
+| Brex | 278 | 3 | OK |
 | Betterment | 15 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 147 | 1 | OK |
@@ -263,12 +271,12 @@ Last checked: 2026-12-23 21:33:08 UTC
 | Oscar Health | 161 | 11 | OK |
 | The Trade Desk | 160 | 1 | OK |
 | Guidepoint | 110 | 6 | OK |
-| Gusto | 83 | 1 | OK |
-| Flatiron Health | 38 | 3 | OK |
-| OpenAI | 888 | 20 | OK |
+| Gusto | 87 | 1 | OK |
+| Flatiron Health | 39 | 4 | OK |
+| OpenAI | 885 | 20 | OK |
 | Perplexity | 152 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 326 | 14 | OK |
+| Harvey | 329 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 139 | 5 | OK |
