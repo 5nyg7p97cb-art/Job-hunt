@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-25 08:55:51 UTC
+Last checked: 2026-12-25 16:30:15 UTC
 
 210 matching roles open. ð = found in the latest run.
 
@@ -252,7 +252,7 @@ Last checked: 2026-12-25 08:55:51 UTC
 | Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 145 | 1 | OK |
-| Dataiku | 33 | 1 | OK |
+| Dataiku | 32 | 1 | OK |
 | MongoDB | 441 | 3 | OK |
 | Oscar Health | 160 | 11 | OK |
 | The Trade Desk | 159 | 1 | OK |
