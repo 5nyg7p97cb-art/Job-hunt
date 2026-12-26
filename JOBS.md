@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-26 19:41:17 UTC
+Last checked: 2026-12-26 23:37:26 UTC
 
 210 matching roles open. ð = found in the latest run.
 
@@ -260,7 +260,7 @@ Last checked: 2026-12-26 19:41:17 UTC
 | Gusto | 87 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
 | OpenAI | 878 | 20 | OK |
-| Perplexity | 152 | 1 | OK |
+| Perplexity | 153 | 1 | OK |
 | Notion | 174 | 13 | OK |
 | Harvey | 329 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
