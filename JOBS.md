@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-26 01:45:32 UTC
+Last checked: 2026-12-26 08:34:21 UTC
 
 210 matching roles open. ð = found in the latest run.
 
