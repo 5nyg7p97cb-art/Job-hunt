@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-27 12:04:12 UTC
+Last checked: 2026-12-27 18:00:19 UTC
 
 210 matching roles open. ð = found in the latest run.
 
@@ -237,7 +237,7 @@ Last checked: 2026-12-27 12:04:12 UTC
 | Point72 | 202 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
 | Anthropic | 738 | 21 | OK |
-| Stripe | 721 | 6 | OK |
+| Stripe | 722 | 6 | OK |
 | Datadog | 375 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
