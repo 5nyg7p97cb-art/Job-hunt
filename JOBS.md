@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-27 22:08:34 UTC
+Last checked: 2026-12-28 02:21:56 UTC
 
 210 matching roles open. ð = found in the latest run.
 
@@ -220,7 +220,6 @@ Last checked: 2026-12-27 22:08:34 UTC
 ## Boards that failed this run
 
 - Bilt: HTTP Error 503: Service Unavailable
-- BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
@@ -231,7 +230,7 @@ Last checked: 2026-12-27 22:08:34 UTC
 | Bilt | â | â | FAILED |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | â | â | FAILED |
+| BlackRock | 41 | 0 | OK |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 202 | 9 | OK |
