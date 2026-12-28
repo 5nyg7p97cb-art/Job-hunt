@@ -1,11 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-28 10:20:17 UTC
+Last checked: 2026-12-28 21:06:58 UTC
 
-209 matching roles open. ð = found in the latest run.
+214 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco HQ; WA - Seattle; NY - New York City |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -49,6 +50,13 @@ Last checked: 2026-12-28 10:20:17 UTC
 |  | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY |
 |  | Betterment | [Business Development Representative](https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434) | Betterment HQ - New York City |
 |  | Betterment | [Capital Markets Associate](https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132) | Betterment HQ - New York City |
+|  | Bilt | [Back End Engineer (All Levels)](https://jobs.gem.com/bilt/am9icG9zdDqaZ6Eb1hZZ8_pRooaUHvdo) | New York, United States / New York |
+|  | Bilt | [Onboarding Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDpTiNGt7KgS904pAIJqZTXB) | New York, United States / New York |
+|  | Bilt | [Performance Marketing Analyst](https://jobs.gem.com/bilt/am9icG9zdDoSTcbzrAy7xUnb1043X83d) | New York, United States / New York |
+|  | Bilt | [Product Specialist - Housing](https://jobs.gem.com/bilt/am9icG9zdDomdgsgAMh6F4vcm7KhuGLN) | New York, United States / New York |
+|  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
+|  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
+|  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -85,10 +93,8 @@ Last checked: 2026-12-28 10:20:17 UTC
 |  | Harvey | [Deal Operations Analyst](https://jobs.ashbyhq.com/harvey/2ccccf84-18e7-427b-a9d2-78752ffd0afd) | San Francisco / Remote |
 |  | Harvey | [Field Marketing Coordinator](https://jobs.ashbyhq.com/harvey/78a901c0-e6be-4b02-aea6-093b701a84cf) | San Francisco / Remote |
 |  | Harvey | [Marketing Coordinator, Brand Partnerships](https://jobs.ashbyhq.com/harvey/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8) | New York / Remote |
-|  | Harvey | [Recruiting Coordinator](https://jobs.ashbyhq.com/harvey/b63348d7-af4f-4030-83d7-663b495bfacc) | San Francisco / Remote |
 |  | Harvey | [Recruiting Coordinator, EMEA](https://jobs.ashbyhq.com/harvey/1303e364-9491-482c-b70f-7bc7f6c6a7e2) | London / Remote |
 |  | Harvey | [Sales Compensation Analyst](https://jobs.ashbyhq.com/harvey/817fb895-ce20-4711-afd5-aec1ed1edc6d) | Dublin / Remote |
-|  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a) | New York / Remote |
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/08d3d70d-80a6-429d-8a27-d5efd41372f5) | San Francisco / Remote |
 |  | iCapital | [Annuities Sales - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8649096002) | New York, New York, United States |
 |  | iCapital | [Corporate Finance, Revenue Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002) | New York, New York, United States |
@@ -147,8 +153,8 @@ Last checked: 2026-12-28 10:20:17 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -199,10 +205,9 @@ Last checked: 2026-12-28 10:20:17 UTC
 |  | Robinhood | [Associate Product Design](https://boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src=&gh_jid=8469693) | New York, NY |
 |  | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
 |  | Scale AI | [NeurIPS 2026 - Job Application](https://job-boards.greenhouse.io/scaleai/jobs/4760481005) | San Francisco, CA; Seattle, WA; New York, NY |
-|  | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States |
 |  | Schonfeld | [Corporate Access Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8281961) | New York, New York, United States |
-|  | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States |
 |  | Schonfeld | [Enterprise Risk Associate, FX & Rates](https://job-boards.greenhouse.io/schonfeld/jobs/7535613) | New York, New York, United States |
+|  | Schonfeld | [Market Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/7843959) | New York, New York, United States |
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
 |  | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | Miami, Florida, United States; New York, New York, United States |
 |  | Stripe | [Accounts Receivable Analyst](https://stripe.com/jobs/search?gh_jid=8375966) | SEA, NYC |
@@ -218,50 +223,47 @@ Last checked: 2026-12-28 10:20:17 UTC
 
 ## Boards that failed this run
 
-- Bilt: HTTP Error 503: Service Unavailable
-- BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
-- Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
 
 | Company | Open roles | Matching roles | Status |
 |---|---:|---:|---|
-| Bilt | â | â | FAILED |
+| Bilt | 32 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | â | â | FAILED |
+| BlackRock | 40 | 0 | OK |
 | Blackstone | â | â | FAILED |
-| Blackstone (Campus) | â | â | FAILED |
+| Blackstone (Campus) | 24 | 0 | OK |
 | Point72 | 202 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
-| Anthropic | 737 | 20 | OK |
-| Stripe | 721 | 6 | OK |
+| Anthropic | 738 | 20 | OK |
+| Stripe | 722 | 6 | OK |
 | Datadog | 374 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
-| iCapital | 213 | 9 | OK |
+| iCapital | 211 | 9 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
-| Schonfeld | 60 | 6 | OK |
-| Robinhood | 218 | 2 | OK |
-| SoFi | 70 | 0 | OK |
-| Affirm | 199 | 8 | OK |
+| Schonfeld | 60 | 5 | OK |
+| Robinhood | 214 | 2 | OK |
+| SoFi | 74 | 1 | OK |
+| Affirm | 197 | 8 | OK |
 | Brex | 283 | 3 | OK |
 | Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 440 | 3 | OK |
-| Oscar Health | 160 | 11 | OK |
-| The Trade Desk | 159 | 1 | OK |
+| MongoDB | 436 | 3 | OK |
+| Oscar Health | 161 | 11 | OK |
+| The Trade Desk | 158 | 1 | OK |
 | Guidepoint | 108 | 6 | OK |
-| Gusto | 87 | 1 | OK |
+| Gusto | 86 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
-| OpenAI | 877 | 20 | OK |
+| OpenAI | 875 | 20 | OK |
 | Perplexity | 153 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 328 | 14 | OK |
+| Harvey | 323 | 12 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 141 | 5 | OK |

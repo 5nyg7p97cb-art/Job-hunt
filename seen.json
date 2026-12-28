@@ -406,6 +406,7 @@
 "gh-schonfeld-8281961",
 "gh-schonfeld-8511403",
 "gh-schonfeld-8511406",
+"gh-sofi-8238155003",
 "gh-stripe-7230921",
 "gh-stripe-7540441",
 "gh-stripe-7612192",
@@ -475,9 +476,6 @@
 "wd-blackstone-/job/New-York/XMLNAME-2027-Blackstone-Real-Estate-Acquisitions-Analyst_45626"
 ],
 "failing": [
-"Bilt",
-"BlackRock",
-"Blackstone",
-"Blackstone (Campus)"
+"Blackstone"
 ]
 }
