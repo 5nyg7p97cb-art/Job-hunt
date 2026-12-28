@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-28 02:21:56 UTC
+Last checked: 2026-12-28 10:20:17 UTC
 
-210 matching roles open. ð = found in the latest run.
+209 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -30,7 +30,6 @@ Last checked: 2026-12-28 02:21:56 UTC
 |  | Anthropic | [Business Development Representative](https://job-boards.greenhouse.io/anthropic/jobs/5396186008) | San Francisco, CA / New York City, NY |
 |  | Anthropic | [Business Systems Analyst, New Product Introduction](https://job-boards.greenhouse.io/anthropic/jobs/5416829008) | San Francisco, CA / New York City, NY / Seattle, WA |
 |  | Anthropic | [Data Center Asset Management, Commercial Associate](https://job-boards.greenhouse.io/anthropic/jobs/5468352008) | San Francisco, CA / New York City, NY |
-|  | Anthropic | [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) | New York City, NY; San Francisco, CA; Washington, DC |
 |  | Anthropic | [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) | San Francisco, CA / New York City, NY; Seattle, WA |
 |  | Anthropic | [Safeguards Enforcement Analyst, Access Controls & Identity](https://job-boards.greenhouse.io/anthropic/jobs/5319626008) | San Francisco, CA / New York City, NY / Washington, DC |
 |  | Anthropic | [Safeguards Enforcement Analyst, Account Abuse](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC |
@@ -220,6 +219,7 @@ Last checked: 2026-12-28 02:21:56 UTC
 ## Boards that failed this run
 
 - Bilt: HTTP Error 503: Service Unavailable
+- BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
@@ -230,14 +230,14 @@ Last checked: 2026-12-28 02:21:56 UTC
 | Bilt | â | â | FAILED |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 41 | 0 | OK |
+| BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 202 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
-| Anthropic | 738 | 21 | OK |
-| Stripe | 722 | 6 | OK |
-| Datadog | 375 | 4 | OK |
+| Anthropic | 737 | 20 | OK |
+| Stripe | 721 | 6 | OK |
+| Datadog | 374 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
 | iCapital | 213 | 9 | OK |
@@ -246,22 +246,22 @@ Last checked: 2026-12-28 02:21:56 UTC
 | Schonfeld | 60 | 6 | OK |
 | Robinhood | 218 | 2 | OK |
 | SoFi | 70 | 0 | OK |
-| Affirm | 202 | 8 | OK |
+| Affirm | 199 | 8 | OK |
 | Brex | 283 | 3 | OK |
 | Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
-| Scale AI | 150 | 1 | OK |
+| Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 441 | 3 | OK |
+| MongoDB | 440 | 3 | OK |
 | Oscar Health | 160 | 11 | OK |
 | The Trade Desk | 159 | 1 | OK |
-| Guidepoint | 110 | 6 | OK |
+| Guidepoint | 108 | 6 | OK |
 | Gusto | 87 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
 | OpenAI | 877 | 20 | OK |
 | Perplexity | 153 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 329 | 14 | OK |
+| Harvey | 328 | 14 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 141 | 5 | OK |
