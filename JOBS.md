@@ -1,12 +1,11 @@
 # Entry-level openings
 
-Last checked: 2026-12-29 03:41:51 UTC
+Last checked: 2026-12-29 12:23:33 UTC
 
 215 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | iCapital | [Events Coordinator](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982732002) | New York, New York, United States |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -98,6 +97,7 @@ Last checked: 2026-12-29 03:41:51 UTC
 |  | Harvey | [Sales Development Representative](https://jobs.ashbyhq.com/harvey/08d3d70d-80a6-429d-8a27-d5efd41372f5) | San Francisco / Remote |
 |  | iCapital | [Annuities Sales - Analyst](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8649096002) | New York, New York, United States |
 |  | iCapital | [Corporate Finance, Revenue Operations - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8889716002) | New York, New York, United States |
+|  | iCapital | [Events Coordinator](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982732002) | New York, New York, United States |
 |  | iCapital | [Executive Assistant - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8967206002) | New York, New York, United States |
 |  | iCapital | [Investment Strategy - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8766868002) | New York, New York, United States |
 |  | iCapital | [Investor Relations - Analyst / Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8738689002) | New York, New York, United States |
@@ -153,8 +153,8 @@ Last checked: 2026-12-29 03:41:51 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
 |  | Oscar Health | [Operations Engineer I](https://oscarhealth.com/careers/jobs?gh_jid=8301410) | New York, New York, United States |
@@ -226,6 +226,7 @@ Last checked: 2026-12-29 03:41:51 UTC
 
 - BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
+- Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
 
@@ -236,15 +237,15 @@ Last checked: 2026-12-29 03:41:51 UTC
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
-| Blackstone (Campus) | 24 | 0 | OK |
-| Point72 | 202 | 9 | OK |
+| Blackstone (Campus) | â | â | FAILED |
+| Point72 | 201 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
 | Anthropic | 737 | 20 | OK |
 | Stripe | 720 | 6 | OK |
-| Datadog | 374 | 4 | OK |
+| Datadog | 375 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
-| iCapital | 212 | 10 | OK |
+| iCapital | 211 | 10 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
 | Schonfeld | 60 | 5 | OK |
@@ -256,9 +257,9 @@ Last checked: 2026-12-29 03:41:51 UTC
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 436 | 3 | OK |
+| MongoDB | 433 | 3 | OK |
 | Oscar Health | 162 | 11 | OK |
-| The Trade Desk | 158 | 1 | OK |
+| The Trade Desk | 157 | 1 | OK |
 | Guidepoint | 108 | 6 | OK |
 | Gusto | 85 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
