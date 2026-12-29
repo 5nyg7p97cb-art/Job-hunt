@@ -1,12 +1,12 @@
 # Entry-level openings
 
-Last checked: 2026-12-28 21:06:58 UTC
+Last checked: 2026-12-29 03:41:51 UTC
 
-214 matching roles open. ð = found in the latest run.
+215 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
-| ð | SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco HQ; WA - Seattle; NY - New York City |
+| ð | iCapital | [Events Coordinator](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8982732002) | New York, New York, United States |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -210,6 +210,7 @@ Last checked: 2026-12-28 21:06:58 UTC
 |  | Schonfeld | [Market Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/7843959) | New York, New York, United States |
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
 |  | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | Miami, Florida, United States; New York, New York, United States |
+|  | SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco HQ; WA - Seattle; NY - New York City |
 |  | Stripe | [Accounts Receivable Analyst](https://stripe.com/jobs/search?gh_jid=8375966) | SEA, NYC |
 |  | Stripe | [Finance & Strategy Analyst](https://stripe.com/jobs/search?gh_jid=8397987) | SEA, SF, NYC, CHI |
 |  | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI |
@@ -223,6 +224,7 @@ Last checked: 2026-12-28 21:06:58 UTC
 
 ## Boards that failed this run
 
+- BlackRock: HTTP Error 429: Too Many Requests
 - Blackstone: HTTP Error 429: Too Many Requests
 
 ## Board check results
@@ -232,22 +234,22 @@ Last checked: 2026-12-28 21:06:58 UTC
 | Bilt | 32 | 7 | OK |
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
-| BlackRock | 40 | 0 | OK |
+| BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | 24 | 0 | OK |
 | Point72 | 202 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
-| Anthropic | 738 | 20 | OK |
-| Stripe | 722 | 6 | OK |
+| Anthropic | 737 | 20 | OK |
+| Stripe | 720 | 6 | OK |
 | Datadog | 374 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
-| iCapital | 211 | 9 | OK |
+| iCapital | 212 | 10 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
 | Schonfeld | 60 | 5 | OK |
 | Robinhood | 214 | 2 | OK |
-| SoFi | 74 | 1 | OK |
+| SoFi | 75 | 1 | OK |
 | Affirm | 197 | 8 | OK |
 | Brex | 283 | 3 | OK |
 | Betterment | 14 | 2 | OK |
@@ -255,15 +257,15 @@ Last checked: 2026-12-28 21:06:58 UTC
 | Scale AI | 151 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
 | MongoDB | 436 | 3 | OK |
-| Oscar Health | 161 | 11 | OK |
+| Oscar Health | 162 | 11 | OK |
 | The Trade Desk | 158 | 1 | OK |
 | Guidepoint | 108 | 6 | OK |
-| Gusto | 86 | 1 | OK |
+| Gusto | 85 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
-| OpenAI | 875 | 20 | OK |
+| OpenAI | 874 | 20 | OK |
 | Perplexity | 153 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 323 | 12 | OK |
+| Harvey | 324 | 12 | OK |
 | Kalshi | 41 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 141 | 5 | OK |
