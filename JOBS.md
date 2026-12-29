@@ -1,11 +1,14 @@
 # Entry-level openings
 
-Last checked: 2026-12-29 12:23:33 UTC
+Last checked: 2026-12-29 20:27:29 UTC
 
-215 matching roles open. ð = found in the latest run.
+225 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
+| ð | Datadog | [Deal Desk Analyst](https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893) | New York, New York, USA |
+| ð | Oscar Health | [Associate, Rewards ands Incentives](https://oscarhealth.com/careers/jobs?gh_jid=8517674) | Remote |
+| ð | Schonfeld | [Talent Acquisition Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8521476) | New York, New York, United States |
 |  | Affirm | [Analyst, Early Career (Full Stack)](https://job-boards.greenhouse.io/affirm/jobs/8039471003) | New York, New York, United States; San Francisco, California, United States |
 |  | Affirm | [Capital Markets Specialist I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8205833003) | New York, New York, United States |
 |  | Affirm | [Compensation Analyst I, Early Career](https://job-boards.greenhouse.io/affirm/jobs/8200669003) | New York, New York, United States |
@@ -56,6 +59,14 @@ Last checked: 2026-12-29 12:23:33 UTC
 |  | Bilt | [Product Specialist - Rentals](https://jobs.gem.com/bilt/am9icG9zdDqsNnnE7MCdbcnEXNRijoSv) | New York, United States / New York |
 |  | Bilt | [Recruiting Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDofGbhzJIuHecGEtj3m_gRR) | New York, United States / New York |
 |  | Bilt | [Technical Sourcer and Coordinator](https://jobs.gem.com/bilt/am9icG9zdDr8SgKecSrdkVLSwgIIXAAP) | New York, United States / New York |
+|  | Blackstone | [AI Engineer, Analyst – Data Analytics & AI](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/AI-Engineer--Analyst---Data-Analytics---AI_45238-1) | New York |
+|  | Blackstone | [BXMA - Business & Financial Evaluation - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/BXMA---Business---Financial-Evaluation---Analyst_45566) | New York |
+|  | Blackstone | [Blackstone Charitable Foundation, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Charitable-Foundation--Analyst_46246) | New York |
+|  | Blackstone | [Blackstone Infrastructure Partners - Institutional Client Solutions (ICS) - Product Specialist - Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Infrastructure-Partners---Institutional-Client-Solutions--ICS----Product-Specialist---Analyst_47011-1) | New York |
+|  | Blackstone | [Blackstone Private Wealth - Internal Sales, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York-601-Lex/Private-Wealth-Solutions---Internal-Sales--Associate_31726-5) | New York 601 Lex |
+|  | Blackstone | [Credit Secondaries Analyst - Strategic Partners](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Credit-Secondaries-Analyst---Strategic-Partners_43090-3) | New York |
+|  | Blackstone | [Event Planner, Analyst - Corporate Affairs](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Event-Planner--Analyst---Corporate-Affairs_46823) | New York |
+|  | Blackstone | [Public Affairs, Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Public-Affairs--Associate_43586) | New York |
 |  | Brex | [Commissions Analyst](https://www.brex.com/careers/8983321002?gh_jid=8983321002) | New York, New York, United States |
 |  | Brex | [Credit Policy & Governance Associate](https://www.brex.com/careers/8957623002?gh_jid=8957623002) | New York, New York, United States |
 |  | Brex | [Finance Associate](https://www.brex.com/careers/8606825002?gh_jid=8606825002) | New York, New York, United States |
@@ -69,7 +80,6 @@ Last checked: 2026-12-29 12:23:33 UTC
 |  | Cohere | [RevOps Deal Desk Analyst](https://jobs.ashbyhq.com/cohere/603cdc81-013f-48fb-98f1-ec3e69e0bfbf) | New York / Canada / United States / Toronto / Remote |
 |  | Datadog | [FP&A Analyst GTM](https://careers.datadoghq.com/detail/8312438/?gh_jid=8312438) | New York, New York, USA |
 |  | Datadog | [FP&A Analyst R&D](https://careers.datadoghq.com/detail/8204554/?gh_jid=8204554) | New York, New York, USA |
-|  | Datadog | [Legal Operations Analyst](https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463) | New York, New York, USA |
 |  | Datadog | [Recruiting Coordinator](https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346) | Boston, Massachusetts, USA; New York, New York, USA |
 |  | Dataiku | [Business Development Representative](https://job-boards.greenhouse.io/dataiku/jobs/6266597004) | United States, New York |
 |  | Flatiron Health | [Associate, Clinical Content - Flatiron Assist Content](https://flatiron.com/careers/open-positions/job?gh_jid=8498605) | Remote - US |
@@ -225,7 +235,6 @@ Last checked: 2026-12-29 12:23:33 UTC
 ## Boards that failed this run
 
 - BlackRock: HTTP Error 429: Too Many Requests
-- Blackstone: HTTP Error 429: Too Many Requests
 - Blackstone (Campus): HTTP Error 429: Too Many Requests
 
 ## Board check results
@@ -236,38 +245,38 @@ Last checked: 2026-12-29 12:23:33 UTC
 | Evercore (Students & Grads) | 0 | 0 | OK |
 | Evercore (Professionals) | 0 | 0 | OK |
 | BlackRock | â | â | FAILED |
-| Blackstone | â | â | FAILED |
+| Blackstone | 25 | 8 | OK |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 201 | 9 | OK |
+| Point72 | 200 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
 | Anthropic | 737 | 20 | OK |
 | Stripe | 720 | 6 | OK |
-| Datadog | 375 | 4 | OK |
+| Datadog | 374 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 178 | 17 | OK |
 | iCapital | 211 | 10 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
-| Schonfeld | 60 | 5 | OK |
-| Robinhood | 214 | 2 | OK |
-| SoFi | 75 | 1 | OK |
-| Affirm | 197 | 8 | OK |
+| Schonfeld | 60 | 6 | OK |
+| Robinhood | 215 | 2 | OK |
+| SoFi | 77 | 1 | OK |
+| Affirm | 199 | 8 | OK |
 | Brex | 283 | 3 | OK |
 | Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 151 | 1 | OK |
-| Dataiku | 32 | 1 | OK |
-| MongoDB | 433 | 3 | OK |
-| Oscar Health | 162 | 11 | OK |
+| Dataiku | 33 | 1 | OK |
+| MongoDB | 432 | 3 | OK |
+| Oscar Health | 164 | 12 | OK |
 | The Trade Desk | 157 | 1 | OK |
 | Guidepoint | 108 | 6 | OK |
-| Gusto | 85 | 1 | OK |
+| Gusto | 86 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
 | OpenAI | 874 | 20 | OK |
 | Perplexity | 153 | 1 | OK |
 | Notion | 174 | 13 | OK |
 | Harvey | 324 | 12 | OK |
-| Kalshi | 41 | 2 | OK |
+| Kalshi | 42 | 2 | OK |
 | Unify | 13 | 1 | OK |
-| Cohere | 141 | 5 | OK |
+| Cohere | 140 | 5 | OK |
 | Vanta | 37 | 2 | OK |

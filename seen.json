@@ -269,6 +269,7 @@
 "gh-datadog-8267437",
 "gh-datadog-8312438",
 "gh-datadog-8494463",
+"gh-datadog-8501893",
 "gh-dataiku-6266597004",
 "gh-flatironhealth-7611841",
 "gh-flatironhealth-7918913",
@@ -378,6 +379,7 @@
 "gh-oscar-8484142",
 "gh-oscar-8484144",
 "gh-oscar-8484148",
+"gh-oscar-8517674",
 "gh-point72-7297616002",
 "gh-point72-7297622002",
 "gh-point72-7605647002",
@@ -407,6 +409,7 @@
 "gh-schonfeld-8281961",
 "gh-schonfeld-8511403",
 "gh-schonfeld-8511406",
+"gh-schonfeld-8521476",
 "gh-sofi-8238155003",
 "gh-stripe-7230921",
 "gh-stripe-7540441",
@@ -478,7 +481,6 @@
 ],
 "failing": [
 "BlackRock",
-"Blackstone",
 "Blackstone (Campus)"
 ]
 }
