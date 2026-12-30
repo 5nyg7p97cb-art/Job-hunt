@@ -1,8 +1,8 @@
 # Entry-level openings
 
-Last checked: 2026-12-30 01:34:53 UTC
+Last checked: 2026-12-30 08:39:32 UTC
 
-217 matching roles open. ð = found in the latest run.
+215 matching roles open. ð = found in the latest run.
 
 | | Company | Role | Location |
 |---|---|---|---|
@@ -186,7 +186,6 @@ Last checked: 2026-12-30 01:34:53 UTC
 |  | Point72 | [Quantitative Analyst, Structured Products Investment Team](https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002) | New York, NY |
 |  | Point72 | [Sector Analyst, MI-Data](https://boards.greenhouse.io/point72/jobs/7820104002?gh_jid=7820104002) | New York, NY |
 |  | Point72 | [Technical Business Analyst](https://boards.greenhouse.io/point72/jobs/8877421002?gh_jid=8877421002) | New York |
-|  | Ramp | [Associate, Deal Operations](https://jobs.ashbyhq.com/ramp/7e531974-caac-46a2-804e-c6c3140bfda4) | San Francisco, CA / Remote |
 |  | Ramp | [Associate, GTM Finance](https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Associate, GTM Operations](https://jobs.ashbyhq.com/ramp/b18f851e-8784-452f-9eb1-43b57e8c2871) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Business Development Representative - Canada](https://jobs.ashbyhq.com/ramp/cce684de-191d-4a8a-bc42-7ded3ccd47af) | Toronto, ON / Remote |
@@ -196,7 +195,6 @@ Last checked: 2026-12-30 01:34:53 UTC
 |  | Ramp | [Customer Experience Associate / New Grad](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Remote |
 |  | Ramp | [HRIS Analyst (Workday)](https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2) | New York, NY (HQ) / Remote |
 |  | Ramp | [KYB/AML Analyst, Sweden](https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f) | Stockholm, SWE / Remote |
-|  | Ramp | [Legal & Privacy Operations Associate](https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Recruiting Coordinator (Temporary Full Time)](https://jobs.ashbyhq.com/ramp/af262319-1c4f-4a36-93bd-ef260cb02aed) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Sales Development Representative / Commercial](https://jobs.ashbyhq.com/ramp/60d6aef5-b60d-4163-82b7-00bad89c6d3f) | New York, NY (HQ) / San Francisco, CA / Remote |
 |  | Ramp | [Sales Development Representative / New Grad](https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88) | New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL / Remote |
@@ -240,18 +238,18 @@ Last checked: 2026-12-30 01:34:53 UTC
 | BlackRock | â | â | FAILED |
 | Blackstone | â | â | FAILED |
 | Blackstone (Campus) | â | â | FAILED |
-| Point72 | 200 | 9 | OK |
+| Point72 | 201 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
-| Anthropic | 736 | 20 | OK |
+| Anthropic | 735 | 20 | OK |
 | Stripe | 720 | 6 | OK |
-| Datadog | 374 | 4 | OK |
+| Datadog | 373 | 4 | OK |
 | Palantir | 315 | 17 | OK |
-| Ramp | 178 | 17 | OK |
+| Ramp | 176 | 15 | OK |
 | iCapital | 211 | 10 | OK |
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 212 | 4 | OK |
 | Schonfeld | 60 | 6 | OK |
-| Robinhood | 218 | 2 | OK |
+| Robinhood | 219 | 2 | OK |
 | SoFi | 77 | 1 | OK |
 | Affirm | 199 | 8 | OK |
 | Brex | 283 | 3 | OK |
@@ -268,7 +266,7 @@ Last checked: 2026-12-30 01:34:53 UTC
 | OpenAI | 875 | 20 | OK |
 | Perplexity | 153 | 1 | OK |
 | Notion | 174 | 13 | OK |
-| Harvey | 324 | 12 | OK |
+| Harvey | 323 | 12 | OK |
 | Kalshi | 42 | 2 | OK |
 | Unify | 13 | 1 | OK |
 | Cohere | 140 | 5 | OK |
