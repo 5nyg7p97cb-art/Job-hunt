@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-31 03:39:59 UTC
+Last checked: 2026-12-31 12:12:00 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -153,8 +153,8 @@ Last checked: 2026-12-31 03:39:59 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
 |  | Oscar Health | [Associate, Rewards ands Incentives](https://oscarhealth.com/careers/jobs?gh_jid=8517674) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
@@ -251,14 +251,14 @@ Last checked: 2026-12-31 03:39:59 UTC
 | Schonfeld | 61 | 6 | OK |
 | Robinhood | 217 | 2 | OK |
 | SoFi | 78 | 1 | OK |
-| Affirm | 195 | 8 | OK |
+| Affirm | 194 | 8 | OK |
 | Brex | 283 | 3 | OK |
 | Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 152 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 431 | 3 | OK |
-| Oscar Health | 163 | 12 | OK |
+| MongoDB | 430 | 3 | OK |
+| Oscar Health | 167 | 12 | OK |
 | The Trade Desk | 157 | 1 | OK |
 | Guidepoint | 107 | 6 | OK |
 | Gusto | 85 | 1 | OK |
