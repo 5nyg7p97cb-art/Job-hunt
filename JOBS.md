@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2026-12-31 12:12:00 UTC
+Last checked: 2026-12-31 20:11:47 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -153,8 +153,8 @@ Last checked: 2026-12-31 12:12:00 UTC
 |  | Oscar Health | [Associate, Configuration Process Improvement](https://oscarhealth.com/careers/jobs?gh_jid=8471130) | New York, New York, United States |
 |  | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 |  | Oscar Health | [Associate, Internal Controls](https://oscarhealth.com/careers/jobs?gh_jid=8448647) | New York, New York, United States |
-|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8394175) | New York, New York, United States |
+|  | Oscar Health | [Associate, Payment Integrity](https://oscarhealth.com/careers/jobs?gh_jid=8412428) | Remote |
 |  | Oscar Health | [Associate, Rewards ands Incentives](https://oscarhealth.com/careers/jobs?gh_jid=8517674) | Remote |
 |  | Oscar Health | [Associate, Risk Adjustment Auditor](https://oscarhealth.com/careers/jobs?gh_jid=8447030) | Remote |
 |  | Oscar Health | [Associate, Strategic Finance](https://oscarhealth.com/careers/jobs?gh_jid=8011066) | New York, New York, United States |
@@ -210,7 +210,7 @@ Last checked: 2026-12-31 12:12:00 UTC
 |  | Schonfeld | [Regulatory Reporting Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8226258) | New York, New York, United States |
 |  | Schonfeld | [Systematic Portfolio Strategy and Risk Analyst (NYC or Miami)](https://job-boards.greenhouse.io/schonfeld/jobs/7402926) | Miami, Florida, United States; New York, New York, United States |
 |  | Schonfeld | [Talent Acquisition Associate](https://job-boards.greenhouse.io/schonfeld/jobs/8521476) | New York, New York, United States |
-|  | SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco HQ; WA - Seattle; NY - New York City |
+|  | SoFi | [Recruiting Coordinator (Contract)](https://sofi.com/careers/job/8238155003?gh_jid=8238155003) | CA - San Francisco; WA - Seattle; NY - New York City |
 |  | Stripe | [Accounts Receivable Analyst](https://stripe.com/jobs/search?gh_jid=8375966) | SEA, NYC |
 |  | Stripe | [Finance & Strategy Analyst](https://stripe.com/jobs/search?gh_jid=8397987) | SEA, SF, NYC, CHI |
 |  | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI |
@@ -240,7 +240,7 @@ Last checked: 2026-12-31 12:12:00 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
-| Anthropic | 735 | 20 | OK |
+| Anthropic | 736 | 20 | OK |
 | Stripe | 717 | 6 | OK |
 | Datadog | 373 | 4 | OK |
 | Palantir | 315 | 17 | OK |
@@ -249,7 +249,7 @@ Last checked: 2026-12-31 12:12:00 UTC
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 213 | 4 | OK |
 | Schonfeld | 61 | 6 | OK |
-| Robinhood | 217 | 2 | OK |
+| Robinhood | 215 | 2 | OK |
 | SoFi | 78 | 1 | OK |
 | Affirm | 194 | 8 | OK |
 | Brex | 283 | 3 | OK |
@@ -257,14 +257,14 @@ Last checked: 2026-12-31 12:12:00 UTC
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 152 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 430 | 3 | OK |
-| Oscar Health | 167 | 12 | OK |
-| The Trade Desk | 157 | 1 | OK |
+| MongoDB | 431 | 3 | OK |
+| Oscar Health | 166 | 12 | OK |
+| The Trade Desk | 158 | 1 | OK |
 | Guidepoint | 107 | 6 | OK |
 | Gusto | 85 | 1 | OK |
 | Flatiron Health | 39 | 4 | OK |
 | OpenAI | 875 | 20 | OK |
-| Perplexity | 152 | 1 | OK |
+| Perplexity | 155 | 1 | OK |
 | Notion | 174 | 13 | OK |
 | Harvey | 324 | 12 | OK |
 | Kalshi | 42 | 2 | OK |
