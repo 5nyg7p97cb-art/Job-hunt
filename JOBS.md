@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2027-01-01 09:40:06 UTC
+Last checked: 2027-01-01 18:08:25 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -249,7 +249,7 @@ Last checked: 2027-01-01 09:40:06 UTC
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 213 | 4 | OK |
 | Schonfeld | 61 | 6 | OK |
-| Robinhood | 199 | 2 | OK |
+| Robinhood | 200 | 2 | OK |
 | SoFi | 78 | 1 | OK |
 | Affirm | 194 | 8 | OK |
 | Brex | 283 | 3 | OK |
