@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2027-01-01 01:38:37 UTC
+Last checked: 2027-01-01 09:40:06 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -249,7 +249,7 @@ Last checked: 2027-01-01 01:38:37 UTC
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 213 | 4 | OK |
 | Schonfeld | 61 | 6 | OK |
-| Robinhood | 214 | 2 | OK |
+| Robinhood | 199 | 2 | OK |
 | SoFi | 78 | 1 | OK |
 | Affirm | 194 | 8 | OK |
 | Brex | 283 | 3 | OK |
@@ -257,7 +257,7 @@ Last checked: 2027-01-01 01:38:37 UTC
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 152 | 1 | OK |
 | Dataiku | 32 | 1 | OK |
-| MongoDB | 427 | 3 | OK |
+| MongoDB | 426 | 3 | OK |
 | Oscar Health | 166 | 12 | OK |
 | The Trade Desk | 158 | 1 | OK |
 | Guidepoint | 107 | 6 | OK |
