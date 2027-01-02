@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2027-01-01 18:08:25 UTC
+Last checked: 2027-01-02 00:07:03 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -241,7 +241,7 @@ Last checked: 2027-01-01 18:08:25 UTC
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
 | Anthropic | 736 | 20 | OK |
-| Stripe | 717 | 6 | OK |
+| Stripe | 716 | 6 | OK |
 | Datadog | 373 | 4 | OK |
 | Palantir | 315 | 17 | OK |
 | Ramp | 175 | 15 | OK |
@@ -249,7 +249,7 @@ Last checked: 2027-01-01 18:08:25 UTC
 | AlphaSights | 65 | 13 | OK |
 | Jane Street | 213 | 4 | OK |
 | Schonfeld | 61 | 6 | OK |
-| Robinhood | 200 | 2 | OK |
+| Robinhood | 201 | 2 | OK |
 | SoFi | 78 | 1 | OK |
 | Affirm | 194 | 8 | OK |
 | Brex | 283 | 3 | OK |
