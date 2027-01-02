@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2027-01-02 14:01:13 UTC
+Last checked: 2027-01-02 19:23:13 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -252,7 +252,7 @@ Last checked: 2027-01-02 14:01:13 UTC
 | Robinhood | 201 | 2 | OK |
 | SoFi | 78 | 1 | OK |
 | Affirm | 194 | 8 | OK |
-| Brex | 283 | 3 | OK |
+| Brex | 284 | 3 | OK |
 | Betterment | 14 | 2 | OK |
 | Clear Street | 28 | 3 | OK |
 | Scale AI | 152 | 1 | OK |
