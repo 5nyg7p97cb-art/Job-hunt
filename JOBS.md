@@ -1,6 +1,6 @@
 # Entry-level openings
 
-Last checked: 2027-01-02 00:07:03 UTC
+Last checked: 2027-01-02 06:12:09 UTC
 
 215 matching roles open. ð = found in the latest run.
 
@@ -240,7 +240,7 @@ Last checked: 2027-01-02 00:07:03 UTC
 | Blackstone (Campus) | â | â | FAILED |
 | Point72 | 200 | 9 | OK |
 | General Atlantic | 13 | 0 | OK |
-| Anthropic | 736 | 20 | OK |
+| Anthropic | 737 | 20 | OK |
 | Stripe | 716 | 6 | OK |
 | Datadog | 373 | 4 | OK |
 | Palantir | 315 | 17 | OK |
